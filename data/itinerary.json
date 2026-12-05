@@ -81,14 +81,15 @@
       },
       {
         "city": "Rome",
-        "name": "TBD",
+        "name": "Hotel Degli Artisti",
         "nights": [
           "2026-12-17"
         ],
-        "note": "Needed: with an 8:30 AM flight from FCO on Dec 18 you must sleep in Rome (or near the airport) on Dec 17."
+        "note": "Confirmed by you (Dec 4). Last night before the 8:30 AM flight from FCO.",
+        "mapsQuery": "Hotel Degli Artisti Rome"
       }
     ],
-    "answersApplied": "2026-12-04: Rome hotel = NH Collection Roma Giustiniano both nights; Sorrento = Grand Hotel Aminta; Dec 14 private transfer; Colosseum tour 10:30 AM; flight FCO 8:30 AM Dec 18; Dec 17 undecided; no cost estimate.",
+    "answersApplied": "2026-12-04: Rome hotel = NH Collection Roma Giustiniano both nights; Sorrento = Grand Hotel Aminta; Dec 14 private transfer; Colosseum tour 10:30 AM; flight FCO 8:30 AM Dec 18; Dec 17 undecided; no cost estimate. Dec 17 hotel = Hotel Degli Artisti (added later).",
     "flightHome": {
       "date": "2026-12-18",
       "time": "8:30 AM",
@@ -140,10 +141,10 @@
       "source": "you"
     },
     {
-      "item": "Hotel in Rome for Dec 17",
+      "item": "Hotel Degli Artisti, Rome (Dec 17)",
       "date": "2026-12-17",
-      "time": "—",
-      "status": "Not booked — needed for the 8:30 AM flight",
+      "time": "Check in afternoon/evening",
+      "status": "Confirmed by you",
       "source": "you"
     },
     {
@@ -2004,10 +2005,10 @@
       "weekday": "Thursday",
       "title": "Free day — Naples or back to Rome",
       "city": "Sorrento → Naples or Rome → Rome",
-      "hotel": "TBD (Rome — needed for the 8:30 AM flight)",
+      "hotel": "Hotel Degli Artisti",
       "intro": [
         "Overview tab: 'Naples, shopping and Return back to Rome'. The day tab is empty and you haven't decided yet, so everything below is a suggestion, not from your sheet.",
-        "Either way, end the day in Rome: your flight leaves FCO at 8:30 AM on Dec 18."
+        "Either way, end the day at Hotel Degli Artisti in Rome: your flight leaves FCO at 8:30 AM on Dec 18."
       ],
       "suggestions": "PENDING — to be written after your answers",
       "places": [
@@ -2144,9 +2145,9 @@
           "duration": "≈1 hour",
           "description": "Hadrian's round mausoleum turned papal fortress, with an angel-lined bridge over the Tiber in front. Beautiful from outside; the rooftop terrace has great views if you go in.",
           "transportFromPrevious": {
-            "from": "Rome hotel",
-            "mode": "Walk (if staying in Prati)",
-            "time": "10–15 min",
+            "from": "Hotel Degli Artisti",
+            "mode": "Walk or taxi",
+            "time": "Depends on route — check in Google Maps",
             "estimated": true
           },
           "mapsQuery": "Castel Sant'Angelo",
@@ -2287,7 +2288,7 @@
             },
             {
               "time": "Evening",
-              "activity": "Taxi to Rome hotel, farewell dinner"
+              "activity": "Taxi to Hotel Degli Artisti, farewell dinner"
             }
           ],
           "placeIds": [
@@ -2300,11 +2301,11 @@
         {
           "id": "opt-rome",
           "label": "Option B — Back to Rome, easy afternoon",
-          "summary": "Most relaxed. Gets you to Rome early and close to the airport, with gentle sights near the Prati area.",
+          "summary": "Most relaxed. Gets you to Rome early and settled at your hotel early, with gentle sights nearby.",
           "schedule": [
             {
               "time": "9:00 AM–12:30 PM",
-              "activity": "Check out; private transfer Sorrento → Rome hotel (≈3–3.5 h)"
+              "activity": "Check out; private transfer Sorrento → Hotel Degli Artisti (≈3–3.5 h)"
             },
             {
               "time": "12:30–1:30 PM",
@@ -2357,7 +2358,7 @@
       "weekday": "Friday",
       "title": "Fly home: FCO → IAD",
       "city": "Rome → Washington Dulles",
-      "hotel": null,
+      "hotel": "Hotel Degli Artisti",
       "intro": [
         "Overview tab: 'Return Back'. Flight from Rome Fiumicino at 8:30 AM. Timings below are suggestions for an international departure."
       ],
@@ -2369,7 +2370,7 @@
           "timeSlot": "Arrive ≈5:30 AM · Flight 8:30 AM",
           "description": "Allow about 3 hours for an international flight to the US: check-in, passport control and extra security for US-bound flights.",
           "transportFromPrevious": {
-            "from": "Rome hotel",
+            "from": "Hotel Degli Artisti",
             "mode": "Pre-booked van or 2 taxis (fixed fare ≈ €55 per taxi from central Rome)",
             "distanceKm": "≈30",
             "time": "35–45 min early morning",
@@ -2390,7 +2391,11 @@
               "license": "CC BY-SA 4.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terminal_3_Map_in_Fiumicino_Airport.02.jpg"
             }
-          ]
+          ],
+          "mapsDirections": {
+            "from": "Hotel Degli Artisti Rome",
+            "to": "Rome Fiumicino Airport"
+          }
         }
       ],
       "blocks": {
@@ -3006,7 +3011,7 @@
     {
       "day": 6,
       "from": "Roma Termini",
-      "to": "Rome hotel",
+      "to": "Hotel Degli Artisti",
       "km": 3,
       "mode": "Taxi (2 cars)",
       "time": "≈15 min",
@@ -3020,7 +3025,7 @@
     {
       "day": 6,
       "from": "Grand Hotel Aminta",
-      "to": "Rome hotel",
+      "to": "Hotel Degli Artisti",
       "km": 270,
       "mode": "Private transfer",
       "time": "3–3.5 h",
@@ -3033,7 +3038,7 @@
     },
     {
       "day": 7,
-      "from": "Rome hotel",
+      "from": "Hotel Degli Artisti",
       "to": "Rome Fiumicino Airport (FCO)",
       "km": 30,
       "mode": "Pre-booked van or 2 taxis",
