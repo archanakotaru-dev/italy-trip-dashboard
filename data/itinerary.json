@@ -495,8 +495,8 @@
       ],
       "blocks": {
         "morning": "Taxi/Uber 10:00 AM, Colosseum 10:30 AM–12:00 PM, Roman Forum 12:00–1:30 PM (guided tour).",
-        "afternoon": "Lunch 1:30–2:30, Piazza Navona market 2:45–3:30, Trevi 3:45–4:15, Via del Corso 4:20–5:20, Spanish Steps 5:20–6:00.",
-        "evening": "Hotel break 6:00–7:00, dinner in Trastevere 7:30–9:00, Piazza Trilussa from 9:30 PM, taxis back."
+        "afternoon": "Lunch 1:30–2:30, Trevi 2:45–3:15, Spanish Steps 3:25–4:05, Via del Corso shopping 4:05–5:00, Piazza Navona Christmas market 5:15–6:00.",
+        "evening": "Hotel break 6:15–7:00, dinner in Trastevere 7:30–9:00, Piazza Trilussa from 9:30 PM, taxis back."
       },
       "schedule": [
         {
@@ -523,31 +523,41 @@
           "sheetRef": "Rome 13th!45"
         },
         {
-          "time": "2:45–3:30 PM",
-          "activity": "Piazza Navona Christmas market",
-          "sheetTime": "1:45–2:30 PM",
-          "sheetRef": "Rome 13th!55"
-        },
-        {
-          "time": "3:45–4:15 PM",
+          "time": "2:45–3:15 PM",
           "activity": "Trevi Fountain",
           "sheetTime": "2:45–3:15 PM",
           "sheetRef": "Rome 13th!66"
         },
         {
-          "time": "4:20–5:20 PM",
-          "activity": "Via del Corso shopping",
-          "sheetTime": "3:20–4:30 PM",
-          "sheetRef": "Rome 13th!74"
-        },
-        {
-          "time": "5:20–6:00 PM",
+          "time": "3:25–4:05 PM",
           "activity": "Spanish Steps & Via dei Condotti",
           "sheetTime": "4:30–5:15 PM",
           "sheetRef": "Rome 13th!82"
         },
         {
-          "time": "6:00–7:00 PM",
+          "time": "4:05–5:00 PM",
+          "activity": "Via del Corso shopping",
+          "sheetTime": "3:20–4:30 PM",
+          "sheetRef": "Rome 13th!74"
+        },
+        {
+          "time": "5:00–5:15 PM",
+          "activity": "Walk to Piazza Navona",
+          "estimated": true
+        },
+        {
+          "time": "5:15–6:00 PM",
+          "activity": "Piazza Navona Christmas market (after dark)",
+          "sheetTime": "1:45–2:30 PM",
+          "sheetRef": "Rome 13th!55"
+        },
+        {
+          "time": "6:00–6:15 PM",
+          "activity": "Walk to hotel",
+          "estimated": true
+        },
+        {
+          "time": "6:15–7:00 PM",
           "activity": "Hotel break",
           "sheetTime": "5:15–6:30 PM",
           "sheetRef": "Rome 13th!90"
@@ -577,7 +587,7 @@
           "sheetRef": "Rome 13th!172"
         }
       ],
-      "scheduleNote": "Re-timed for your 10:30 AM tour (the sheet assumed 9:00 AM; original times shown as 'sheet'). Tour length assumed ~3 hours — adjust if your ticket says otherwise. Bonus: Trevi and the shopping streets now fall around sunset (≈4:40 PM) when the Christmas lights come on.",
+      "scheduleNote": "Re-timed for your 10:30 AM tour and re-ordered on Dec 8 (sheet times shown as 'sheet'): the afternoon now sweeps east to west — Trevi, Spanish Steps, Via del Corso, then Piazza Navona's market after dark, ending a short walk from the hotel. Tour length assumed ~3 hours.",
       "places": [
         {
           "id": "colosseum",
@@ -662,51 +672,18 @@
           ]
         },
         {
-          "id": "piazza-navona",
-          "name": "Piazza Navona Christmas Market",
-          "category": "sight",
-          "timeSlot": "2:45–3:30 PM",
-          "duration": "45 min",
-          "description": "Visit the traditional Christmas/Befana fair, with festive stalls, decorations, toys, sweets and seasonal treats.",
-          "openingHours": "2026 market scheduled December 1 – January 6 (comune.roma.it)",
-          "transportFromPrevious": {
-            "from": "Roman Forum area",
-            "mode": "Walk",
-            "distanceKm": "1.5–1.8",
-            "time": "20–25 min"
-          },
-          "mapsQuery": "Piazza Navona Rome",
-          "sheetRef": "Rome 13th!53-62,191",
-          "sheetTimeSlot": "1:45–2:30 PM",
-          "photos": [
-            {
-              "src": "public/images/piazza-navona-1.jpg",
-              "alt": "Piazza Navona Christmas Market",
-              "author": "NikonZ7II",
-              "license": "CC BY-SA 4.0",
-              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_(Rome)_at_night.jpg"
-            },
-            {
-              "src": "public/images/piazza-navona-2.jpg",
-              "alt": "Piazza Navona Christmas Market",
-              "author": "AP Photo / Giuseppe Anastasi",
-              "license": "Public domain",
-              "sourceUrl": "https://commons.wikimedia.org/wiki/File:1968_Piazza_Navona%27s_Christmas_market_in_Rome.jpg"
-            }
-          ]
-        },
-        {
           "id": "trevi",
           "name": "Trevi Fountain",
           "category": "sight",
-          "timeSlot": "3:45–4:15 PM",
+          "timeSlot": "2:45–3:15 PM",
           "duration": "30 min",
           "description": "Enjoy the famous fountain, take pictures and toss a coin. It is a wonderful photo stop as the afternoon light fades.",
           "transportFromPrevious": {
-            "from": "Piazza Navona",
+            "from": "Lunch near the Colosseum",
             "mode": "Walk",
-            "distanceKm": "1.2",
-            "time": "15–18 min"
+            "distanceKm": "≈1.3",
+            "time": "15–20 min",
+            "estimated": true
           },
           "mapsQuery": "Trevi Fountain Rome",
           "sheetRef": "Rome 13th!64-70",
@@ -722,50 +699,22 @@
           ]
         },
         {
-          "id": "via-del-corso",
-          "name": "Via del Corso",
-          "category": "shopping",
-          "timeSlot": "4:20–5:20 PM",
-          "duration": "70 min",
-          "description": "A great place for Christmas shopping. Browse clothing, shoes, bags, accessories and souvenirs. Look out for the festive lights and window displays.",
-          "openingHours": "Sunday: many central stores open, but individual hours vary.",
-          "transportFromPrevious": {
-            "from": "Trevi Fountain",
-            "mode": "Walk",
-            "distanceKm": "0.4–0.6",
-            "time": "5–8 min"
-          },
-          "tips": [
-            "Check any specific shops you want to visit (Sunday hours vary)."
-          ],
-          "mapsQuery": "Via del Corso Rome",
-          "sheetRef": "Rome 13th!72-78,189",
-          "sheetTimeSlot": "3:20–4:30 PM",
-          "photos": [
-            {
-              "src": "public/images/via-del-corso-1.jpg",
-              "alt": "Via del Corso",
-              "author": "Adam Lusch",
-              "license": "CC BY-SA 2.0",
-              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_del_Corso_(52501354470).jpg"
-            }
-          ]
-        },
-        {
           "id": "spanish-steps",
           "name": "Spanish Steps & Via dei Condotti",
           "category": "sight",
-          "timeSlot": "5:20–6:00 PM",
-          "duration": "45 min",
+          "timeSlot": "3:25–4:05 PM",
+          "duration": "40 min",
           "description": "Walk up the steps, enjoy the view over Piazza di Spagna and explore Via dei Condotti for luxury shop windows and Christmas displays.",
           "transportFromPrevious": {
-            "from": "Via del Corso",
+            "from": "Trevi Fountain",
             "mode": "Walk",
-            "distanceKm": "0.65–0.8",
-            "time": "8–12 min"
+            "distanceKm": "≈0.7",
+            "time": "≈10 min",
+            "estimated": true
           },
           "tips": [
-            "Sunset is around 4:40 PM — you'll see the city transition into evening."
+            "Late-afternoon light is lovely here; sunset is ≈ 4:40 PM.",
+            "Walk down Via dei Condotti from the steps — it leads straight onto Via del Corso."
           ],
           "mapsQuery": "Spanish Steps Rome",
           "sheetRef": "Rome 13th!80-86,194",
@@ -788,19 +737,88 @@
           ]
         },
         {
+          "id": "via-del-corso",
+          "name": "Via del Corso",
+          "category": "shopping",
+          "timeSlot": "4:05–5:00 PM",
+          "duration": "≈1 hour",
+          "description": "A great place for Christmas shopping. Browse clothing, shoes, bags, accessories and souvenirs. Look out for the festive lights and window displays.",
+          "openingHours": "Sunday: many central stores open, but individual hours vary.",
+          "transportFromPrevious": {
+            "from": "Spanish Steps (via Via dei Condotti)",
+            "mode": "Walk",
+            "distanceKm": "0.65–0.8",
+            "time": "8–12 min"
+          },
+          "tips": [
+            "Check any specific shops you want to visit (Sunday hours vary)."
+          ],
+          "mapsQuery": "Via del Corso Rome",
+          "sheetRef": "Rome 13th!72-78,189",
+          "sheetTimeSlot": "3:20–4:30 PM",
+          "photos": [
+            {
+              "src": "public/images/via-del-corso-1.jpg",
+              "alt": "Via del Corso",
+              "author": "Adam Lusch",
+              "license": "CC BY-SA 2.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_del_Corso_(52501354470).jpg"
+            }
+          ]
+        },
+        {
+          "id": "piazza-navona",
+          "name": "Piazza Navona Christmas Market",
+          "category": "sight",
+          "timeSlot": "5:15–6:00 PM",
+          "duration": "45 min",
+          "description": "Visit the traditional Christmas/Befana fair, with festive stalls, decorations, toys, sweets and seasonal treats.",
+          "openingHours": "2026 market scheduled December 1 – January 6 (comune.roma.it)",
+          "transportFromPrevious": {
+            "from": "Via del Corso",
+            "mode": "Walk",
+            "distanceKm": "≈1",
+            "time": "12–15 min",
+            "estimated": true
+          },
+          "mapsQuery": "Piazza Navona Rome",
+          "sheetRef": "Rome 13th!53-62,191",
+          "sheetTimeSlot": "1:45–2:30 PM",
+          "photos": [
+            {
+              "src": "public/images/piazza-navona-1.jpg",
+              "alt": "Piazza Navona Christmas Market",
+              "author": "NikonZ7II",
+              "license": "CC BY-SA 4.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_(Rome)_at_night.jpg"
+            },
+            {
+              "src": "public/images/piazza-navona-2.jpg",
+              "alt": "Piazza Navona Christmas Market",
+              "author": "AP Photo / Giuseppe Anastasi",
+              "license": "Public domain",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:1968_Piazza_Navona%27s_Christmas_market_in_Rome.jpg"
+            }
+          ],
+          "tips": [
+            "Arriving after sunset (≈ 4:40 PM) means the stalls and Christmas lights are lit."
+          ]
+        },
+        {
           "id": "hotel-nh-giustiniano",
           "name": "NH Collection Roma Giustiniano (hotel break)",
           "category": "hotel",
-          "timeSlot": "6:00–7:00 PM",
+          "timeSlot": "6:15–7:00 PM",
           "description": "Return to the hotel. Rest, freshen up and get ready for dinner.",
           "transportFromPrevious": {
-            "from": "Spanish Steps",
+            "from": "Piazza Navona",
             "mode": "Walk (taxi if tired)",
-            "distanceKm": "1.4",
-            "time": "18–20 min"
+            "distanceKm": "≈1–1.2",
+            "time": "≈15 min via Ponte Umberto I",
+            "estimated": true
           },
           "tips": [
-            "Take the hotel break seriously so you can enjoy Trastevere later."
+            "Drop the shopping bags, rest and freshen up — the break is 45 minutes, so keep it simple."
           ],
           "mapsQuery": "NH Collection Roma Giustiniano",
           "sheetRef": "Rome 13th!88-98,196",
@@ -972,10 +990,10 @@
       "checklist": [
         "Colosseum and Roman Forum guided tour",
         "Lunch near the archaeological area",
-        "Piazza Navona Christmas market",
         "Trevi Fountain",
-        "Via del Corso Christmas shopping",
         "Spanish Steps and Via dei Condotti",
+        "Via del Corso Christmas shopping",
+        "Piazza Navona Christmas market",
         "Hotel rest and refresh",
         "Dinner in Trastevere",
         "Piazza Trilussa street music and dancing after 9:30 PM",
@@ -2548,57 +2566,65 @@
     {
       "day": 2,
       "from": "Roman Forum area",
-      "to": "Piazza Navona",
-      "km": "1.5–1.8",
-      "mode": "Walk",
-      "time": "20–25 min",
-      "notes": "",
-      "estimated": [],
-      "sheetRef": "Rome 13th!179"
-    },
-    {
-      "day": 2,
-      "from": "Piazza Navona",
       "to": "Trevi Fountain",
-      "km": 1.2,
+      "km": 1.3,
       "mode": "Walk",
-      "time": "15–18 min",
-      "notes": "",
-      "estimated": [],
-      "sheetRef": "Rome 13th!180"
+      "time": "15–20 min",
+      "notes": "After lunch.",
+      "estimated": [
+        "km",
+        "time"
+      ]
     },
     {
       "day": 2,
       "from": "Trevi Fountain",
-      "to": "Via del Corso",
-      "km": "0.4–0.6",
+      "to": "Spanish Steps",
+      "km": 0.7,
       "mode": "Walk",
-      "time": "5–8 min",
+      "time": "≈10 min",
       "notes": "",
-      "estimated": [],
-      "sheetRef": "Rome 13th!181"
+      "estimated": [
+        "km",
+        "time"
+      ]
     },
     {
       "day": 2,
-      "from": "Via del Corso",
-      "to": "Spanish Steps",
+      "from": "Spanish Steps",
+      "to": "Via del Corso",
       "km": "0.65–0.8",
       "mode": "Walk",
       "time": "8–12 min",
-      "notes": "",
+      "notes": "Down Via dei Condotti.",
       "estimated": [],
       "sheetRef": "Rome 13th!182"
     },
     {
       "day": 2,
-      "from": "Spanish Steps",
+      "from": "Via del Corso",
+      "to": "Piazza Navona",
+      "km": 1,
+      "mode": "Walk",
+      "time": "12–15 min",
+      "notes": "Arrive after dark for the market lights.",
+      "estimated": [
+        "km",
+        "time"
+      ]
+    },
+    {
+      "day": 2,
+      "from": "Piazza Navona",
       "to": "NH Collection Roma Giustiniano",
-      "km": 1.4,
+      "km": "1–1.2",
       "mode": "Walk (taxi if tired)",
-      "time": "18–20 min",
-      "notes": "",
-      "estimated": [],
-      "sheetRef": "Rome 13th!183"
+      "time": "≈15 min",
+      "notes": "Across Ponte Umberto I.",
+      "estimated": [
+        "km",
+        "time"
+      ]
     },
     {
       "day": 2,
