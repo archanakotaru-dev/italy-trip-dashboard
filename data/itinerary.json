@@ -1323,11 +1323,12 @@
       "hotel": "Grand Hotel Aminta",
       "intro": [
         "Booked Costco day tour. The order follows the natural geography of the coast, avoids backtracking, and saves Ravello's hilltop views for last.",
-        "December: make sure the tour leaves enough time in Ravello to visit at least one garden before it closes. Sunset is around 4:35 PM and daylight is limited."
+        "December: make sure the tour leaves enough time in Ravello to visit at least one garden before it closes. Sunset is around 4:35 PM and daylight is limited.",
+        "Updated Dec 8 with your list: Ravello now starts with Villa Cimbrone's Terrace of Infinity, and Positano's majolica dome and Amalfi's Cloister of Paradise are added as short stops."
       ],
       "blocks": {
         "morning": "Depart Sorrento 8:00 AM, Positano 9:00–11:00 AM.",
-        "afternoon": "Amalfi + lunch 11:30 AM–1:30 PM, drive to Ravello, Ravello and gardens 2:00–4:00 PM.",
+        "afternoon": "Amalfi + lunch 11:30 AM–1:30 PM (Cloister of Paradise optional), drive to Ravello, Villa Cimbrone & Infinity Terrace 2:00–3:15, Villa Rufolo if time.",
         "evening": "Return toward Sorrento 4:00–5:30 PM, reach Sorrento 5:30–6:00 PM."
       },
       "schedule": [
@@ -1353,7 +1354,7 @@
         },
         {
           "time": "2:00–4:00 PM",
-          "activity": "Ravello and gardens",
+          "activity": "Ravello: Villa Cimbrone first, Villa Rufolo if time",
           "sheetRef": "15th Pos,Amalfi,Ravello!98"
         },
         {
@@ -1389,6 +1390,12 @@
               "priority": "top"
             },
             {
+              "name": "Santa Maria Assunta (majolica dome)",
+              "note": "The green-and-gold tiled dome in every classic Positano photo, right behind Spiaggia Grande. A 5-minute photo stop from outside; step inside only if you want to.",
+              "priority": "top",
+              "source": "your Dec 8 list"
+            },
+            {
               "name": "Via dei Mulini",
               "note": "Pedestrian shopping street with boutiques, ceramics, souvenirs and lemon products.",
               "priority": "top"
@@ -1404,6 +1411,7 @@
             "time": "~1 hour (8:00 depart → 9:00 arrive)"
           },
           "tips": [
+            "Photograph the beach and the majolica dome together from the waterfront steps — they're 2 minutes apart.",
             "Spend 30–40 minutes at the beach and waterfront, then explore the shopping streets.",
             "Lots of steps and steep lanes — wear comfortable shoes."
           ],
@@ -1445,6 +1453,14 @@
               "name": "Piazza Duomo (outside only)",
               "note": "Beautiful central square — enjoy the architecture without entering the cathedral.",
               "priority": "top"
+            },
+            {
+              "name": "Cloister of Paradise (Chiostro del Paradiso)",
+              "note": "A 13th-century cloister with white interlaced Arab-Norman arches around a palm garden, entered from the cathedral steps. 20–30 min. The ticket route also passes through the crypt and the cathedral — walk through quickly if you prefer.",
+              "openingHours": "Winter hours vary by source (10:00–17:00, or 10:00–13:00 & 14:30–16:30). Your 11:30–1:30 slot fits either — go before lunch.",
+              "tickets": "≈ €3 (cathedral complex ticket, buy on site)",
+              "priority": "optional",
+              "source": "your Dec 8 list"
             },
             {
               "name": "Amalfi waterfront and harbor",
@@ -1495,6 +1511,9 @@
               "license": "CC BY 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costa_di_Amalfi_-_Italia.jpg"
             }
+          ],
+          "tips": [
+            "If the tour gives you under 1.5 hours here, skip the cloister and keep lunch — December restaurant options are limited."
           ]
         },
         {
@@ -1507,21 +1526,24 @@
           "description": "A peaceful hilltop town with some of the most spectacular views of the coastline — different from Positano and Amalfi.",
           "subPlaces": [
             {
-              "name": "Villa Rufolo",
-              "note": "Gardens, terraces and panoramic coastal views. First choice for your group.",
-              "openingHours": "Winter hours on Dec 15: 9 AM–5 PM, last admission 4:30 PM (amalfimap.com)",
-              "tickets": "≈ €8",
-              "priority": "top"
+              "name": "Villa Cimbrone & Terrace of Infinity",
+              "note": "Go here first. One of the most spectacular viewpoints in Italy, framed by marble busts, plus the gardens. 15–20 min walk from the centre (mostly flat lanes, some steps). Allow ≈ 1h15 including the walk.",
+              "priority": "top",
+              "openingHours": "Gardens open year-round from 9:00 until around sunset in winter (≈ 4:30–5:30 PM) — check on the day.",
+              "tickets": "≈ €7–10, buy at the gate (no booking needed)",
+              "source": "your Dec 8 list"
             },
             {
-              "name": "Terrazza dell'Infinito at Villa Cimbrone",
-              "note": "One of the most spectacular viewpoints in Italy, framed by marble busts. 15–20 min uphill walk from the centre. Check garden access in December.",
-              "priority": "top (if open)"
+              "name": "Villa Rufolo",
+              "note": "If time allows after Cimbrone: gardens, terraces and coastal views right off the main square, 30–40 min.",
+              "openingHours": "Winter hours on Dec 15: 9 AM–5 PM, last admission 4:30 PM (amalfimap.com)",
+              "tickets": "≈ €8",
+              "priority": "if time"
             },
             {
               "name": "Belvedere Principessa di Piemonte",
               "note": "Public viewpoint; good alternative if no time for the villas.",
-              "priority": "top"
+              "priority": "alternative"
             },
             {
               "name": "Piazza Vescovado",
@@ -1534,12 +1556,20 @@
             "time": "~30 min (1:30 → 2:00)"
           },
           "tips": [
-            "Only one hour? Prioritize Villa Rufolo. 90 minutes and Cimbrone open? Do the Infinity Terrace.",
+            "Suggested order: 2:00 walk to Villa Cimbrone → 2:20–3:15 gardens & Infinity Terrace → 3:35 back at Piazza Vescovado → Villa Rufolo until ~4:00 (last entry 4:30) if your tour allows.",
+            "Short on time? Do Cimbrone only — it's the better view. Sunset is ≈ 4:35 PM.",
             "Carry a warm jacket — Ravello is higher and cooler."
           ],
           "mapsQuery": "Villa Rufolo Ravello",
           "sheetRef": "15th Pos,Amalfi,Ravello!66-87,128-138",
           "photos": [
+            {
+              "src": "public/images/ravello-3.jpg",
+              "alt": "Ravello",
+              "author": "Jensens",
+              "license": "Public domain",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_Cimbrone_Ravello_II.jpg"
+            },
             {
               "src": "public/images/ravello-1.jpg",
               "alt": "Ravello",
@@ -1553,13 +1583,6 @@
               "author": "Istvánka",
               "license": "CC BY-SA 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ravello_Villa_Rufolo.JPG"
-            },
-            {
-              "src": "public/images/ravello-3.jpg",
-              "alt": "Ravello",
-              "author": "Jensens",
-              "license": "Public domain",
-              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_Cimbrone_Ravello_II.jpg"
             }
           ]
         }

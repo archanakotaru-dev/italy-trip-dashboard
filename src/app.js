@@ -206,7 +206,7 @@ function renderPlace(place, index) {
     <h4>Must-see here</h4>
     <ul class="sub-places">
       ${place.subPlaces.map((s) => `<li>
-        <strong>${esc(s.name)}</strong> ${s.priority ? tag(s.priority === 'top' ? 'top 3' : s.priority, 'lemon') : ''}
+        <strong>${esc(s.name)}</strong> ${s.priority ? tag(s.priority === 'top' ? 'must-see' : s.priority, 'lemon') : ''}
         <span>${esc(s.note)}</span>
         ${s.openingHours ? `<span class="muted">Hours: ${esc(s.openingHours)}</span>` : ''}
         ${s.tickets ? `<span class="muted">Tickets: ${esc(s.tickets)}</span>` : ''}
