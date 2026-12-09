@@ -16,8 +16,8 @@
       "Rome",
       "Sorrento",
       "Amalfi Coast",
-      "Capri",
-      "Naples or Rome (free day)",
+      "Capri (Naples if bad weather)",
+      "Back to Rome (extra day)",
       "Fly home from FCO"
     ],
     "overviewPlan": [
@@ -43,13 +43,14 @@
       },
       {
         "date": "2026-12-16",
-        "plan": "Capri Island",
+        "plan": "Capri Island (Naples if bad weather)",
         "sheetRef": "Italy Trip Itinerary!7"
       },
       {
         "date": "2026-12-17",
-        "plan": "Naples, shopping and Return back to Rome",
-        "sheetRef": "Italy Trip Itinerary!8"
+        "plan": "Back to Rome by 1 PM: Pantheon, Via Margutta, Pincio sunset, Villa Borghese",
+        "sheetRef": "Italy Trip Itinerary!8",
+        "sheetPlan": "Naples, shopping and Return back to Rome"
       },
       {
         "date": "2026-12-18",
@@ -85,11 +86,11 @@
         "nights": [
           "2026-12-17"
         ],
-        "note": "Confirmed by you (Dec 4). Last night before the 8:30 AM flight from FCO.",
+        "note": "Confirmed by you (Dec 4). Via degli Artisti, near Via Veneto / Piazza Barberini. Last night before the 8:30 AM flight from FCO.",
         "mapsQuery": "Hotel Degli Artisti Rome"
       }
     ],
-    "answersApplied": "2026-12-04: Rome hotel = NH Collection Roma Giustiniano both nights; Sorrento = Grand Hotel Aminta; Dec 14 private transfer; Colosseum tour 10:30 AM; flight FCO 8:30 AM Dec 18; Dec 17 undecided; no cost estimate. Dec 17 hotel = Hotel Degli Artisti (added later).",
+    "answersApplied": "2026-12-04: Rome hotel = NH Collection Roma Giustiniano both nights; Sorrento = Grand Hotel Aminta; Dec 14 private transfer; Colosseum tour 10:30 AM; flight FCO 8:30 AM Dec 18; Dec 17 undecided; no cost estimate. Dec 17 hotel = Hotel Degli Artisti (added later). | 2026-12-08: Dec 17 is now a Rome day (early transfer from Sorrento).",
     "flightHome": {
       "date": "2026-12-18",
       "time": "8:30 AM",
@@ -1045,12 +1046,12 @@
         },
         {
           "time": "3:25 PM",
-          "activity": "Sedile Dominova",
+          "activity": "Sedile Dominova (optional)",
           "sheetRef": "14th Sorrento!27"
         },
         {
           "time": "3:40 PM",
-          "activity": "Cloister of San Francesco",
+          "activity": "Cloister of San Francesco (optional)",
           "sheetRef": "14th Sorrento!35"
         },
         {
@@ -1060,7 +1061,7 @@
         },
         {
           "time": "4:30 PM",
-          "activity": "Piazza della Vittoria",
+          "activity": "Piazza della Vittoria (optional)",
           "sheetRef": "14th Sorrento!53"
         },
         {
@@ -1108,7 +1109,8 @@
           "description": "Your Sorrento base for three nights (Dec 14–16). It sits on the hillside above the town, so you'll use the hotel shuttle or a taxi to reach the centre.",
           "tips": [
             "Ask reception for the shuttle timetable to Piazza Tasso and back.",
-            "Ask for a taxi number for the return from Marina Grande in the evening."
+            "Ask for a taxi number for the return from Marina Grande in the evening.",
+            "Confirm the winter shuttle times, especially the last shuttle back up in the evening."
           ],
           "mapsQuery": "Grand Hotel Aminta Sorrento",
           "source": "you",
@@ -1147,7 +1149,8 @@
               "license": "CC BY-SA 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Tasso_-_Sorrento_BW_2013-05-12.jpg"
             }
-          ]
+          ],
+          "priority": "must-see"
         },
         {
           "id": "vallone-dei-mulini",
@@ -1171,6 +1174,10 @@
               "license": "CC BY-SA 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valle_dei_Mulini_(Sorrento)_1.JPG"
             }
+          ],
+          "priority": "must-see",
+          "tips": [
+            "Seen from the railing above only, a 5-minute photo stop."
           ]
         },
         {
@@ -1195,7 +1202,8 @@
               "license": "CC BY-SA 4.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_San_Cesareo_(Sorrento),_2008_(02).jpg"
             }
-          ]
+          ],
+          "priority": "must-see"
         },
         {
           "id": "sedile-dominova",
@@ -1219,6 +1227,10 @@
               "license": "CC BY-SA 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorrento_Sedile_Dominova_BW_2013-05-12_14-10-51.JPG"
             }
+          ],
+          "priority": "optional",
+          "tips": [
+            "It's right on Via San Cesareo, so just look in as you pass."
           ]
         },
         {
@@ -1243,13 +1255,16 @@
               "license": "CC BY-SA 4.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiostro_di_San_Francesco_(Sorrento)_WLM24_(04).jpg"
             }
+          ],
+          "priority": "optional",
+          "tips": [
+            "Free entry. Listed hours vary by source (roughly 8 or 9 AM to 6 PM), so 3:40 PM should be fine. Skip it if you're running late."
           ]
         },
         {
           "id": "villa-comunale",
           "name": "Villa Comunale di Sorrento",
           "category": "viewpoint",
-          "badge": "Must-see viewpoint",
           "timeSlot": "4:00 PM",
           "duration": "25–30 minutes",
           "description": "One of Sorrento's best panoramic spots. Enjoy views across the Bay of Naples toward Mount Vesuvius and the harbor below. It's especially lovely in the late afternoon.",
@@ -1268,6 +1283,10 @@
               "license": "CC0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_beach_huts_at_the_port_of_Sorrento,_from_Villa_Comunale,_2010.jpg"
             }
+          ],
+          "priority": "must-see",
+          "tips": [
+            "Sunset is ≈ 4:36 PM on Dec 14, so stay until then for the best light over the bay and Vesuvius."
           ]
         },
         {
@@ -1299,6 +1318,10 @@
               "license": "CC BY-SA 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coast_of_Sorrento_-_Campania_-_Italy_-_July_12th_2013_-_01.jpg"
             }
+          ],
+          "priority": "optional",
+          "tips": [
+            "Another sea view on the way down to Marina Grande; skip it if it's getting dark."
           ]
         },
         {
@@ -1316,7 +1339,8 @@
           "mapsQuery": "Marina Grande Sorrento",
           "sheetRef": "14th Sorrento!59-65,78",
           "tips": [
-            "Getting back up: taxi from Marina Grande to the hotel (walking uphill to the hotel isn't practical)."
+            "Getting back up: taxi from Marina Grande to the hotel (walking uphill to the hotel isn't practical).",
+            "It will be dark by the time you arrive. Many seafront restaurants close in winter, so check opening hours with the hotel before you go."
           ],
           "photos": [
             {
@@ -1326,7 +1350,8 @@
               "license": "CC0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Marina_Grande_from_SS145_at_golden_hour,_Sorrento,_2010.jpg"
             }
-          ]
+          ],
+          "priority": "must-see"
         }
       ],
       "tabLabel": "Sorrento"
@@ -1620,91 +1645,14 @@
       "dayNumber": 5,
       "date": "2026-12-16",
       "weekday": "Wednesday",
-      "title": "Capri & Anacapri",
-      "city": "Capri",
+      "title": "Capri & Anacapri (Naples if bad weather)",
+      "city": "Capri, or Naples if the weather is bad",
       "hotel": "Grand Hotel Aminta",
       "intro": [
         "Full-day trip from Sorrento using the ferry, local buses and the funicular. Cover both Capri town and Anacapri.",
-        "Capri town: Piazzetta, Gardens of Augustus, Faraglioni viewpoints. Anacapri: Monte Solaro chairlift, Villa San Michele and hilltop scenery. You need local buses or taxis between the two."
+        "Capri town: Piazzetta, Gardens of Augustus, Faraglioni viewpoints. Anacapri: Monte Solaro chairlift, Villa San Michele and hilltop scenery. You need local buses or taxis between the two.",
+        "Weather back-up: if the ferries don't run or the forecast is bad, switch to Plan B (Naples) with the buttons below."
       ],
-      "blocks": {
-        "morning": "Ferry 7:45 AM, funicular & bus to Anacapri, Villa San Michele 9:30–10:30, Monte Solaro 10:30–12:00.",
-        "afternoon": "Lunch in Anacapri 12:00–12:45, bus to Capri town, Piazzetta 1:30–2:00, Gardens of Augustus 2:00–2:45, Via Camerelle & Tragara 2:45–3:45.",
-        "evening": "Coffee & photos 3:45–4:30, back to Marina Grande 4:30–5:30, ferry to Sorrento 6:40 PM."
-      },
-      "schedule": [
-        {
-          "time": "7:00 AM",
-          "activity": "Taxi from Grand Hotel Aminta to the port",
-          "estimated": true
-        },
-        {
-          "time": "7:15 AM",
-          "activity": "Reach Sorrento ferry port",
-          "sheetRef": "16th Capri Island!180"
-        },
-        {
-          "time": "7:45 AM",
-          "activity": "Ferry to Capri",
-          "sheetRef": "16th Capri Island!181"
-        },
-        {
-          "time": "8:15–9:15 AM",
-          "activity": "Arrive, funicular and transfer toward Anacapri",
-          "sheetRef": "16th Capri Island!182"
-        },
-        {
-          "time": "9:30–10:30 AM",
-          "activity": "Villa San Michele",
-          "sheetRef": "16th Capri Island!183"
-        },
-        {
-          "time": "10:30 AM–12:00 PM",
-          "activity": "Monte Solaro chairlift and viewpoints",
-          "sheetRef": "16th Capri Island!184"
-        },
-        {
-          "time": "12:00–12:45 PM",
-          "activity": "Lunch in Anacapri",
-          "sheetRef": "16th Capri Island!185"
-        },
-        {
-          "time": "12:45–1:30 PM",
-          "activity": "Bus to Capri town",
-          "sheetRef": "16th Capri Island!186"
-        },
-        {
-          "time": "1:30–2:00 PM",
-          "activity": "Piazzetta and historic streets",
-          "sheetRef": "16th Capri Island!187"
-        },
-        {
-          "time": "2:00–2:45 PM",
-          "activity": "Gardens of Augustus",
-          "sheetRef": "16th Capri Island!188"
-        },
-        {
-          "time": "2:45–3:45 PM",
-          "activity": "Via Camerelle and Tragara viewpoint",
-          "sheetRef": "16th Capri Island!189"
-        },
-        {
-          "time": "3:45–4:30 PM",
-          "activity": "Relax, coffee and photographs",
-          "sheetRef": "16th Capri Island!190"
-        },
-        {
-          "time": "4:30–5:30 PM",
-          "activity": "Return toward Marina Grande",
-          "sheetRef": "16th Capri Island!191"
-        },
-        {
-          "time": "6:40 PM",
-          "activity": "Ferry back to Sorrento",
-          "sheetRef": "16th Capri Island!192"
-        }
-      ],
-      "scheduleNote": "Planning targets, not guaranteed connections. Winter ferry schedules are reduced — confirm the return sailing before buying outbound tickets. Alternative outbound: 9:25 AM.",
       "places": [
         {
           "id": "sorrento-ferry",
@@ -2030,50 +1978,41 @@
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il_Funiculare_from_Marina_Grande_to_Capri_2013.jpg"
             }
           ]
-        }
-      ],
-      "tips": [
-        "Top five: Monte Solaro chairlift, Gardens of Augustus, Tragara viewpoint, Villa San Michele, Piazzetta.",
-        "Don't try to cover every attraction.",
-        "December ferry schedules are limited and weather-dependent."
-      ],
-      "tabLabel": "Capri"
-    },
-    {
-      "id": "day6",
-      "dayNumber": 6,
-      "date": "2026-12-17",
-      "weekday": "Thursday",
-      "title": "Free day — Naples or back to Rome",
-      "city": "Sorrento → Naples or Rome → Rome",
-      "hotel": "Hotel Degli Artisti",
-      "intro": [
-        "Overview tab: 'Naples, shopping and Return back to Rome'. The day tab is empty and you haven't decided yet, so everything below is a suggestion, not from your sheet.",
-        "Either way, end the day at Hotel Degli Artisti in Rome: your flight leaves FCO at 8:30 AM on Dec 18."
-      ],
-      "suggestions": "PENDING — to be written after your answers",
-      "places": [
+        },
+        {
+          "id": "transfer-sorrento-naples",
+          "option": "opt-naples",
+          "name": "Van to Naples",
+          "category": "transport",
+          "timeSlot": "≈8:45–10:00 AM",
+          "duration": "≈1h–1h15 (≈47 km)",
+          "description": "Go by road, which bad weather at sea doesn't affect. A private van for the day is easiest for 6; the Circumvesuviana train (≈70 min to Napoli Garibaldi) is the cheap alternative but gets crowded.",
+          "priority": null,
+          "mapsQuery": "Piazza del Gesù Nuovo Naples",
+          "photos": [],
+          "tips": [
+            "Ask the hotel to book a van for the day the evening before, once you know Capri is off.",
+            "Ask to be dropped at Piazza del Gesù Nuovo, the start of Spaccanapoli."
+          ],
+          "source": "you",
+          "transportFromPrevious": {
+            "from": "Grand Hotel Aminta",
+            "mode": "Private van (book the day before)",
+            "distanceKm": "≈47",
+            "time": "1h–1h15",
+            "estimated": true
+          }
+        },
         {
           "id": "spaccanapoli",
           "option": "opt-naples",
           "name": "Spaccanapoli",
           "category": "sight",
-          "timeSlot": "10:30 AM–12:30 PM",
-          "duration": "≈2 hours with San Gregorio Armeno",
-          "description": "The long straight street that cuts through Naples' historic centre (a UNESCO site), packed with street life, pastry shops and tiny workshops. It's the best way to feel the city in a couple of hours.",
-          "transportFromPrevious": {
-            "from": "Grand Hotel Aminta",
-            "mode": "Private transfer or taxi",
-            "distanceKm": "≈50",
-            "time": "≈1h15",
-            "estimated": true
-          },
-          "tips": [
-            "Busy and crowded — keep bags zipped and in front.",
-            "Try a sfogliatella pastry."
-          ],
+          "timeSlot": "10:00–11:30 AM",
+          "duration": "≈1.5 hours",
+          "description": "Naples' historic centre (a UNESCO site): narrow streets, local cafés, traditional shops and real Neapolitan street life.",
+          "priority": "must-see",
           "mapsQuery": "Spaccanapoli Naples",
-          "isSuggestion": true,
           "photos": [
             {
               "src": "public/images/spaccanapoli-1.jpg",
@@ -2089,54 +2028,120 @@
               "license": "CC BY-SA 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portale_in_Via_Benedetto_Croce_a_Napoli.jpg"
             }
-          ]
+          ],
+          "tips": [
+            "Breakfast stop: sfogliatella and an espresso standing at the bar.",
+            "Via San Gregorio Armeno, the famous nativity-figure street, crosses it; at its busiest in December.",
+            "Keep bags zipped and in front."
+          ],
+          "source": "you"
         },
         {
-          "id": "san-gregorio-armeno",
+          "id": "napoli-sotterranea",
           "option": "opt-naples",
-          "name": "Via San Gregorio Armeno",
-          "category": "shopping",
-          "timeSlot": "≈11:30 AM",
-          "duration": "30–45 min",
-          "description": "Naples' famous 'Christmas alley', lined with workshops making hand-crafted nativity figures. December is the best time of year to see it.",
+          "name": "Napoli Sotterranea (Naples Underground)",
+          "category": "sight",
+          "timeSlot": "12:00–1:30 PM",
+          "duration": "≈1.5 hours (guided)",
+          "description": "A guided walk about 40 m underground through Greek-Roman cisterns, tunnels and WWII air-raid shelters, plus a hidden Roman theatre. Fully indoors, so it's ideal on a rainy day.",
+          "priority": "must-see",
+          "mapsQuery": "Napoli Sotterranea Piazza San Gaetano 68",
+          "photos": [
+            {
+              "src": "public/images/napoli-sotterranea-1.jpg",
+              "alt": "Napoli Sotterranea",
+              "author": "Lalupa",
+              "license": "CC BY-SA 4.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Napoli_sotterranea_s_Gaetano_cisterna_1030795.JPG"
+            }
+          ],
+          "tips": [
+            "Book the 12:00 English tour; English tours run roughly every 2 hours. About €10 at the door or €15 online.",
+            "Be at Piazza San Gaetano 68 by 11:30.",
+            "One passage is very narrow (candlelit); it's optional if anyone is claustrophobic."
+          ],
+          "source": "you",
           "transportFromPrevious": {
             "from": "Spaccanapoli",
             "mode": "Walk",
-            "time": "2–5 min",
+            "distanceKm": "≈0.3",
+            "time": "≈5 min",
             "estimated": true
-          },
-          "tips": [
-            "Very crowded in December — agree a meeting point as a group."
-          ],
-          "mapsQuery": "Via San Gregorio Armeno Naples",
-          "isSuggestion": true,
+          }
+        },
+        {
+          "id": "pizza-lunch-naples",
+          "option": "opt-naples",
+          "name": "Neapolitan pizza lunch on Via dei Tribunali",
+          "category": "restaurant",
+          "timeSlot": "1:30–2:45 PM",
+          "duration": "≈1 hour",
+          "description": "The authentic food experience: real Neapolitan pizza (and fried pizza) on the street where it's made best, right outside the Underground exit.",
+          "priority": "must-see",
+          "mapsQuery": "pizzeria Via dei Tribunali Naples",
           "photos": [
             {
-              "src": "public/images/san-gregorio-armeno-1.jpg",
-              "alt": "Via San Gregorio Armeno",
-              "author": "Luca Aless",
-              "license": "CC BY-SA 4.0",
-              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Napoli_-_Via_San_Gregorio_Armeno.JPG"
+              "src": "public/images/neapolitan-pizza-1.jpg",
+              "alt": "Neapolitan pizza",
+              "author": "Bex Walton from London, England",
+              "license": "CC BY 2.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg"
             }
-          ]
+          ],
+          "tips": [
+            "Famous names (Sorbillo; Di Matteo for fried pizza) have queues: put your name down and wait, it moves fast.",
+            "Dec 16 is the San Gennaro feast at the nearby Cathedral, so expect extra crowds around Via Duomo."
+          ],
+          "source": "you",
+          "transportFromPrevious": {
+            "from": "Napoli Sotterranea",
+            "mode": "Walk",
+            "distanceKm": "<0.2",
+            "time": "1–2 min",
+            "estimated": true
+          }
+        },
+        {
+          "id": "via-toledo",
+          "option": "opt-naples",
+          "name": "Via Toledo",
+          "category": "shopping",
+          "timeSlot": "3:05–4:00 PM",
+          "duration": "≈1 hour",
+          "description": "Naples' main shopping street: Italian fashion, street food and local desserts. Try babà or a sfogliatella here if you didn't earlier.",
+          "priority": "must-see",
+          "mapsQuery": "Via Toledo Naples",
+          "photos": [
+            {
+              "src": "public/images/via-toledo-1.jpg",
+              "alt": "Via Toledo",
+              "author": "José Luiz",
+              "license": "CC BY-SA 4.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_Toledo_near_Piazza_del_Plebiscito_-_Naples_-_Italy_2015.JPG"
+            }
+          ],
+          "tips": [
+            "Look in at Toledo metro station, often called one of Europe's most beautiful (free with a metro ticket)."
+          ],
+          "source": "you",
+          "transportFromPrevious": {
+            "from": "Via dei Tribunali",
+            "mode": "Walk (or taxi if raining)",
+            "distanceKm": "≈1.5",
+            "time": "≈20 min",
+            "estimated": true
+          }
         },
         {
           "id": "galleria-umberto",
           "option": "opt-naples",
-          "name": "Galleria Umberto I & Via Toledo",
+          "name": "Galleria Umberto I",
           "category": "shopping",
-          "timeSlot": "1:45–3:15 PM",
-          "duration": "≈1.5 hours",
-          "description": "A grand 19th-century glass-domed shopping arcade, next to Via Toledo, Naples' main shopping street. Covered, so it also works in the rain.",
-          "transportFromPrevious": {
-            "from": "Via San Gregorio Armeno",
-            "mode": "Walk or taxi",
-            "distanceKm": "≈1.5",
-            "time": "20 min walk",
-            "estimated": true
-          },
+          "timeSlot": "4:00–4:30 PM",
+          "duration": "30 min",
+          "description": "A grand 19th-century glass-domed shopping arcade off Via Toledo. Covered, so it's ideal for shopping and photos in the rain.",
+          "priority": "must-see",
           "mapsQuery": "Galleria Umberto I Naples",
-          "isSuggestion": true,
           "photos": [
             {
               "src": "public/images/galleria-umberto-1.jpg",
@@ -2145,115 +2150,427 @@
               "license": "CC BY-SA 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_of_Galleria_Umberto_I_-_Naples_2013-05-16_14-11-46_1_DxO.jpg"
             }
-          ]
+          ],
+          "tips": [
+            "Best photo: stand under the centre of the dome."
+          ],
+          "source": "you",
+          "transportFromPrevious": {
+            "from": "Via Toledo",
+            "mode": "Walk",
+            "distanceKm": "≈0.2",
+            "time": "≈3 min",
+            "estimated": true
+          }
         },
         {
-          "id": "naples-train",
+          "id": "piazza-del-plebiscito",
           "option": "opt-naples",
-          "name": "Train Napoli Centrale → Roma Termini",
-          "category": "transport",
-          "timeSlot": "≈4:30–5:45 PM",
-          "duration": "≈1h10 high-speed",
-          "description": "Trenitalia Frecciarossa and Italo run frequent high-speed trains. Book six seats together in advance.",
+          "name": "Piazza del Plebiscito",
+          "category": "sight",
+          "timeSlot": "4:30–4:50 PM",
+          "duration": "20 min",
+          "description": "Naples' grandest square, lined by the Royal Palace. A quick look and photos from outside; the palace interior is skipped.",
+          "priority": "must-see",
+          "mapsQuery": "Piazza del Plebiscito Naples",
+          "photos": [
+            {
+              "src": "public/images/piazza-del-plebiscito-1.jpg",
+              "alt": "Piazza del Plebiscito",
+              "author": "Baku",
+              "license": "CC BY-SA 4.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:P.Plebiscito_Napoli.jpg"
+            }
+          ],
+          "tips": [
+            "It's lit up after dark, which is about when you'll be there."
+          ],
+          "source": "you",
           "transportFromPrevious": {
             "from": "Galleria Umberto I",
-            "mode": "Taxi",
-            "distanceKm": "≈2.5",
-            "time": "≈15 min",
+            "mode": "Walk",
+            "distanceKm": "≈0.3",
+            "time": "≈5 min",
             "estimated": true
-          },
-          "tips": [
-            "Luggage for six on a train is work — consider sending bags ahead with a transfer, or do the whole day by private van (Sorrento → Naples → Rome)."
-          ],
-          "mapsQuery": "Napoli Centrale",
-          "isSuggestion": true,
-          "photos": [
-            {
-              "src": "public/images/naples-train-1.jpg",
-              "alt": "Train Napoli Centrale → Roma Termini",
-              "author": "Nasreddine Nas'h",
-              "license": "CC BY-SA 4.0",
-              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gare_ferroviaire_de_Naples-Centrale.jpg"
-            }
-          ]
+          }
         },
         {
-          "id": "castel-sant-angelo",
-          "option": "opt-rome",
-          "name": "Castel Sant'Angelo & Ponte Sant'Angelo",
-          "category": "sight",
-          "timeSlot": "2:00–3:00 PM",
-          "duration": "≈1 hour",
-          "description": "Hadrian's round mausoleum turned papal fortress, with an angel-lined bridge over the Tiber in front. Beautiful from outside; the rooftop terrace has great views if you go in.",
+          "id": "transfer-naples-sorrento",
+          "option": "opt-naples",
+          "name": "Van back to Sorrento",
+          "category": "transport",
+          "timeSlot": "≈5:00–6:30 PM",
+          "duration": "≈1h15–1h30 (rush hour)",
+          "description": "Pick-up near Piazza del Plebiscito, then back to the hotel for dinner in Sorrento.",
+          "priority": null,
+          "mapsQuery": "Grand Hotel Aminta Sorrento",
+          "photos": [],
+          "tips": [
+            "Agree the pick-up point with the driver in the morning."
+          ],
+          "source": "you",
           "transportFromPrevious": {
-            "from": "Hotel Degli Artisti",
-            "mode": "Walk or taxi",
-            "time": "Depends on route — check in Google Maps",
+            "from": "Piazza del Plebiscito",
+            "mode": "Private van",
+            "distanceKm": "≈50",
+            "time": "1h15–1h30",
             "estimated": true
+          }
+        }
+      ],
+      "tabLabel": "Capri",
+      "options": [
+        {
+          "id": "opt-capri",
+          "shortLabel": "☀️ Capri",
+          "label": "Plan A: Capri & Anacapri",
+          "summary": "The main plan, from your sheet. Go if the ferries are running and the sea is calm.",
+          "placeIds": [
+            "sorrento-ferry",
+            "villa-san-michele",
+            "monte-solaro",
+            "lunch-anacapri",
+            "piazzetta",
+            "gardens-of-augustus",
+            "via-camerelle",
+            "tragara",
+            "arco-naturale",
+            "blue-grotto",
+            "capri-ferry-back"
+          ],
+          "blocks": {
+            "morning": "Ferry 7:45 AM, funicular & bus to Anacapri, Villa San Michele 9:30–10:30, Monte Solaro 10:30–12:00.",
+            "afternoon": "Lunch in Anacapri 12:00–12:45, bus to Capri town, Piazzetta 1:30–2:00, Gardens of Augustus 2:00–2:45, Via Camerelle & Tragara 2:45–3:45.",
+            "evening": "Coffee & photos 3:45–4:30, back to Marina Grande 4:30–5:30, ferry to Sorrento 6:40 PM."
           },
-          "mapsQuery": "Castel Sant'Angelo",
-          "isSuggestion": true,
-          "photos": [
+          "schedule": [
             {
-              "src": "public/images/castel-sant-angelo-1.jpg",
-              "alt": "Castel Sant'Angelo & Ponte Sant'Angelo",
-              "author": "Livioandronico2013",
-              "license": "CC BY-SA 4.0",
-              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_Night.jpg"
+              "time": "7:00 AM",
+              "activity": "Taxi from Grand Hotel Aminta to the port",
+              "estimated": true
             },
             {
-              "src": "public/images/castel-sant-angelo-2.jpg",
-              "alt": "Castel Sant'Angelo & Ponte Sant'Angelo",
-              "author": "Jebulon",
-              "license": "CC0",
-              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sant%27Angelo_bridge,_dusk,_Rome,_Italy.jpg"
+              "time": "7:15 AM",
+              "activity": "Reach Sorrento ferry port",
+              "sheetRef": "16th Capri Island!180"
+            },
+            {
+              "time": "7:45 AM",
+              "activity": "Ferry to Capri",
+              "sheetRef": "16th Capri Island!181"
+            },
+            {
+              "time": "8:15–9:15 AM",
+              "activity": "Arrive, funicular and transfer toward Anacapri",
+              "sheetRef": "16th Capri Island!182"
+            },
+            {
+              "time": "9:30–10:30 AM",
+              "activity": "Villa San Michele",
+              "sheetRef": "16th Capri Island!183"
+            },
+            {
+              "time": "10:30 AM–12:00 PM",
+              "activity": "Monte Solaro chairlift and viewpoints",
+              "sheetRef": "16th Capri Island!184"
+            },
+            {
+              "time": "12:00–12:45 PM",
+              "activity": "Lunch in Anacapri",
+              "sheetRef": "16th Capri Island!185"
+            },
+            {
+              "time": "12:45–1:30 PM",
+              "activity": "Bus to Capri town",
+              "sheetRef": "16th Capri Island!186"
+            },
+            {
+              "time": "1:30–2:00 PM",
+              "activity": "Piazzetta and historic streets",
+              "sheetRef": "16th Capri Island!187"
+            },
+            {
+              "time": "2:00–2:45 PM",
+              "activity": "Gardens of Augustus",
+              "sheetRef": "16th Capri Island!188"
+            },
+            {
+              "time": "2:45–3:45 PM",
+              "activity": "Via Camerelle and Tragara viewpoint",
+              "sheetRef": "16th Capri Island!189"
+            },
+            {
+              "time": "3:45–4:30 PM",
+              "activity": "Relax, coffee and photographs",
+              "sheetRef": "16th Capri Island!190"
+            },
+            {
+              "time": "4:30–5:30 PM",
+              "activity": "Return toward Marina Grande",
+              "sheetRef": "16th Capri Island!191"
+            },
+            {
+              "time": "6:40 PM",
+              "activity": "Ferry back to Sorrento",
+              "sheetRef": "16th Capri Island!192"
             }
+          ],
+          "scheduleNote": "Planning targets, not guaranteed connections. Winter ferry schedules are reduced — confirm the return sailing before buying outbound tickets. Alternative outbound: 9:25 AM.",
+          "tips": [
+            "Top five: Monte Solaro chairlift, Gardens of Augustus, Tragara viewpoint, Villa San Michele, Piazzetta.",
+            "Don't try to cover every attraction.",
+            "December ferry schedules are limited and weather-dependent."
           ]
         },
         {
-          "id": "via-cola-di-rienzo",
-          "option": "opt-rome",
-          "name": "Via Cola di Rienzo",
-          "category": "shopping",
-          "timeSlot": "3:15–4:15 PM",
-          "duration": "≈1 hour",
-          "description": "Prati's main shopping street: mid-range Italian brands and the Castroni food store for last-minute gifts — less touristy than Via del Corso.",
+          "id": "opt-naples",
+          "shortLabel": "🌧️ Naples (bad weather)",
+          "label": "Plan B: Naples (if Capri is off)",
+          "summary": "Use this if the Capri ferries are cancelled or the forecast is bad. It's a road trip, so sea conditions don't matter, and much of it is indoors or covered. Must-sees only: castles and churches are left out.",
+          "placeIds": [
+            "transfer-sorrento-naples",
+            "spaccanapoli",
+            "napoli-sotterranea",
+            "pizza-lunch-naples",
+            "via-toledo",
+            "galleria-umberto",
+            "piazza-del-plebiscito",
+            "transfer-naples-sorrento"
+          ],
+          "blocks": {
+            "morning": "Van to Naples ≈8:45 AM, Spaccanapoli with sfogliatella and espresso 10:00–11:30.",
+            "afternoon": "Napoli Sotterranea tour 12:00–1:30, pizza lunch on Via dei Tribunali, Via Toledo, Galleria Umberto I.",
+            "evening": "Piazza del Plebiscito ≈4:30, van back ≈5:00, dinner in Sorrento."
+          },
+          "schedule": [
+            {
+              "time": "8:45 AM",
+              "activity": "Van from Grand Hotel Aminta to Naples",
+              "estimated": true
+            },
+            {
+              "time": "10:00–11:30 AM",
+              "activity": "Spaccanapoli (sfogliatella and espresso stop)"
+            },
+            {
+              "time": "12:00–1:30 PM",
+              "activity": "Napoli Sotterranea, English guided tour"
+            },
+            {
+              "time": "1:30–2:45 PM",
+              "activity": "Neapolitan pizza lunch, Via dei Tribunali"
+            },
+            {
+              "time": "2:45–3:05 PM",
+              "activity": "Walk or taxi to Via Toledo",
+              "estimated": true
+            },
+            {
+              "time": "3:05–4:00 PM",
+              "activity": "Via Toledo shopping, street food and desserts"
+            },
+            {
+              "time": "4:00–4:30 PM",
+              "activity": "Galleria Umberto I"
+            },
+            {
+              "time": "4:30–4:50 PM",
+              "activity": "Piazza del Plebiscito (outside only)"
+            },
+            {
+              "time": "≈5:00–6:30 PM",
+              "activity": "Van back to Sorrento",
+              "estimated": true
+            },
+            {
+              "time": "Evening",
+              "activity": "Dinner in Sorrento"
+            }
+          ],
+          "scheduleNote": "Left out on purpose (castles, churches or fine-weather only): Cappella Sansevero, Royal Palace interior, Naples Cathedral / San Gennaro, Castel Sant'Elmo & Vomero, Lungomare Caracciolo, Pietrarsa Christmas Market. Times are estimates.",
+          "tips": [
+            "Decide the evening before: check the forecast and ask the hotel whether the morning Capri ferries are expected to run.",
+            "Book the van and the 12:00 Underground tour as soon as you switch to Naples.",
+            "Bring umbrellas; the Galleria and the Underground are covered, the rest is not."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day6",
+      "dayNumber": 6,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "title": "Back to Rome: Pantheon, Via Margutta & Pincio sunset",
+      "city": "Sorrento → Rome",
+      "hotel": "Hotel Degli Artisti",
+      "intro": [
+        "Plans changed on Dec 8: transfer back to Rome in the morning, then a half day of must-sees from 1:00 PM.",
+        "Lunch and the Pantheon first, then north to Via Margutta and Piazza del Popolo, sunset at the Pincio and a walk back through Villa Borghese to the hotel."
+      ],
+      "places": [
+        {
+          "id": "transfer-sorrento-rome",
+          "name": "Private transfer: Sorrento → Rome",
+          "category": "transport",
+          "timeSlot": "≈9:30 AM–1:00 PM",
+          "duration": "≈3–3.5 hours (≈270 km)",
+          "description": "Private transfer back to Rome after a relaxed breakfast in Sorrento. The Rome part of the day starts at about 1:00 PM.",
+          "priority": null,
+          "mapsQuery": "Grand Hotel Aminta Sorrento",
+          "photos": [],
+          "tips": [
+            "Book this transfer if you haven't yet: 6 adults plus luggage needs a van.",
+            "Ask the driver for a coffee stop on the A1 motorway."
+          ],
           "transportFromPrevious": {
-            "from": "Castel Sant'Angelo",
-            "mode": "Walk",
-            "distanceKm": "≈1",
-            "time": "12–15 min",
+            "from": "Grand Hotel Aminta",
+            "mode": "Private transfer (van for 6 + luggage)",
+            "distanceKm": "≈270",
+            "time": "3–3.5 h",
             "estimated": true
           },
-          "mapsQuery": "Via Cola di Rienzo Rome",
-          "isSuggestion": true,
-          "photos": [
-            {
-              "src": "public/images/via-cola-di-rienzo-1.jpg",
-              "alt": "Via Cola di Rienzo",
-              "author": "Unknown author",
-              "license": "Public domain",
-              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_cola_di_rienzo.jpg"
-            }
-          ]
+          "source": "you"
         },
         {
-          "id": "pincio",
-          "option": "opt-rome",
-          "name": "Pincio Terrace",
-          "category": "viewpoint",
-          "timeSlot": "4:30 PM (sunset)",
-          "duration": "30–45 min",
-          "description": "A terrace at the edge of Villa Borghese overlooking Piazza del Popolo and the domes of Rome. A lovely last sunset of the trip.",
+          "id": "hotel-degli-artisti",
+          "name": "Hotel Degli Artisti (drop bags)",
+          "category": "hotel",
+          "timeSlot": "≈1:00 PM",
+          "duration": "15 min",
+          "description": "Your last-night hotel, on Via degli Artisti near Via Veneto and Piazza Barberini. Rooms are usually ready later, so leave the bags and go.",
+          "priority": null,
+          "mapsQuery": "Hotel Degli Artisti Via degli Artisti Rome",
+          "photos": [],
+          "tips": [
+            "Check your booking matches Via degli Artisti 18 — listings show this address.",
+            "Ask reception to book 2 taxis or a van for 4:45 AM tomorrow (FCO)."
+          ],
+          "source": "you"
+        },
+        {
+          "id": "lunch-pantheon",
+          "name": "Authentic Italian lunch near the Pantheon",
+          "category": "restaurant",
+          "timeSlot": "1:30–2:30 PM",
+          "duration": "≈1 hour",
+          "description": "A sit-down Roman lunch in the lanes around the Pantheon: carbonara, cacio e pepe, artichokes in season.",
+          "priority": "must-see",
+          "mapsQuery": "trattoria near Pantheon Rome",
+          "photos": [],
+          "tips": [
+            "For 6 people, book a table, or pick a trattoria on a side street rather than one facing the square.",
+            "Skip any place with photo menus and staff calling you in."
+          ],
           "transportFromPrevious": {
-            "from": "Via Cola di Rienzo",
-            "mode": "Taxi (or 20 min walk + stairs)",
-            "distanceKm": "≈1.5",
+            "from": "Hotel Degli Artisti",
+            "mode": "Taxi (2 cars)",
+            "distanceKm": "≈2",
             "time": "≈10 min",
             "estimated": true
           },
+          "source": "you"
+        },
+        {
+          "id": "pantheon",
+          "name": "Pantheon",
+          "category": "sight",
+          "timeSlot": "2:30–3:00 PM",
+          "duration": "30 min",
+          "description": "Rome's best-preserved ancient temple, nearly 2,000 years old, with the famous open oculus in its concrete dome.",
+          "priority": "must-see",
+          "mapsQuery": "Pantheon Rome",
+          "photos": [
+            {
+              "src": "public/images/pantheon-1.jpg",
+              "alt": "Pantheon, Rome",
+              "author": "NikonZ7II",
+              "license": "CC BY-SA 4.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg"
+            }
+          ],
+          "tips": [
+            "Ticket €7 since July 2026 (free under 18); buy timed tickets on the Musei Italiani site or app. Open about 9:00–19:00.",
+            "Optional coffee next door: Sant'Eustachio Il Caffè or Tazza d'Oro."
+          ],
+          "transportFromPrevious": {
+            "from": "Lunch nearby",
+            "mode": "Walk",
+            "distanceKm": "≈0.1–0.3",
+            "time": "1–5 min",
+            "estimated": true
+          },
+          "source": "you"
+        },
+        {
+          "id": "via-margutta",
+          "name": "Via Margutta",
+          "category": "shopping",
+          "timeSlot": "3:25–3:55 PM",
+          "duration": "25 min",
+          "description": "The quiet, ivy-covered artists' street from 'Roman Holiday', with galleries, studios and courtyards. One of Rome's most photogenic streets.",
+          "priority": "must-see",
+          "mapsQuery": "Via Margutta Rome",
+          "photos": [
+            {
+              "src": "public/images/via-margutta-1.jpg",
+              "alt": "Via Margutta",
+              "author": "User:Stephen Sommerhalter",
+              "license": "CC BY-SA 3.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_Marguta_Rome.jpg"
+            }
+          ],
+          "tips": [
+            "Best for group photos; it's quiet and the light is soft in the late afternoon."
+          ],
+          "transportFromPrevious": {
+            "from": "Pantheon (up Via del Corso)",
+            "mode": "Walk",
+            "distanceKm": "≈1.6",
+            "time": "20–25 min",
+            "estimated": true
+          },
+          "source": "you"
+        },
+        {
+          "id": "piazza-del-popolo",
+          "name": "Piazza del Popolo",
+          "category": "sight",
+          "timeSlot": "4:00–4:15 PM",
+          "duration": "10 min",
+          "description": "A huge oval square with an Egyptian obelisk and twin churches, at the foot of the Pincio hill. You pass straight through it.",
+          "priority": "must-see",
+          "mapsQuery": "Piazza del Popolo Rome",
+          "photos": [
+            {
+              "src": "public/images/piazza-del-popolo-1.jpg",
+              "alt": "Piazza del Popolo",
+              "author": "Apaleutos25",
+              "license": "CC BY-SA 4.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo,_Roma_(Rome).jpg"
+            }
+          ],
+          "tips": [
+            "Climb the ramps on the east side of the square to reach the Pincio terrace in about 10 minutes."
+          ],
+          "transportFromPrevious": {
+            "from": "Via Margutta",
+            "mode": "Walk",
+            "distanceKm": "≈0.3",
+            "time": "≈5 min",
+            "estimated": true
+          },
+          "isSuggestion": true
+        },
+        {
+          "id": "pincio",
+          "name": "Pincio Terrace (sunset)",
+          "category": "viewpoint",
+          "timeSlot": "4:25–4:55 PM",
+          "duration": "30 min",
+          "description": "A terrace at the edge of Villa Borghese overlooking Piazza del Popolo and the domes of Rome. A lovely last sunset of the trip.",
+          "priority": "must-see",
           "mapsQuery": "Terrazza del Pincio Rome",
-          "isSuggestion": true,
           "photos": [
             {
               "src": "public/images/pincio-1.jpg",
@@ -2269,128 +2586,166 @@
               "license": "CC BY-SA 4.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo_in_Rome_(1).jpg"
             }
-          ]
+          ],
+          "tips": [
+            "Sunset is about 4:40 PM — be on the terrace by 4:30.",
+            "St Peter's dome is right on the skyline."
+          ],
+          "transportFromPrevious": {
+            "from": "Piazza del Popolo",
+            "mode": "Walk (ramps/stairs)",
+            "distanceKm": "≈0.4",
+            "time": "≈10 min",
+            "estimated": true
+          },
+          "source": "you"
         },
         {
-          "id": "galleria-sordi",
-          "option": "opt-rain",
-          "name": "Galleria Alberto Sordi",
-          "category": "shopping",
-          "timeSlot": "Rain plan",
-          "description": "An elegant covered Art Nouveau arcade on Via del Corso — shops and cafés, dry in any weather.",
-          "mapsQuery": "Galleria Alberto Sordi Rome",
-          "isSuggestion": true,
+          "id": "villa-borghese",
+          "name": "Villa Borghese gardens (walk back)",
+          "category": "viewpoint",
+          "timeSlot": "4:55–5:20 PM",
+          "duration": "≈25 min",
+          "description": "Rome's big central park, joined to the Pincio. Walk through the gardens to Porta Pinciana; from there it's a few minutes down Via Veneto to the hotel.",
+          "priority": "must-see",
+          "mapsQuery": "Villa Borghese Rome",
           "photos": [
             {
-              "src": "public/images/galleria-sordi-1.jpg",
-              "alt": "Galleria Alberto Sordi",
-              "author": "Julien1978",
-              "license": "CC BY-SA 3.0",
-              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galleria_Alberto_Sordi_(Rome_5)..jpg"
+              "src": "public/images/villa-borghese-1.jpg",
+              "alt": "Villa Borghese gardens",
+              "author": "Oursana",
+              "license": "CC0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ingresso_monumentale_di_Villa_Borghese_a_Roma_su_piazzale_Flaminio_2018-02.jpg"
             }
-          ]
+          ],
+          "tips": [
+            "It gets dark fast after sunset, so stay on the main lit avenues, or take a taxi from Piazza del Popolo if the group is tired."
+          ],
+          "transportFromPrevious": {
+            "from": "Pincio Terrace",
+            "mode": "Walk",
+            "distanceKm": "≈1.5",
+            "time": "20–25 min",
+            "estimated": true
+          },
+          "source": "you"
+        },
+        {
+          "id": "hotel-degli-artisti-evening",
+          "name": "Hotel Degli Artisti: check in & pack",
+          "category": "hotel",
+          "timeSlot": "5:30–7:15 PM",
+          "duration": "≈1.5 hours",
+          "description": "Check in, rest and pack tonight: the wake-up for the flight is 4:15 AM.",
+          "priority": null,
+          "mapsQuery": "Hotel Degli Artisti Via degli Artisti Rome",
+          "photos": [],
+          "tips": [
+            "Lay out passports and boarding passes tonight."
+          ],
+          "transportFromPrevious": {
+            "from": "Villa Borghese (Porta Pinciana)",
+            "mode": "Walk",
+            "distanceKm": "≈0.5",
+            "time": "≈7 min",
+            "estimated": true
+          },
+          "source": "you"
+        },
+        {
+          "id": "group-dinner",
+          "name": "Last-night group dinner",
+          "category": "restaurant",
+          "timeSlot": "≈7:30–9:00 PM",
+          "duration": "≈1.5 hours",
+          "description": "A final authentic Roman dinner for the six of you, near the hotel (Via Veneto / Barberini area) so it's a short walk back.",
+          "priority": "must-see",
+          "mapsQuery": "restaurant near Via Veneto Rome",
+          "photos": [],
+          "tips": [
+            "Book a table for 6 in advance; 7:30 PM is early for Rome, so restaurants will have room.",
+            "Ask for the bill by 9:00 PM: the wake-up is 4:15 AM."
+          ],
+          "transportFromPrevious": {
+            "from": "Hotel Degli Artisti",
+            "mode": "Walk",
+            "distanceKm": "<1",
+            "time": "≈5–10 min",
+            "estimated": true
+          },
+          "source": "you"
         }
       ],
-      "isSuggestion": true,
       "blocks": {
-        "morning": "Option A: check out, transfer to Naples. Option B: check out, transfer to Rome.",
-        "afternoon": "Option A: historic centre, nativity street, pizza, Galleria Umberto I, train to Rome. Option B: Castel Sant'Angelo, Via Cola di Rienzo shopping, Pincio terrace.",
-        "evening": "Final dinner in Rome; early night (leave for FCO ~5:00 AM)."
+        "morning": "Breakfast in Sorrento, private transfer ≈9:30 AM, arrive Hotel Degli Artisti ≈1:00 PM and drop bags.",
+        "afternoon": "Lunch near the Pantheon 1:30, Pantheon 2:30, Via Margutta 3:25, Piazza del Popolo 4:00.",
+        "evening": "Pincio sunset ≈4:40 PM, walk back through Villa Borghese, pack, last group dinner 7:30–9:00 PM."
       },
-      "options": [
+      "tabLabel": "Rome",
+      "schedule": [
         {
-          "id": "opt-naples",
-          "label": "Option A — Naples, then train to Rome",
-          "summary": "Best if you want one more new city. Naples in December is famous for its Christmas nativity street.",
-          "schedule": [
-            {
-              "time": "9:00–10:15 AM",
-              "activity": "Check out; private transfer or taxi to Naples historic centre (≈50 km)"
-            },
-            {
-              "time": "10:30 AM–12:30 PM",
-              "activity": "Spaccanapoli & Via San Gregorio Armeno (nativity workshops)"
-            },
-            {
-              "time": "12:30–1:30 PM",
-              "activity": "Neapolitan pizza lunch"
-            },
-            {
-              "time": "1:45–3:15 PM",
-              "activity": "Via Toledo shopping & Galleria Umberto I"
-            },
-            {
-              "time": "3:45 PM",
-              "activity": "Taxi to Napoli Centrale; luggage with you (or send it ahead with a transfer)"
-            },
-            {
-              "time": "≈4:30–5:45 PM",
-              "activity": "High-speed train Napoli Centrale → Roma Termini (≈1h10)"
-            },
-            {
-              "time": "Evening",
-              "activity": "Taxi to Hotel Degli Artisti, farewell dinner"
-            }
-          ],
-          "placeIds": [
-            "spaccanapoli",
-            "san-gregorio-armeno",
-            "galleria-umberto",
-            "naples-train"
-          ]
+          "time": "≈9:30 AM–1:00 PM",
+          "activity": "Private transfer Grand Hotel Aminta → Hotel Degli Artisti, drop bags",
+          "estimated": true
         },
         {
-          "id": "opt-rome",
-          "label": "Option B — Back to Rome, easy afternoon",
-          "summary": "Most relaxed. Gets you to Rome early and settled at your hotel early, with gentle sights nearby.",
-          "schedule": [
-            {
-              "time": "9:00 AM–12:30 PM",
-              "activity": "Check out; private transfer Sorrento → Hotel Degli Artisti (≈3–3.5 h)"
-            },
-            {
-              "time": "12:30–1:30 PM",
-              "activity": "Lunch near the hotel"
-            },
-            {
-              "time": "2:00–3:00 PM",
-              "activity": "Castel Sant'Angelo & Ponte Sant'Angelo (outside or inside)"
-            },
-            {
-              "time": "3:15–4:15 PM",
-              "activity": "Via Cola di Rienzo shopping"
-            },
-            {
-              "time": "4:30 PM",
-              "activity": "Pincio Terrace for sunset over Piazza del Popolo (≈4:40 PM)"
-            },
-            {
-              "time": "Evening",
-              "activity": "Farewell dinner, early night"
-            }
-          ],
-          "placeIds": [
-            "castel-sant-angelo",
-            "via-cola-di-rienzo",
-            "pincio"
-          ]
+          "time": "1:15 PM",
+          "activity": "Taxis to the Pantheon area",
+          "estimated": true
         },
         {
-          "id": "opt-rain",
-          "label": "Rain plan",
-          "summary": "If it pours: do Option B's transfer, then covered shopping in Galleria Alberto Sordi (by Via del Corso) and a long, slow lunch. In Naples, Galleria Umberto I is covered.",
-          "placeIds": [
-            "galleria-sordi"
-          ]
+          "time": "1:30–2:30 PM",
+          "activity": "Authentic Italian lunch near the Pantheon"
         },
         {
-          "id": "opt-rest",
-          "label": "Rest option",
-          "summary": "Slow breakfast at Grand Hotel Aminta, a last stroll down to Piazza Tasso, then an early-afternoon transfer to Rome. Pack, dinner near the hotel, sleep before the 4:45 AM wake-up.",
-          "placeIds": []
+          "time": "2:30–3:00 PM",
+          "activity": "Pantheon"
+        },
+        {
+          "time": "3:00–3:25 PM",
+          "activity": "Walk up Via del Corso to Via Margutta",
+          "estimated": true
+        },
+        {
+          "time": "3:25–3:55 PM",
+          "activity": "Via Margutta (photos)"
+        },
+        {
+          "time": "4:00–4:15 PM",
+          "activity": "Piazza del Popolo"
+        },
+        {
+          "time": "4:25–4:55 PM",
+          "activity": "Pincio Terrace for sunset (≈4:40)"
+        },
+        {
+          "time": "4:55–5:20 PM",
+          "activity": "Walk back through Villa Borghese"
+        },
+        {
+          "time": "5:30–7:15 PM",
+          "activity": "Check in, rest, pack"
+        },
+        {
+          "time": "≈7:30–9:00 PM",
+          "activity": "Last-night group dinner near the hotel"
         }
       ],
-      "tabLabel": "Free day"
+      "scheduleNote": "Must-sees only. Walking and taxi times are estimates.",
+      "tips": [
+        "Comfortable shoes: about 4 km of walking this afternoon.",
+        "Early night: wake-up 4:15 AM, taxis to FCO 4:45 AM."
+      ],
+      "checklist": [
+        "Book Sorrento → Rome transfer (van for 6)",
+        "Lunch near the Pantheon",
+        "Pantheon tickets (Musei Italiani)",
+        "Via Margutta photos",
+        "Pincio sunset",
+        "Villa Borghese walk",
+        "Book dinner for 6",
+        "Pack and set alarms for 4:15 AM"
+      ]
     },
     {
       "id": "day7",
@@ -2856,7 +3211,8 @@
         "km",
         "time"
       ],
-      "sheetRef": "16th Capri Island!180"
+      "sheetRef": "16th Capri Island!180",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -2869,7 +3225,8 @@
       "estimated": [
         "km"
       ],
-      "sheetRef": "16th Capri Island!37,242"
+      "sheetRef": "16th Capri Island!37,242",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -2882,7 +3239,8 @@
       "estimated": [
         "km"
       ],
-      "sheetRef": "16th Capri Island!147,160,172"
+      "sheetRef": "16th Capri Island!147,160,172",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -2896,7 +3254,8 @@
         "km",
         "time"
       ],
-      "sheetRef": "16th Capri Island!152"
+      "sheetRef": "16th Capri Island!152",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -2909,7 +3268,8 @@
       "estimated": [
         "km"
       ],
-      "sheetRef": "16th Capri Island!153"
+      "sheetRef": "16th Capri Island!153",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -2922,7 +3282,8 @@
       "estimated": [
         "km"
       ],
-      "sheetRef": "16th Capri Island!154"
+      "sheetRef": "16th Capri Island!154",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -2936,7 +3297,8 @@
         "km",
         "time"
       ],
-      "sheetRef": "16th Capri Island!186"
+      "sheetRef": "16th Capri Island!186",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -2949,7 +3311,8 @@
       "estimated": [
         "km"
       ],
-      "sheetRef": "16th Capri Island!148"
+      "sheetRef": "16th Capri Island!148",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -2962,7 +3325,8 @@
       "estimated": [
         "km"
       ],
-      "sheetRef": "16th Capri Island!149"
+      "sheetRef": "16th Capri Island!149",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -2975,7 +3339,8 @@
       "estimated": [
         "km"
       ],
-      "sheetRef": "16th Capri Island!150"
+      "sheetRef": "16th Capri Island!150",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -2988,7 +3353,8 @@
       "estimated": [
         "km"
       ],
-      "sheetRef": "16th Capri Island!151"
+      "sheetRef": "16th Capri Island!151",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -3001,7 +3367,8 @@
       "estimated": [
         "km"
       ],
-      "sheetRef": "16th Capri Island!170"
+      "sheetRef": "16th Capri Island!170",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -3014,7 +3381,8 @@
       "estimated": [
         "km"
       ],
-      "sheetRef": "16th Capri Island!35,244"
+      "sheetRef": "16th Capri Island!35,244",
+      "option": "opt-capri"
     },
     {
       "day": 5,
@@ -3027,49 +3395,92 @@
       "estimated": [
         "km",
         "time"
+      ],
+      "option": "opt-capri"
+    },
+    {
+      "day": 5,
+      "option": "opt-naples",
+      "from": "Grand Hotel Aminta",
+      "to": "Naples (Piazza del Gesù Nuovo)",
+      "km": 47,
+      "mode": "Private van",
+      "time": "1h–1h15",
+      "notes": "Train alternative: Circumvesuviana ≈70 min.",
+      "estimated": [
+        "km",
+        "time"
       ]
     },
     {
-      "day": 6,
-      "from": "Grand Hotel Aminta",
-      "to": "Naples historic centre",
+      "day": 5,
+      "option": "opt-naples",
+      "from": "Spaccanapoli",
+      "to": "Napoli Sotterranea",
+      "km": 0.3,
+      "mode": "Walk",
+      "time": "≈5 min",
+      "notes": "",
+      "estimated": [
+        "km",
+        "time"
+      ]
+    },
+    {
+      "day": 5,
+      "option": "opt-naples",
+      "from": "Via dei Tribunali",
+      "to": "Via Toledo",
+      "km": 1.5,
+      "mode": "Walk or taxi",
+      "time": "≈20 min",
+      "notes": "",
+      "estimated": [
+        "km",
+        "time"
+      ]
+    },
+    {
+      "day": 5,
+      "option": "opt-naples",
+      "from": "Via Toledo",
+      "to": "Galleria Umberto I",
+      "km": 0.2,
+      "mode": "Walk",
+      "time": "≈3 min",
+      "notes": "",
+      "estimated": [
+        "km",
+        "time"
+      ]
+    },
+    {
+      "day": 5,
+      "option": "opt-naples",
+      "from": "Galleria Umberto I",
+      "to": "Piazza del Plebiscito",
+      "km": 0.3,
+      "mode": "Walk",
+      "time": "≈5 min",
+      "notes": "",
+      "estimated": [
+        "km",
+        "time"
+      ]
+    },
+    {
+      "day": 5,
+      "option": "opt-naples",
+      "from": "Piazza del Plebiscito",
+      "to": "Grand Hotel Aminta",
       "km": 50,
-      "mode": "Private transfer / taxi",
-      "time": "≈1h15",
-      "notes": "Suggestion (Option A).",
+      "mode": "Private van",
+      "time": "1h15–1h30",
+      "notes": "Evening traffic.",
       "estimated": [
         "km",
         "time"
-      ],
-      "option": "opt-naples"
-    },
-    {
-      "day": 6,
-      "from": "Napoli Centrale",
-      "to": "Roma Termini",
-      "km": 225,
-      "mode": "High-speed train",
-      "time": "≈1h10",
-      "notes": "Suggestion (Option A). Book 6 seats together.",
-      "estimated": [
-        "km",
-        "time"
-      ],
-      "option": "opt-naples"
-    },
-    {
-      "day": 6,
-      "from": "Roma Termini",
-      "to": "Hotel Degli Artisti",
-      "km": 3,
-      "mode": "Taxi (2 cars)",
-      "time": "≈15 min",
-      "notes": "Suggestion (Option A).",
-      "estimated": [
-        "km",
-        "time"
-      ],
-      "option": "opt-naples"
+      ]
     },
     {
       "day": 6,
@@ -3078,12 +3489,76 @@
       "km": 270,
       "mode": "Private transfer",
       "time": "3–3.5 h",
-      "notes": "Suggestion (Option B / rest option).",
+      "notes": "Leave ≈9:30 AM. Van for 6 + luggage.",
       "estimated": [
         "km",
         "time"
-      ],
-      "option": "opt-rome"
+      ]
+    },
+    {
+      "day": 6,
+      "from": "Hotel Degli Artisti",
+      "to": "Pantheon",
+      "km": 2,
+      "mode": "Taxi (2 cars)",
+      "time": "≈10 min",
+      "notes": "Or walk ≈25 min.",
+      "estimated": [
+        "km",
+        "time"
+      ]
+    },
+    {
+      "day": 6,
+      "from": "Pantheon",
+      "to": "Via Margutta",
+      "km": 1.6,
+      "mode": "Walk",
+      "time": "20–25 min",
+      "notes": "Up Via del Corso.",
+      "estimated": [
+        "km",
+        "time"
+      ]
+    },
+    {
+      "day": 6,
+      "from": "Via Margutta",
+      "to": "Piazza del Popolo",
+      "km": 0.3,
+      "mode": "Walk",
+      "time": "≈5 min",
+      "notes": "",
+      "estimated": [
+        "km",
+        "time"
+      ]
+    },
+    {
+      "day": 6,
+      "from": "Piazza del Popolo",
+      "to": "Pincio Terrace",
+      "km": 0.4,
+      "mode": "Walk",
+      "time": "≈10 min",
+      "notes": "Ramps/stairs.",
+      "estimated": [
+        "km",
+        "time"
+      ]
+    },
+    {
+      "day": 6,
+      "from": "Pincio Terrace",
+      "to": "Hotel Degli Artisti",
+      "km": "1.5–2",
+      "mode": "Walk (taxi if dark)",
+      "time": "20–25 min",
+      "notes": "Through Villa Borghese to Porta Pinciana, then Via Veneto.",
+      "estimated": [
+        "km",
+        "time"
+      ]
     },
     {
       "day": 7,

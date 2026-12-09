@@ -12,7 +12,6 @@ const CATEGORY_ICONS = {
 const MAP_POINTS = [
   { name: 'FCO', x: 38, y: 62, label: [0, 18, 'middle'] },
   { name: 'Rome', x: 92, y: 44, label: [0, -12, 'middle'] },
-  { name: 'Naples', x: 222, y: 150, label: [10, -6, 'start'], optional: true },
   { name: 'Sorrento', x: 196, y: 205, label: [-10, -8, 'end'], major: true },
   { name: 'Positano', x: 238, y: 236, label: [2, 20, 'end'] },
   { name: 'Amalfi', x: 280, y: 234, label: [-2, 20, 'start'] },
@@ -20,7 +19,7 @@ const MAP_POINTS = [
   { name: 'Capri', x: 150, y: 258, label: [-12, 5, 'end'] },
 ];
 
-const state = { data: null, day6Option: 'opt-naples' };
+const state = { data: null, dayOptions: {} };
 
 // Every string from the JSON goes through this before entering innerHTML.
 const esc = (value) => String(value ?? '')
@@ -75,7 +74,6 @@ function renderRouteMap() {
   const point = Object.fromEntries(MAP_POINTS.map((p) => [p.name, p]));
   const toPath = (names) => names.map((name, i) => `${i ? 'L' : 'M'}${point[name].x},${point[name].y}`).join(' ');
   const mainRoute = toPath(['FCO', 'Rome', 'Sorrento', 'Positano', 'Amalfi', 'Ravello', 'Sorrento', 'Capri', 'Sorrento', 'Rome', 'FCO']);
-  const naplesOption = toPath(['Sorrento', 'Naples', 'Rome']);
   const dots = MAP_POINTS.map((p) => {
     const [dx, dy, anchor] = p.label;
     return `<g><circle cx="${p.x}" cy="${p.y}" r="${p.name === 'Rome' || p.major ? 6.5 : 4.5}" class="map-dot ${p.optional ? 'map-dot-opt' : ''}"/>
@@ -86,12 +84,11 @@ function renderRouteMap() {
       <rect x="0" y="0" width="${width}" height="${height}" rx="16" class="map-sea"/>
       <path d="M0,92 C55,88 100,95 140,125 C175,150 200,170 205,188 L188,212 C215,216 250,224 300,222 L340,214 L340,0 L0,0 Z" class="map-land"/>
       <ellipse cx="150" cy="258" rx="14" ry="7" class="map-land"/>
-      <path d="${naplesOption}" class="map-route-opt"/>
       <path d="${mainRoute}" class="map-route"/>
       ${dots}
       <text x="18" y="${height - 16}" class="map-sea-label">Tyrrhenian Sea</text>
     </svg>
-    <figcaption>Schematic, not to scale. Solid = planned route · dashed = Dec 17 Naples option.</figcaption>
+    <figcaption>Schematic, not to scale.</figcaption>
   </figure>`;
 }
 
@@ -223,7 +220,7 @@ function renderPlace(place, index) {
       <div class="place-head">
         <span class="place-num">${index + 1}</span>
         <div>
-          <p class="eyebrow">${CATEGORY_ICONS[place.category] ?? '📍'} ${esc(place.category)} ${place.badge ? tag(place.badge, 'terra') : ''} ${place.isSuggestion ? tag('suggestion', 'est') : ''}</p>
+          <p class="eyebrow">${CATEGORY_ICONS[place.category] ?? '📍'} ${esc(place.category)} ${place.badge ? tag(place.badge, 'terra') : ''} ${place.priority ? tag(place.priority === 'must-see' ? 'Must-see' : 'Optional', place.priority === 'must-see' ? 'terra' : 'neutral') : ''} ${place.isSuggestion ? tag('suggestion', 'est') : ''}</p>
           <h3>${esc(place.name)}</h3>
         </div>
       </div>
@@ -271,32 +268,24 @@ function renderChecklist(day) {
   </section>`;
 }
 
-function renderDay6Options(day) {
-  const active = day.options.find((o) => o.id === state.day6Option) ?? day.options[0];
-  const places = day.places.filter((p) => active.placeIds.includes(p.id));
-  return `
-  <div class="suggestion-banner">💡 Everything on this day is a <strong>suggestion</strong> — your sheet leaves Dec 17 open.</div>
-  <div class="segmented" role="tablist" aria-label="Free day options">
-    ${day.options.map((o) => `<button role="tab" aria-selected="${o.id === active.id}" data-option="${esc(o.id)}">${esc(o.label.split(' — ')[0])}</button>`).join('')}
-  </div>
-  <section class="panel">
-    <h2>${esc(active.label)}</h2>
-    <p>${esc(active.summary)}</p>
-    ${active.schedule ? renderSchedule(active.schedule) : ''}
-  </section>
-  ${places.length ? `<h2 class="section-title">Places</h2><div class="places">${places.map(renderPlace).join('')}</div>` : ''}`;
-}
-
 function renderDay(day) {
-  const blocks = day.blocks ? `
+  // A day with options (e.g. a bad-weather plan) shows one plan at a time; other days read straight from the day.
+  const plan = day.options ? (day.options.find((o) => o.id === state.dayOptions[day.id]) ?? day.options[0]) : day;
+  const places = day.options ? day.places.filter((p) => plan.placeIds.includes(p.id)) : day.places;
+  const switcher = day.options ? `
+    <div class="segmented" role="tablist" aria-label="Plans for this day">
+      ${day.options.map((o) => `<button role="tab" aria-selected="${o.id === plan.id}" data-day="${esc(day.id)}" data-option="${esc(o.id)}">${esc(o.shortLabel)}</button>`).join('')}
+    </div>
+    <section class="panel"><h2>${esc(plan.label)}</h2><p>${esc(plan.summary)}</p></section>` : '';
+  const blocks = plan.blocks ? `
     <div class="blocks">
-      ${['morning', 'afternoon', 'evening'].filter((k) => day.blocks[k]).map((k) => `
-        <div class="block block-${k}"><span class="block-label">${k}</span><p>${esc(day.blocks[k])}</p></div>`).join('')}
+      ${['morning', 'afternoon', 'evening'].filter((k) => plan.blocks[k]).map((k) => `
+        <div class="block block-${k}"><span class="block-label">${k}</span><p>${esc(plan.blocks[k])}</p></div>`).join('')}
     </div>` : '';
-  const body = day.options ? renderDay6Options(day) : `
-    ${day.schedule?.length ? `<section class="panel"><h2>Schedule</h2>${renderSchedule(day.schedule)}${day.scheduleNote ? `<p class="muted small">${esc(day.scheduleNote)}</p>` : ''}</section>` : ''}
-    <h2 class="section-title">Places (${day.places.length})</h2>
-    <div class="places">${day.places.map(renderPlace).join('')}</div>`;
+  const body = `
+    ${plan.schedule?.length ? `<section class="panel"><h2>Schedule</h2>${renderSchedule(plan.schedule)}${plan.scheduleNote ? `<p class="muted small">${esc(plan.scheduleNote)}</p>` : ''}</section>` : ''}
+    <h2 class="section-title">Places (${places.length})</h2>
+    <div class="places">${places.map(renderPlace).join('')}</div>`;
 
   return `
   <section class="day-hero">
@@ -306,9 +295,10 @@ function renderDay(day) {
     <button class="btn btn-ghost print-btn" type="button" data-print>🖨️ Print this day</button>
   </section>
   ${day.intro?.length ? `<section class="intro">${day.intro.map((p) => `<p>${esc(p)}</p>`).join('')}</section>` : ''}
+  ${switcher}
   ${blocks}
   ${body}
-  ${day.tips?.length ? `<section class="panel"><h2>Tips for the day</h2><ul class="plain-list">${day.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
+  ${plan.tips?.length ? `<section class="panel"><h2>Tips for the day</h2><ul class="plain-list">${plan.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
   ${renderChecklist(day)}`;
 }
 
@@ -317,7 +307,6 @@ function renderDay(day) {
 function renderTravel() {
   const { legs, days } = state.data;
   const groups = days.map((day) => ({ day, legs: legs.filter((leg) => leg.day === day.dayNumber) }));
-  const optionLabel = { 'opt-naples': 'Option A', 'opt-rome': 'Option B' };
   const isEst = (leg, field) => leg.estimated.some((f) => f.startsWith(field));
   return `
   <section class="day-hero">
@@ -334,7 +323,7 @@ function renderTravel() {
           <tbody>
           ${dayLegs.map((leg) => `
             <tr>
-              <td data-label="Route"><div><strong>${esc(leg.from)}</strong> → <strong>${esc(leg.to)}</strong> ${leg.option ? tag(`${optionLabel[leg.option]} · suggestion`, 'est') : ''}</div></td>
+              <td data-label="Route"><div><strong>${esc(leg.from)}</strong> → <strong>${esc(leg.to)}</strong> ${leg.option ? tag(day.options?.find((o) => o.id === leg.option)?.shortLabel ?? leg.option, 'info') : ''}</div></td>
               <td data-label="Distance"><div>${leg.km === null ? '—' : `${esc(leg.km)} km <span class="muted">· ${esc(kmToMilesText(leg.km))} mi</span>`} ${isEst(leg, 'km') ? tag('estimated', 'est') : ''}</div></td>
               <td data-label="Mode"><div>${esc(leg.mode)}</div></td>
               <td data-label="Time"><div>${esc(leg.time)} ${isEst(leg, 'time') ? tag('estimated', 'est') : ''}</div></td>
@@ -403,7 +392,7 @@ function bindEvents() {
   app.addEventListener('click', (event) => {
     const optionButton = event.target.closest('[data-option]');
     if (optionButton) {
-      state.day6Option = optionButton.dataset.option;
+      state.dayOptions[optionButton.dataset.day] = optionButton.dataset.option;
       route({ keepScroll: true });
     }
     if (event.target.closest('[data-print]')) window.print();
