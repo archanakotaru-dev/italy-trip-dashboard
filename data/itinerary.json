@@ -337,7 +337,8 @@
             "estimated": true
           },
           "tips": [
-            "Reach the museum entrance around 1:50–2:00 PM, giving a buffer before your 2:20 PM entry."
+            "Reach the museum entrance around 1:50–2:00 PM, giving a buffer before your 2:20 PM entry.",
+            "Furla (Via Cola di Rienzo 226/228) and Coccinelle (253/255) are on Prati's main street; see Handbag shops at the bottom."
           ],
           "mapsQuery": "Prati Rome restaurants near Vatican Museums",
           "sheetRef": "Rome 12th!57-67",
@@ -480,7 +481,71 @@
       "tips": [
         "Don't make December 12 a sightseeing marathon. Enjoy the Vatican Museums, have a lovely Italian dinner, and get a good night's sleep."
       ],
-      "tabLabel": "Rome"
+      "tabLabel": "Rome",
+      "shops": {
+        "title": "Handbag shops in Rome",
+        "intro": "Your Rome list (Furla, Coccinelle, Carlo Cecchini). 'On the route' is for this day's plan. Hours are typical; check before you go.",
+        "items": [
+          {
+            "name": "Furla",
+            "kind": "Italian leather handbags",
+            "address": "Via Cola di Rienzo 226/228 (Prati)",
+            "hours": "Daily, typically 10:30 AM–7:30 PM",
+            "where": "Prati: near your 12:00 lunch and the 5:30 PM walk back from the Vatican",
+            "note": "Furla's Piazza di Spagna store is listed as temporarily closed, so use this one.",
+            "onRoute": true,
+            "mapsQuery": "Furla Via Cola di Rienzo 226/228 (Prati) Rome",
+            "source": "you",
+            "url": "https://www.furla.com/int/en/eshop/storedetails/?StoreID=IT593"
+          },
+          {
+            "name": "Coccinelle",
+            "kind": "Italian leather handbags and accessories",
+            "address": "Via Cola di Rienzo 253/255 (Prati)",
+            "hours": "Check the store page",
+            "where": "Prati: same street as Furla",
+            "note": "A few doors along the same street as Furla.",
+            "onRoute": true,
+            "mapsQuery": "Coccinelle Via Cola di Rienzo 253/255 (Prati) Rome",
+            "source": "you",
+            "url": "https://www.coccinelle.com/it_en/storelocator/121-coccinelle-store-it-roma"
+          },
+          {
+            "name": "Coccinelle",
+            "kind": "Italian leather handbags and accessories",
+            "address": "Via del Corso 59/60",
+            "hours": "Daily, typically 10:00 AM–7:00 PM",
+            "where": "Day 2 (Via del Corso) or Day 6",
+            "note": "At the Piazza del Popolo end of Via del Corso.",
+            "onRoute": false,
+            "mapsQuery": "Coccinelle Via del Corso 59/60 Rome",
+            "source": "you"
+          },
+          {
+            "name": "La Rinascente (department store)",
+            "kind": "Multi-brand, lists Furla",
+            "address": "Via del Tritone 61",
+            "hours": "Check before you go",
+            "where": "Day 2, between Trevi and the Spanish Steps",
+            "note": "Several brands under one roof; also a rooftop café.",
+            "onRoute": false,
+            "mapsQuery": "La Rinascente (department store) Via del Tritone 61 Rome",
+            "source": "you"
+          },
+          {
+            "name": "Carlo Cecchini",
+            "kind": "Handcrafted Italian leather bags (e.g. C101, C140)",
+            "address": "Via della Lungaretta 65 (Trastevere)",
+            "hours": "Check before you go",
+            "where": "Day 2, Trastevere at dinner time",
+            "note": "Browse styles first on carlocecchini.com.",
+            "onRoute": false,
+            "mapsQuery": "Carlo Cecchini Via della Lungaretta 65 (Trastevere) Rome",
+            "source": "you",
+            "url": "https://carlocecchini.com/"
+          }
+        ]
+      }
     },
     {
       "id": "day2",
@@ -752,7 +817,8 @@
             "time": "8–12 min"
           },
           "tips": [
-            "Check any specific shops you want to visit (Sunday hours vary)."
+            "Check any specific shops you want to visit (Sunday hours vary).",
+            "Coccinelle is at Via del Corso 59/60, at the Piazza del Popolo end. La Rinascente (Via del Tritone 61) lists Furla."
           ],
           "mapsQuery": "Via del Corso Rome",
           "sheetRef": "Rome 13th!72-78,189",
@@ -864,6 +930,9 @@
               "license": "Public domain",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg"
             }
+          ],
+          "tips": [
+            "Carlo Cecchini leather bags: Via della Lungaretta 65, in Trastevere."
           ]
         },
         {
@@ -1000,7 +1069,71 @@
         "Piazza Trilussa street music and dancing after 9:30 PM",
         "Taxi back to hotel"
       ],
-      "tabLabel": "Rome"
+      "tabLabel": "Rome",
+      "shops": {
+        "title": "Handbag shops in Rome",
+        "intro": "Your Rome list (Furla, Coccinelle, Carlo Cecchini). 'On the route' is for this day's plan. Hours are typical; check before you go.",
+        "items": [
+          {
+            "name": "Furla",
+            "kind": "Italian leather handbags",
+            "address": "Via Cola di Rienzo 226/228 (Prati)",
+            "hours": "Daily, typically 10:30 AM–7:30 PM",
+            "where": "Prati, ≈10 min walk from NH Giustiniano; try the evening of Day 1",
+            "note": "Furla's Piazza di Spagna store is listed as temporarily closed, so use this one.",
+            "onRoute": false,
+            "mapsQuery": "Furla Via Cola di Rienzo 226/228 (Prati) Rome",
+            "source": "you",
+            "url": "https://www.furla.com/int/en/eshop/storedetails/?StoreID=IT593"
+          },
+          {
+            "name": "Coccinelle",
+            "kind": "Italian leather handbags and accessories",
+            "address": "Via Cola di Rienzo 253/255 (Prati)",
+            "hours": "Check the store page",
+            "where": "Prati, near the hotel; Day 1 evening",
+            "note": "A few doors along the same street as Furla.",
+            "onRoute": false,
+            "mapsQuery": "Coccinelle Via Cola di Rienzo 253/255 (Prati) Rome",
+            "source": "you",
+            "url": "https://www.coccinelle.com/it_en/storelocator/121-coccinelle-store-it-roma"
+          },
+          {
+            "name": "Coccinelle",
+            "kind": "Italian leather handbags and accessories",
+            "address": "Via del Corso 59/60",
+            "hours": "Daily, typically 10:00 AM–7:00 PM",
+            "where": "Via del Corso shopping, 4:05–5:00 PM: walk north to the Piazza del Popolo end",
+            "note": "At the Piazza del Popolo end of Via del Corso.",
+            "onRoute": true,
+            "mapsQuery": "Coccinelle Via del Corso 59/60 Rome",
+            "source": "you"
+          },
+          {
+            "name": "La Rinascente (department store)",
+            "kind": "Multi-brand, lists Furla",
+            "address": "Via del Tritone 61",
+            "hours": "Check before you go",
+            "where": "Between Trevi (2:45) and the Spanish Steps (3:25): ≈5 min off the route",
+            "note": "Several brands under one roof; also a rooftop café.",
+            "onRoute": true,
+            "mapsQuery": "La Rinascente (department store) Via del Tritone 61 Rome",
+            "source": "you"
+          },
+          {
+            "name": "Carlo Cecchini",
+            "kind": "Handcrafted Italian leather bags (e.g. C101, C140)",
+            "address": "Via della Lungaretta 65 (Trastevere)",
+            "hours": "Check before you go",
+            "where": "Trastevere, near your 7:30 PM dinner; check it's still open",
+            "note": "Browse styles first on carlocecchini.com.",
+            "onRoute": true,
+            "mapsQuery": "Carlo Cecchini Via della Lungaretta 65 (Trastevere) Rome",
+            "source": "you",
+            "url": "https://carlocecchini.com/"
+          }
+        ]
+      }
     },
     {
       "id": "day3",
@@ -1015,7 +1148,7 @@
       ],
       "blocks": {
         "morning": "Check out ~9:30 AM, private transfer to Grand Hotel Aminta (≈3–3.5 h), check in ~1:00 PM.",
-        "afternoon": "Piazza Tasso 2:00, Vallone dei Mulini 2:25, Via San Cesareo 2:45, Sedile Dominova 3:25, Cloister of San Francesco 3:40, Villa Comunale 4:00, Piazza della Vittoria 4:30.",
+        "afternoon": "Piazza Tasso 2:00, Vallone dei Mulini 2:25, Via San Cesareo & handbag shops 2:45, Sedile Dominova 3:25, Cloister of San Francesco 3:40, Villa Comunale 4:00, Piazza della Vittoria 4:30.",
         "evening": "Marina Grande 4:50 PM – early dinner or a drink by the water."
       },
       "schedule": [
@@ -1041,12 +1174,12 @@
         },
         {
           "time": "2:45 PM",
-          "activity": "Via San Cesareo",
+          "activity": "Via San Cesareo + handbag shops (Mary's Shop, Amarea, L'Artigiano Sorrentino)",
           "sheetRef": "14th Sorrento!19"
         },
         {
           "time": "3:25 PM",
-          "activity": "Sedile Dominova (optional)",
+          "activity": "Sedile Dominova (optional) + Tag di Schisano leather shop",
           "sheetRef": "14th Sorrento!27"
         },
         {
@@ -1203,7 +1336,10 @@
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_San_Cesareo_(Sorrento),_2008_(02).jpg"
             }
           ],
-          "priority": "must-see"
+          "priority": "must-see",
+          "tips": [
+            "Handbag shops on this street: Mary's Shop (54–58, closes 4 PM, go first), Amarea (26/21) and L'Artigiano Sorrentino (6–10). Full list at the bottom of this page."
+          ]
         },
         {
           "id": "sedile-dominova",
@@ -1230,7 +1366,8 @@
           ],
           "priority": "optional",
           "tips": [
-            "It's right on Via San Cesareo, so just look in as you pass."
+            "It's right on Via San Cesareo, so just look in as you pass.",
+            "Tag di Schisano Giuseppe (leather goods) is at Via Padre Reginaldo Giuliani 13, the street that crosses here."
           ]
         },
         {
@@ -1354,7 +1491,85 @@
           "priority": "must-see"
         }
       ],
-      "tabLabel": "Sorrento"
+      "tabLabel": "Sorrento",
+      "shops": {
+        "title": "Handbag & leather shops",
+        "intro": "Your shortlist, with addresses from Google Maps. Hours are current Google listings; December hours can differ.",
+        "items": [
+          {
+            "name": "Mary's Shop Sorrento",
+            "kind": "Leather goods, belts",
+            "address": "Via S. Cesareo 54–58",
+            "hours": "Mon–Sat 8:30 AM–4:00 PM · Sun 8:30 AM–3:00 PM",
+            "rating": "4.6 (201)",
+            "where": "On Via San Cesareo (2:45 PM)",
+            "note": "Closes at 4 PM, so visit it first.",
+            "onRoute": true,
+            "mapsQuery": "Mary's Shop Sorrento Via S. Cesareo 54–58",
+            "source": "you"
+          },
+          {
+            "name": "Amarea – Handmade Bags",
+            "kind": "Handmade bags, travel bags",
+            "address": "Via San Cesareo 26/21",
+            "hours": "Daily from 10:00 AM, until about 10:00–10:30 PM",
+            "rating": "4.8 (57)",
+            "where": "On Via San Cesareo (2:45 PM)",
+            "note": "Family-run; reviewers praise quality and prices.",
+            "onRoute": true,
+            "mapsQuery": "Amarea – Handmade Bags Via San Cesareo 26/21",
+            "source": "you"
+          },
+          {
+            "name": "L'Artigiano Sorrentino",
+            "kind": "Bags, wallets, belts, jackets",
+            "address": "Via S. Cesareo 6/8/10",
+            "hours": "Daily 10:00 AM–11:00 PM",
+            "rating": "4.4 (67)",
+            "where": "On Via San Cesareo (2:45 PM)",
+            "note": "Wide choice; belts sized on the spot.",
+            "onRoute": true,
+            "mapsQuery": "L'Artigiano Sorrentino Via S. Cesareo 6/8/10",
+            "source": "you"
+          },
+          {
+            "name": "Tag di Schisano Giuseppe",
+            "kind": "Leather goods",
+            "address": "Via Padre Reginaldo Giuliani 13",
+            "hours": "Daily 10:00 AM–10:00 PM",
+            "rating": "5.0 (100)",
+            "where": "Near Sedile Dominova (3:25 PM)",
+            "note": "This street crosses Via San Cesareo at Sedile Dominova.",
+            "onRoute": true,
+            "mapsQuery": "Tag di Schisano Giuseppe Via Padre Reginaldo Giuliani 13",
+            "source": "you"
+          },
+          {
+            "name": "Leather Clothes by Milfur Pellicceria",
+            "kind": "Leather jackets and clothing",
+            "address": "Via degli Archi 12",
+            "hours": "Mon–Sat 9:30 AM–10:30 PM · Sun 10:00 AM–10:30 PM",
+            "rating": "5.0 (50)",
+            "where": "Short detour in the old centre",
+            "note": "For leather jackets rather than bags.",
+            "onRoute": false,
+            "mapsQuery": "Leather Clothes by Milfur Pellicceria Via degli Archi 12",
+            "source": "you"
+          },
+          {
+            "name": "Sandali Mastu Peppe",
+            "kind": "Custom handmade sandals",
+            "address": "Corso Italia 210",
+            "hours": "Mon–Thu, Sat–Sun 9:00 AM–1:30 PM & 4:00–10:00 PM · Fri 9:00 AM–10:00 PM",
+            "rating": "4.7 (31)",
+            "where": "On Corso Italia, off the walking route",
+            "note": "Closed 1:30–4 PM on Mondays. Order on Dec 14, collect on Dec 15 or 16.",
+            "onRoute": false,
+            "mapsQuery": "Sandali Mastu Peppe Corso Italia 210",
+            "source": "you"
+          }
+        ]
+      }
     },
     {
       "id": "day4",
@@ -2521,7 +2736,8 @@
             }
           ],
           "tips": [
-            "Best for group photos; it's quiet and the light is soft in the late afternoon."
+            "Best for group photos; it's quiet and the light is soft in the late afternoon.",
+            "Coccinelle (Via del Corso 59/60) is just round the corner, towards Piazza del Popolo."
           ],
           "transportFromPrevious": {
             "from": "Pantheon (up Via del Corso)",
@@ -2745,7 +2961,71 @@
         "Villa Borghese walk",
         "Book dinner for 6",
         "Pack and set alarms for 4:15 AM"
-      ]
+      ],
+      "shops": {
+        "title": "Handbag shops in Rome",
+        "intro": "Your Rome list (Furla, Coccinelle, Carlo Cecchini). 'On the route' is for this day's plan. Hours are typical; check before you go.",
+        "items": [
+          {
+            "name": "Furla",
+            "kind": "Italian leather handbags",
+            "address": "Via Cola di Rienzo 226/228 (Prati)",
+            "hours": "Daily, typically 10:30 AM–7:30 PM",
+            "where": "Prati, not on today's route (taxi ≈15 min)",
+            "note": "Furla's Piazza di Spagna store is listed as temporarily closed, so use this one.",
+            "onRoute": false,
+            "mapsQuery": "Furla Via Cola di Rienzo 226/228 (Prati) Rome",
+            "source": "you",
+            "url": "https://www.furla.com/int/en/eshop/storedetails/?StoreID=IT593"
+          },
+          {
+            "name": "Coccinelle",
+            "kind": "Italian leather handbags and accessories",
+            "address": "Via Cola di Rienzo 253/255 (Prati)",
+            "hours": "Check the store page",
+            "where": "Prati, not on today's route",
+            "note": "A few doors along the same street as Furla.",
+            "onRoute": false,
+            "mapsQuery": "Coccinelle Via Cola di Rienzo 253/255 (Prati) Rome",
+            "source": "you",
+            "url": "https://www.coccinelle.com/it_en/storelocator/121-coccinelle-store-it-roma"
+          },
+          {
+            "name": "Coccinelle",
+            "kind": "Italian leather handbags and accessories",
+            "address": "Via del Corso 59/60",
+            "hours": "Daily, typically 10:00 AM–7:00 PM",
+            "where": "On the walk from the Pantheon to Via Margutta, ≈3:20 PM",
+            "note": "At the Piazza del Popolo end of Via del Corso.",
+            "onRoute": true,
+            "mapsQuery": "Coccinelle Via del Corso 59/60 Rome",
+            "source": "you"
+          },
+          {
+            "name": "La Rinascente (department store)",
+            "kind": "Multi-brand, lists Furla",
+            "address": "Via del Tritone 61",
+            "hours": "Check before you go",
+            "where": "≈10 min walk from Hotel Degli Artisti, before dinner",
+            "note": "Several brands under one roof; also a rooftop café.",
+            "onRoute": true,
+            "mapsQuery": "La Rinascente (department store) Via del Tritone 61 Rome",
+            "source": "you"
+          },
+          {
+            "name": "Carlo Cecchini",
+            "kind": "Handcrafted Italian leather bags (e.g. C101, C140)",
+            "address": "Via della Lungaretta 65 (Trastevere)",
+            "hours": "Check before you go",
+            "where": "Trastevere, not on today's route",
+            "note": "Browse styles first on carlocecchini.com.",
+            "onRoute": false,
+            "mapsQuery": "Carlo Cecchini Via della Lungaretta 65 (Trastevere) Rome",
+            "source": "you",
+            "url": "https://carlocecchini.com/"
+          }
+        ]
+      }
     },
     {
       "id": "day7",

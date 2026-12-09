@@ -268,6 +268,30 @@ function renderChecklist(day) {
   </section>`;
 }
 
+function renderShops(day) {
+  const shops = day.shops;
+  if (!shops?.items?.length) return '';
+  return `<section class="panel shops">
+    <h2>👜 ${esc(shops.title)}</h2>
+    ${shops.intro ? `<p class="muted small">${esc(shops.intro)}</p>` : ''}
+    <ul class="shop-list">
+      ${shops.items.map((shop) => `
+        <li class="shop">
+          <div class="shop-head">
+            <strong>${esc(shop.name)}</strong>
+            ${tag(shop.onRoute ? 'On the route' : 'Off the route', shop.onRoute ? 'ok' : 'neutral')}
+            ${shop.rating ? `<span class="muted small">★ ${esc(shop.rating)}</span>` : ''}
+          </div>
+          <p class="small">${esc(shop.kind)} · ${esc(shop.address)}</p>
+          <p class="small"><strong>Where:</strong> ${esc(shop.where)} · <strong>Hours:</strong> ${esc(shop.hours)}</p>
+          ${shop.note ? `<p class="small">${esc(shop.note)}</p>` : ''}
+          <a class="btn-link" href="${mapsSearchUrl(shop.mapsQuery ?? shop.name)}" target="_blank" rel="noopener">📍 Open in Google Maps</a>
+          ${shop.url ? `<a class="btn-link" href="${esc(shop.url)}" target="_blank" rel="noopener">Store page</a>` : ''}
+        </li>`).join('')}
+    </ul>
+  </section>`;
+}
+
 function renderDay(day) {
   // A day with options (e.g. a bad-weather plan) shows one plan at a time; other days read straight from the day.
   const plan = day.options ? (day.options.find((o) => o.id === state.dayOptions[day.id]) ?? day.options[0]) : day;
@@ -299,6 +323,7 @@ function renderDay(day) {
   ${blocks}
   ${body}
   ${plan.tips?.length ? `<section class="panel"><h2>Tips for the day</h2><ul class="plain-list">${plan.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
+  ${renderShops(day)}
   ${renderChecklist(day)}`;
 }
 
