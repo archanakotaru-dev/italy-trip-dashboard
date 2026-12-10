@@ -315,7 +315,7 @@ function renderDay(day) {
   const body = `
     ${plan.schedule?.length ? `<section class="panel"><h2>Schedule</h2>${renderSchedule(plan.schedule)}${plan.scheduleNote ? `<p class="muted small">${esc(plan.scheduleNote)}</p>` : ''}</section>` : ''}
     <h2 class="section-title">Places (${places.length})</h2>
-    <div class="places">${places.map((place) => renderPlace(withPlanOverrides(place, plan))).join('')}</div>`;
+    <div class="places">${places.map((place, index) => renderPlace(withPlanOverrides(place, plan), index)).join('')}</div>`;
 
   return `
   <section class="day-hero">

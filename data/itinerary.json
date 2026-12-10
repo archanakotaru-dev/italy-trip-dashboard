@@ -1905,7 +1905,20 @@
               "license": "CC0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queenscliff-Sorrento_Ferry._Vic_Aust._(20133463854).jpg"
             }
-          ]
+          ],
+          "byOption": {
+            "opt-capri-view": {
+              "timeSlot": "8:45 AM at port · 9:25 AM ferry",
+              "transportFromPrevious": {
+                "from": "Grand Hotel Aminta",
+                "mode": "Taxi (book the night before)",
+                "distanceKm": "≈3",
+                "time": "≈10–15 min, leave ~8:30 AM",
+                "estimated": true
+              },
+              "description": "Ferry from Sorrento to Capri's Marina Grande. This plan takes the later 9:25 AM sailing for a relaxed start. Return target 6:40 PM."
+            }
+          }
         },
         {
           "id": "villa-san-michele",
@@ -1934,7 +1947,17 @@
               "license": "CC BY-SA 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overlooking_Capri_harbour_from_the_rotunda_in_Villa_San_Michele_Anacapri_BW_2013-05-14_13-55-21.jpg"
             }
-          ]
+          ],
+          "byOption": {
+            "opt-capri-view": {
+              "timeSlot": "10:30–11:15 AM",
+              "transportFromPrevious": {
+                "from": "Marina Grande (Capri)",
+                "mode": "Bus to Anacapri, then walk 5 min",
+                "time": "≈30 min"
+              }
+            }
+          }
         },
         {
           "id": "monte-solaro",
@@ -1984,6 +2007,14 @@
                 "mode": "Tour minibus to Anacapri",
                 "time": "≈20 min"
               }
+            },
+            "opt-capri-view": {
+              "timeSlot": "11:15 AM–12:30 PM",
+              "transportFromPrevious": {
+                "from": "Villa San Michele",
+                "mode": "Walk",
+                "time": "5–10 min"
+              }
             }
           }
         },
@@ -2011,6 +2042,9 @@
           ],
           "byOption": {
             "opt-capri-grotto": {
+              "timeSlot": "12:30–1:15 PM"
+            },
+            "opt-capri-view": {
               "timeSlot": "12:30–1:15 PM"
             }
           }
@@ -2047,7 +2081,7 @@
           ],
           "byOption": {
             "opt-capri-view": {
-              "timeSlot": "2:15–2:45 PM",
+              "timeSlot": "2:45–3:00 PM (and again while shopping)",
               "transportFromPrevious": {
                 "from": "Grotta Azzurra",
                 "mode": "Bus to Anacapri, then bus to Capri town",
@@ -2102,7 +2136,7 @@
           ],
           "byOption": {
             "opt-capri-view": {
-              "timeSlot": "2:45–3:30 PM"
+              "timeSlot": "3:00–3:40 PM"
             },
             "opt-capri-grotto": {
               "timeSlot": "2:30–3:15 PM"
@@ -2136,7 +2170,12 @@
           ],
           "byOption": {
             "opt-capri-view": {
-              "timeSlot": "3:30 PM"
+              "timeSlot": "3:40 PM on the way to Tragara · shopping 4:45–5:45 PM",
+              "transportFromPrevious": {
+                "from": "Belvedere di Tragara",
+                "mode": "Walk",
+                "time": "15–20 min"
+              }
             },
             "opt-capri-grotto": {
               "timeSlot": "3:15 PM"
@@ -2179,7 +2218,12 @@
           ],
           "byOption": {
             "opt-capri-view": {
-              "timeSlot": "3:30–4:30 PM (sunset ≈4:40)"
+              "timeSlot": "≈4:05–4:45 PM (sunset ≈4:40)",
+              "transportFromPrevious": {
+                "from": "Gardens of Augustus",
+                "mode": "Walk along Via Camerelle",
+                "time": "20–25 min"
+              }
             },
             "opt-capri-grotto": {
               "timeSlot": "3:15–4:15 PM, stay for sunset ≈4:40"
@@ -2249,7 +2293,12 @@
               "license": "CC BY-SA 4.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:1960_Capri_change_Boats_at_Blue_Lagoon.jpg"
             }
-          ]
+          ],
+          "byOption": {
+            "opt-capri-view": {
+              "timeSlot": "1:30–2:00 PM"
+            }
+          }
         },
         {
           "id": "capri-guided-tour",
@@ -2372,7 +2421,12 @@
               "license": "CC BY-SA 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il_Funiculare_from_Marina_Grande_to_Capri_2013.jpg"
             }
-          ]
+          ],
+          "byOption": {
+            "opt-capri-view": {
+              "timeSlot": "5:45–6:15 PM to port · 6:40 PM ferry"
+            }
+          }
         },
         {
           "id": "transfer-sorrento-naples",
@@ -2619,7 +2673,7 @@
           "id": "opt-capri-view",
           "shortLabel": "Capri on our own - Grotto from the road",
           "label": "Capri on our own - Grotto from the road",
-          "summary": "Ferry over, explore Capri and Anacapri at your own pace, and take the bus down to the Blue Grotto to see the entrance and the rowboats from the steps, without going in. Cheapest and most flexible.",
+          "summary": "A relaxed start: leave the hotel ≈8:30 AM for the 9:25 ferry, then only the highlights: Villa San Michele's terrace, Monte Solaro, the Blue Grotto seen from the road, the Gardens of Augustus, Tragara at sunset and shopping on Via Camerelle. Cheapest and most flexible.",
           "placeIds": [
             "sorrento-ferry",
             "villa-san-michele",
@@ -2628,83 +2682,86 @@
             "blue-grotto-view",
             "piazzetta",
             "gardens-of-augustus",
-            "via-camerelle",
             "tragara",
-            "arco-naturale",
+            "via-camerelle",
             "capri-ferry-back"
           ],
           "blocks": {
-            "morning": "Ferry 7:45 AM, bus to Anacapri, Villa San Michele 9:30–10:30, Monte Solaro 10:30–12:00.",
-            "afternoon": "Lunch in Anacapri, bus down to the Blue Grotto steps 1:00–1:30, bus to Capri town, Piazzetta 2:15, Gardens of Augustus 2:45–3:30.",
-            "evening": "Via Camerelle & Tragara for sunset ≈4:40, back to Marina Grande, ferry to Sorrento 6:40 PM."
+            "morning": "Leave the hotel ≈8:30 AM, ferry 9:25 AM, bus to Anacapri, Villa San Michele 10:30–11:15, Monte Solaro chairlift 11:15–12:30.",
+            "afternoon": "Lunch in Anacapri, Blue Grotto from the steps 1:30–2:00, Piazzetta 2:45, Gardens of Augustus 3:00–3:40.",
+            "evening": "Tragara viewpoint for sunset ≈4:40, shopping on Via Camerelle, funicular down, ferry to Sorrento 6:40 PM."
           },
           "schedule": [
             {
-              "time": "7:00 AM",
+              "time": "8:30 AM",
               "activity": "Taxi from Grand Hotel Aminta to the port",
               "estimated": true
             },
             {
-              "time": "7:15 AM",
-              "activity": "Reach Sorrento ferry port",
-              "sheetRef": "16th Capri Island!180"
+              "time": "8:45 AM",
+              "activity": "Reach Sorrento ferry port, tickets and a coffee"
             },
             {
-              "time": "7:45 AM",
-              "activity": "Ferry to Capri",
+              "time": "9:25 AM",
+              "activity": "Ferry to Capri (the later sailing from your sheet)",
               "sheetRef": "16th Capri Island!181"
             },
             {
-              "time": "8:15–9:15 AM",
-              "activity": "Arrive, bus from Marina Grande to Anacapri",
-              "sheetRef": "16th Capri Island!182"
+              "time": "≈9:55 AM",
+              "activity": "Arrive Marina Grande"
             },
             {
-              "time": "9:30–10:30 AM",
-              "activity": "Villa San Michele",
+              "time": "10:00–10:30 AM",
+              "activity": "Bus from Marina Grande to Anacapri",
+              "estimated": true
+            },
+            {
+              "time": "10:30–11:15 AM",
+              "activity": "Villa San Michele (terrace and sphinx viewpoint)",
               "sheetRef": "16th Capri Island!183"
             },
             {
-              "time": "10:30 AM–12:00 PM",
-              "activity": "Monte Solaro chairlift and viewpoints",
-              "sheetRef": "16th Capri Island!184"
+              "time": "11:15 AM–12:30 PM",
+              "activity": "Monte Solaro chairlift and viewpoints"
             },
             {
-              "time": "12:00–12:45 PM",
-              "activity": "Lunch in Anacapri",
-              "sheetRef": "16th Capri Island!185"
+              "time": "12:30–1:15 PM",
+              "activity": "Lunch in Anacapri"
             },
             {
-              "time": "12:45–1:00 PM",
+              "time": "1:15–1:30 PM",
               "activity": "Bus from Anacapri to the Grotta Azzurra stop",
               "estimated": true
             },
             {
-              "time": "1:00–1:30 PM",
+              "time": "1:30–2:00 PM",
               "activity": "Blue Grotto from the steps: watch the rowboats at the entrance (outside only)",
               "estimated": true
             },
             {
-              "time": "1:30–2:15 PM",
+              "time": "2:00–2:45 PM",
               "activity": "Bus back to Anacapri, then on to Capri town (two buses)",
               "estimated": true
             },
             {
-              "time": "2:15–2:45 PM",
-              "activity": "Piazzetta and historic streets"
+              "time": "2:45–3:00 PM",
+              "activity": "Piazzetta"
             },
             {
-              "time": "2:45–3:30 PM",
-              "activity": "Gardens of Augustus"
+              "time": "3:00–3:40 PM",
+              "activity": "Gardens of Augustus (Faraglioni view)"
             },
             {
-              "time": "3:30–4:30 PM",
-              "activity": "Via Camerelle and Tragara viewpoint (sunset ≈4:40)"
+              "time": "3:40–4:45 PM",
+              "activity": "Walk along Via Camerelle to the Tragara viewpoint, stay for sunset ≈4:40"
             },
             {
-              "time": "4:30–5:30 PM",
-              "activity": "Coffee, then back to Marina Grande",
-              "sheetRef": "16th Capri Island!191"
+              "time": "4:45–5:45 PM",
+              "activity": "Shopping on Via Camerelle and Via Vittorio Emanuele on the way back"
+            },
+            {
+              "time": "5:45–6:15 PM",
+              "activity": "Funicular down to Marina Grande"
             },
             {
               "time": "6:40 PM",
@@ -2712,12 +2769,12 @@
               "sheetRef": "16th Capri Island!192"
             }
           ],
-          "scheduleNote": "Planning targets, not guaranteed connections. Winter ferry schedules are reduced; confirm the return sailing before buying outbound tickets. Alternative outbound: 9:25 AM. Times after lunch are adjusted to fit the Blue Grotto stop.",
+          "scheduleNote": "Planning targets, not guaranteed connections. Winter ferry schedules are reduced; confirm both the 9:25 AM outbound and the 6:40 PM return before buying tickets. Dropped for a later start: Arco Naturale. The Piazzetta is a short stop here; you pass back through it while shopping.",
           "tips": [
-            "If the grotto turns out to be open and the queue is short, you can still decide to go in from the steps (≈€18–19 entry incl. rowboat, cash).",
-            "Buy bus tickets in shops or on board; buses between Anacapri and the grotto run less often in winter.",
-            "Arco Naturale only if you're ahead of schedule; it costs about an hour with steps.",
-            "December ferry schedules are limited and weather-dependent."
+            "Villa San Michele and Monte Solaro first: the villa closes around 3 PM and the chairlift around 4 PM in December (the chairlift also stops in strong wind).",
+            "If the grotto turns out to be open and the queue is short, you can still decide to go in from the steps (≈€18–19 entry incl. rowboat, cash). Rowboats usually stop around 2 PM, so this is borderline.",
+            "Many Capri boutiques close for the winter, so expect some shutters on Via Camerelle; the shops around the Piazzetta and Via Vittorio Emanuele are more likely to be open.",
+            "Buy bus tickets in shops or on board; buses between Anacapri and the grotto run less often in winter."
           ]
         },
         {
@@ -3844,7 +3901,7 @@
       "km": 3,
       "mode": "Taxi",
       "time": "10–15 min",
-      "notes": "Leave ~7:00 AM; be at port 7:15.",
+      "notes": "Leave ~7:00 AM; be at port 7:15. (Grotto from the road plan: leave ~8:30 AM for the 9:25 ferry.)",
       "estimated": [
         "km",
         "time"
