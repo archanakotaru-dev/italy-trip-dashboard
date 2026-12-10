@@ -1860,13 +1860,13 @@
       "dayNumber": 5,
       "date": "2026-12-16",
       "weekday": "Wednesday",
-      "title": "Capri & Anacapri (Naples if bad weather)",
+      "title": "Capri: 3 ways to do it (Naples if bad weather)",
       "city": "Capri, or Naples if the weather is bad",
       "hotel": "Grand Hotel Aminta",
       "intro": [
         "Full-day trip from Sorrento using the ferry, local buses and the funicular. Cover both Capri town and Anacapri.",
         "Capri town: Piazzetta, Gardens of Augustus, Faraglioni viewpoints. Anacapri: Monte Solaro chairlift, Villa San Michele and hilltop scenery. You need local buses or taxis between the two.",
-        "Weather back-up: if the ferries don't run or the forecast is bad, switch to Plan B (Naples) with the buttons below."
+        "Pick one of the three Capri plans with the buttons below: Capri on our own with the Blue Grotto seen from the road, Capri on our own with the Blue Grotto boat trip, or a Capri guided tour that includes the grotto. If the ferries don't run or the forecast is bad, switch to the Naples plan."
       ],
       "places": [
         {
@@ -1967,7 +1967,25 @@
               "license": "CC BY 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Solaro_Chairlift_%E7%B4%A2%E6%8B%89%E7%BE%85%E5%B1%B1%E7%BA%9C%E8%BB%8A_-_panoramio.jpg"
             }
-          ]
+          ],
+          "byOption": {
+            "opt-capri-grotto": {
+              "timeSlot": "11:15 AM–12:30 PM",
+              "transportFromPrevious": {
+                "from": "Marina Grande",
+                "mode": "Bus to Anacapri, then walk 5–10 min",
+                "time": "≈30–45 min"
+              }
+            },
+            "opt-capri-tour": {
+              "timeSlot": "≈10:30 AM–12:30 PM, if the tour allows",
+              "transportFromPrevious": {
+                "from": "Marina Grande",
+                "mode": "Tour minibus to Anacapri",
+                "time": "≈20 min"
+              }
+            }
+          }
         },
         {
           "id": "lunch-anacapri",
@@ -1990,7 +2008,12 @@
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campania_Capri2_tango7174.jpg",
               "caption": "Photo shows the surrounding area, not the venue itself"
             }
-          ]
+          ],
+          "byOption": {
+            "opt-capri-grotto": {
+              "timeSlot": "12:30–1:15 PM"
+            }
+          }
         },
         {
           "id": "piazzetta",
@@ -2021,7 +2044,33 @@
               "license": "CC BY-SA 2.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Italie_2020_(49608950896).jpg"
             }
-          ]
+          ],
+          "byOption": {
+            "opt-capri-view": {
+              "timeSlot": "2:15–2:45 PM",
+              "transportFromPrevious": {
+                "from": "Grotta Azzurra",
+                "mode": "Bus to Anacapri, then bus to Capri town",
+                "time": "≈45 min"
+              }
+            },
+            "opt-capri-grotto": {
+              "timeSlot": "2:00–2:30 PM",
+              "transportFromPrevious": {
+                "from": "Anacapri",
+                "mode": "Local bus or taxi",
+                "time": "≈15–20 min"
+              }
+            },
+            "opt-capri-tour": {
+              "timeSlot": "≈1:30 PM, with the guide",
+              "transportFromPrevious": {
+                "from": "Anacapri",
+                "mode": "Tour minibus",
+                "time": "≈15–20 min"
+              }
+            }
+          }
         },
         {
           "id": "gardens-of-augustus",
@@ -2050,7 +2099,18 @@
               "license": "CC BY-SA 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capri_Via_Krupp_BW_2013-05-14_15-33-40_DxO.jpg"
             }
-          ]
+          ],
+          "byOption": {
+            "opt-capri-view": {
+              "timeSlot": "2:45–3:30 PM"
+            },
+            "opt-capri-grotto": {
+              "timeSlot": "2:30–3:15 PM"
+            },
+            "opt-capri-tour": {
+              "timeSlot": "≈2:00–3:00 PM, with the guide"
+            }
+          }
         },
         {
           "id": "via-camerelle",
@@ -2073,7 +2133,18 @@
               "license": "CC BY-SA 4.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_Camerelle_(Capri),_2008_(01).jpg"
             }
-          ]
+          ],
+          "byOption": {
+            "opt-capri-view": {
+              "timeSlot": "3:30 PM"
+            },
+            "opt-capri-grotto": {
+              "timeSlot": "3:15 PM"
+            },
+            "opt-capri-tour": {
+              "timeSlot": "≈3:00–4:00 PM"
+            }
+          }
         },
         {
           "id": "tragara",
@@ -2105,14 +2176,25 @@
               "license": "CC BY-SA 2.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capri_Faraglioni_with_boat.jpg"
             }
-          ]
+          ],
+          "byOption": {
+            "opt-capri-view": {
+              "timeSlot": "3:30–4:30 PM (sunset ≈4:40)"
+            },
+            "opt-capri-grotto": {
+              "timeSlot": "3:15–4:15 PM, stay for sunset ≈4:40"
+            },
+            "opt-capri-tour": {
+              "timeSlot": "≈4:00–4:45 PM, free time (sunset ≈4:40)"
+            }
+          }
         },
         {
           "id": "arco-naturale",
           "name": "Arco Naturale",
           "category": "viewpoint",
           "badge": "Optional",
-          "timeSlot": "If time allows (3:45–4:30 PM slot)",
+          "timeSlot": "Only if you're ahead of schedule",
           "duration": "45–60 minutes incl. walking",
           "description": "A spectacular natural limestone arch overlooking the sea. It involves a longer walk and some steps. Include only if you have enough time and energy.",
           "transportFromPrevious": {
@@ -2133,13 +2215,91 @@
           ]
         },
         {
+          "id": "blue-grotto-view",
+          "name": "Blue Grotto from the road (Grotta Azzurra steps)",
+          "category": "viewpoint",
+          "badge": "Outside only, free",
+          "timeSlot": "1:00–1:30 PM",
+          "duration": "≈30 minutes plus the bus",
+          "description": "The bus from Anacapri ends right above the grotto. Walk down the steps to the terrace by the entrance to see the tiny opening in the cliff and the rowboats lining up to go in. No ticket needed to look.",
+          "openingHours": "Rowboats only run when the sea is calm, generally ≈9 AM–2 PM in winter. The steps and terrace are open regardless.",
+          "tips": [
+            "If it's open and quiet, you can buy the entry at the steps (≈€18–19, cash) and go in by rowboat.",
+            "Return takes two buses: Grotta Azzurra → Anacapri, then Anacapri → Capri town."
+          ],
+          "transportFromPrevious": {
+            "from": "Anacapri",
+            "mode": "Local bus (Grotta Azzurra line) or taxi",
+            "time": "≈10–15 min",
+            "estimated": true
+          },
+          "mapsQuery": "Grotta Azzurra Anacapri",
+          "photos": [
+            {
+              "src": "public/images/blue-grotto-1.jpg",
+              "alt": "Blue Grotto (Grotta Azzurra)",
+              "author": "Elenagm",
+              "license": "CC BY-SA 4.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grotta_azzurra.capri.JPG"
+            },
+            {
+              "src": "public/images/blue-grotto-2.jpg",
+              "alt": "Blue Grotto (Grotta Azzurra)",
+              "author": "my late related person",
+              "license": "CC BY-SA 4.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:1960_Capri_change_Boats_at_Blue_Lagoon.jpg"
+            }
+          ]
+        },
+        {
+          "id": "capri-guided-tour",
+          "name": "Guided Capri tour with the Blue Grotto",
+          "category": "tour",
+          "badge": "Book ahead",
+          "timeSlot": "≈8:30 AM–4:00 PM (depends on the tour)",
+          "description": "A small-group tour starting at Marina Grande: boat trip around the island (Faraglioni, sea caves) with a Blue Grotto stop when the sea allows, then a guided visit to Anacapri and Capri town by minibus.",
+          "booking": "Not booked. Confirm the tour runs on Dec 16 and what happens if the grotto is closed.",
+          "tips": [
+            "Look for tours with free cancellation in case the ferries are cancelled.",
+            "Ask whether the grotto entry, the chairlift and lunch are included."
+          ],
+          "links": [
+            {
+              "label": "GetYourGuide: Capri, Anacapri & Blue Grotto day trip (from sheet)",
+              "url": "https://www.getyourguide.com/en-au/sorrento-l391/from-sorrento-capri-anacapri-and-blue-grotto-full-day-t541862/"
+            }
+          ],
+          "transportFromPrevious": {
+            "from": "Marina Grande ferry dock",
+            "mode": "Walk",
+            "time": "≈5 min"
+          },
+          "mapsQuery": "Marina Grande Capri",
+          "photos": [
+            {
+              "src": "public/images/tragara-1.jpg",
+              "alt": "Belvedere di Tragara",
+              "author": "MM",
+              "license": "Public domain",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:GarganoBaiaFaraglioni.jpg"
+            },
+            {
+              "src": "public/images/tragara-2.jpg",
+              "alt": "Belvedere di Tragara",
+              "author": "https://www.flickr.com/photos/123824833@N02/",
+              "license": "CC BY-SA 2.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capri_Faraglioni_with_boat.jpg"
+            }
+          ]
+        },
+        {
           "id": "blue-grotto",
           "name": "Blue Grotto (Grotta Azzurra)",
           "category": "sight",
-          "badge": "Not a priority in December",
-          "timeSlot": "Only if the sea is calm",
-          "description": "Famous for its glowing blue water. Not a priority for December: it depends heavily on sea conditions, boat services can be suspended in rough water, and it can consume a lot of sightseeing time.",
-          "openingHours": "Winter generally around 9 AM–2 PM when conditions permit",
+          "badge": "Weather permitting",
+          "timeSlot": "9:00–10:30 AM (first thing)",
+          "description": "Famous for its glowing blue water. You reach the entrance by motorboat from Marina Grande (or by bus from Anacapri), then switch to a small rowboat and lie back to pass the low opening. Only open when the sea is calm, which is often not the case in December.",
+          "openingHours": "Winter generally ≈9 AM–2 PM, last entry ≈1:30 PM, when conditions permit",
           "links": [
             {
               "label": "GetYourGuide: Capri, Anacapri & Blue Grotto day trip (from sheet)",
@@ -2163,7 +2323,27 @@
               "license": "CC BY-SA 4.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:1960_Capri_change_Boats_at_Blue_Lagoon.jpg"
             }
-          ]
+          ],
+          "tips": [
+            "Entry ≈€18–19 paid at the cave in cash; the motorboat from Marina Grande ≈€20–25 extra.",
+            "Ask at the Marina Grande boat kiosks (Laser Capri, Motoscafisti) whether it's open before you buy."
+          ],
+          "transportFromPrevious": {
+            "from": "Marina Grande",
+            "mode": "Motorboat, then rowboat",
+            "time": "≈15–20 min each way",
+            "estimated": true
+          },
+          "byOption": {
+            "opt-capri-tour": {
+              "timeSlot": "≈9:00–10:30 AM, part of the tour's boat trip",
+              "transportFromPrevious": {
+                "from": "Tour boat",
+                "mode": "Transfer to a rowboat at the entrance",
+                "time": "≈5 min"
+              }
+            }
+          }
         },
         {
           "id": "capri-ferry-back",
@@ -2436,27 +2616,27 @@
       "tabLabel": "Capri",
       "options": [
         {
-          "id": "opt-capri",
-          "shortLabel": "☀️ Capri",
-          "label": "Plan A: Capri & Anacapri",
-          "summary": "The main plan, from your sheet. Go if the ferries are running and the sea is calm.",
+          "id": "opt-capri-view",
+          "shortLabel": "Capri on our own - Grotto from the road",
+          "label": "Capri on our own - Grotto from the road",
+          "summary": "Ferry over, explore Capri and Anacapri at your own pace, and take the bus down to the Blue Grotto to see the entrance and the rowboats from the steps, without going in. Cheapest and most flexible.",
           "placeIds": [
             "sorrento-ferry",
             "villa-san-michele",
             "monte-solaro",
             "lunch-anacapri",
+            "blue-grotto-view",
             "piazzetta",
             "gardens-of-augustus",
             "via-camerelle",
             "tragara",
             "arco-naturale",
-            "blue-grotto",
             "capri-ferry-back"
           ],
           "blocks": {
-            "morning": "Ferry 7:45 AM, funicular & bus to Anacapri, Villa San Michele 9:30–10:30, Monte Solaro 10:30–12:00.",
-            "afternoon": "Lunch in Anacapri 12:00–12:45, bus to Capri town, Piazzetta 1:30–2:00, Gardens of Augustus 2:00–2:45, Via Camerelle & Tragara 2:45–3:45.",
-            "evening": "Coffee & photos 3:45–4:30, back to Marina Grande 4:30–5:30, ferry to Sorrento 6:40 PM."
+            "morning": "Ferry 7:45 AM, bus to Anacapri, Villa San Michele 9:30–10:30, Monte Solaro 10:30–12:00.",
+            "afternoon": "Lunch in Anacapri, bus down to the Blue Grotto steps 1:00–1:30, bus to Capri town, Piazzetta 2:15, Gardens of Augustus 2:45–3:30.",
+            "evening": "Via Camerelle & Tragara for sunset ≈4:40, back to Marina Grande, ferry to Sorrento 6:40 PM."
           },
           "schedule": [
             {
@@ -2476,7 +2656,7 @@
             },
             {
               "time": "8:15–9:15 AM",
-              "activity": "Arrive, funicular and transfer toward Anacapri",
+              "activity": "Arrive, bus from Marina Grande to Anacapri",
               "sheetRef": "16th Capri Island!182"
             },
             {
@@ -2495,33 +2675,35 @@
               "sheetRef": "16th Capri Island!185"
             },
             {
-              "time": "12:45–1:30 PM",
-              "activity": "Bus to Capri town",
-              "sheetRef": "16th Capri Island!186"
+              "time": "12:45–1:00 PM",
+              "activity": "Bus from Anacapri to the Grotta Azzurra stop",
+              "estimated": true
             },
             {
-              "time": "1:30–2:00 PM",
-              "activity": "Piazzetta and historic streets",
-              "sheetRef": "16th Capri Island!187"
+              "time": "1:00–1:30 PM",
+              "activity": "Blue Grotto from the steps: watch the rowboats at the entrance (outside only)",
+              "estimated": true
             },
             {
-              "time": "2:00–2:45 PM",
-              "activity": "Gardens of Augustus",
-              "sheetRef": "16th Capri Island!188"
+              "time": "1:30–2:15 PM",
+              "activity": "Bus back to Anacapri, then on to Capri town (two buses)",
+              "estimated": true
             },
             {
-              "time": "2:45–3:45 PM",
-              "activity": "Via Camerelle and Tragara viewpoint",
-              "sheetRef": "16th Capri Island!189"
+              "time": "2:15–2:45 PM",
+              "activity": "Piazzetta and historic streets"
             },
             {
-              "time": "3:45–4:30 PM",
-              "activity": "Relax, coffee and photographs",
-              "sheetRef": "16th Capri Island!190"
+              "time": "2:45–3:30 PM",
+              "activity": "Gardens of Augustus"
+            },
+            {
+              "time": "3:30–4:30 PM",
+              "activity": "Via Camerelle and Tragara viewpoint (sunset ≈4:40)"
             },
             {
               "time": "4:30–5:30 PM",
-              "activity": "Return toward Marina Grande",
+              "activity": "Coffee, then back to Marina Grande",
               "sheetRef": "16th Capri Island!191"
             },
             {
@@ -2530,17 +2712,193 @@
               "sheetRef": "16th Capri Island!192"
             }
           ],
-          "scheduleNote": "Planning targets, not guaranteed connections. Winter ferry schedules are reduced — confirm the return sailing before buying outbound tickets. Alternative outbound: 9:25 AM.",
+          "scheduleNote": "Planning targets, not guaranteed connections. Winter ferry schedules are reduced; confirm the return sailing before buying outbound tickets. Alternative outbound: 9:25 AM. Times after lunch are adjusted to fit the Blue Grotto stop.",
           "tips": [
-            "Top five: Monte Solaro chairlift, Gardens of Augustus, Tragara viewpoint, Villa San Michele, Piazzetta.",
-            "Don't try to cover every attraction.",
+            "If the grotto turns out to be open and the queue is short, you can still decide to go in from the steps (≈€18–19 entry incl. rowboat, cash).",
+            "Buy bus tickets in shops or on board; buses between Anacapri and the grotto run less often in winter.",
+            "Arco Naturale only if you're ahead of schedule; it costs about an hour with steps.",
             "December ferry schedules are limited and weather-dependent."
+          ]
+        },
+        {
+          "id": "opt-capri-grotto",
+          "shortLabel": "Capri on our own - Grotto boat trip",
+          "label": "Capri on our own - Grotto boat trip",
+          "summary": "Ferry over and go straight to the Blue Grotto by motorboat from Marina Grande while the sea is calmest, then explore Anacapri and Capri town on your own. Villa San Michele is dropped to make room.",
+          "placeIds": [
+            "sorrento-ferry",
+            "blue-grotto",
+            "monte-solaro",
+            "lunch-anacapri",
+            "piazzetta",
+            "gardens-of-augustus",
+            "via-camerelle",
+            "tragara",
+            "capri-ferry-back"
+          ],
+          "blocks": {
+            "morning": "Ferry 7:45 AM, motorboat to the Blue Grotto ≈9:00–10:30, bus to Anacapri, Monte Solaro 11:15–12:30.",
+            "afternoon": "Lunch in Anacapri 12:30–1:15, bus to Capri town, Piazzetta 2:00, Gardens of Augustus 2:30–3:15.",
+            "evening": "Via Camerelle & Tragara 3:15–4:15, sunset ≈4:40, ferry to Sorrento 6:40 PM."
+          },
+          "schedule": [
+            {
+              "time": "7:00 AM",
+              "activity": "Taxi from Grand Hotel Aminta to the port",
+              "estimated": true
+            },
+            {
+              "time": "7:15 AM",
+              "activity": "Reach Sorrento ferry port",
+              "sheetRef": "16th Capri Island!180"
+            },
+            {
+              "time": "7:45 AM",
+              "activity": "Ferry to Capri",
+              "sheetRef": "16th Capri Island!181"
+            },
+            {
+              "time": "8:15–9:00 AM",
+              "activity": "Arrive Marina Grande, check the grotto is open, buy the motorboat ticket",
+              "estimated": true
+            },
+            {
+              "time": "9:00–10:30 AM",
+              "activity": "Motorboat to the Blue Grotto, rowboat inside, back to Marina Grande",
+              "estimated": true
+            },
+            {
+              "time": "10:30–11:15 AM",
+              "activity": "Bus from Marina Grande to Anacapri",
+              "estimated": true
+            },
+            {
+              "time": "11:15 AM–12:30 PM",
+              "activity": "Monte Solaro chairlift and viewpoints"
+            },
+            {
+              "time": "12:30–1:15 PM",
+              "activity": "Lunch in Anacapri"
+            },
+            {
+              "time": "1:15–2:00 PM",
+              "activity": "Bus to Capri town"
+            },
+            {
+              "time": "2:00–2:30 PM",
+              "activity": "Piazzetta and historic streets"
+            },
+            {
+              "time": "2:30–3:15 PM",
+              "activity": "Gardens of Augustus"
+            },
+            {
+              "time": "3:15–4:15 PM",
+              "activity": "Via Camerelle and Tragara viewpoint"
+            },
+            {
+              "time": "4:15–5:30 PM",
+              "activity": "Coffee and sunset photos (≈4:40), then back to Marina Grande"
+            },
+            {
+              "time": "6:40 PM",
+              "activity": "Ferry back to Sorrento",
+              "sheetRef": "16th Capri Island!192"
+            }
+          ],
+          "scheduleNote": "Planning targets, not guaranteed connections. Winter ferry schedules are reduced; confirm the return sailing before buying outbound tickets. Alternative outbound: 9:25 AM. Blue Grotto: winter visits generally ≈9 AM–2 PM and only when the sea is calm; it's often closed in December. Entry ≈€18–19 paid at the cave (cash), the Marina Grande motorboat ≈€20–25 extra. Check on the morning at the Marina Grande boat kiosks (Laser Capri, Motoscafisti).",
+          "tips": [
+            "Go to the grotto first: winter visits usually stop around 2 PM and the sea is calmest in the morning.",
+            "If the grotto is closed when you land, switch to the \"Grotto from the road\" order (Anacapri first) and see it from the road instead.",
+            "Bring cash for the grotto entry and a tip for the rowboat; you lie flat in the boat to pass the low entrance.",
+            "December ferry schedules are limited and weather-dependent."
+          ]
+        },
+        {
+          "id": "opt-capri-tour",
+          "shortLabel": "Capri guided tour",
+          "label": "Capri guided tour",
+          "summary": "Ferry over and join a guided tour: a boat trip around the island with a Blue Grotto stop, then a guided visit to Anacapri and Capri town. Least planning, but you follow the tour's timing.",
+          "placeIds": [
+            "sorrento-ferry",
+            "capri-guided-tour",
+            "blue-grotto",
+            "monte-solaro",
+            "piazzetta",
+            "gardens-of-augustus",
+            "via-camerelle",
+            "tragara",
+            "capri-ferry-back"
+          ],
+          "blocks": {
+            "morning": "Ferry 7:45 AM, meet the guide at Marina Grande, boat trip around the island with the Blue Grotto stop.",
+            "afternoon": "Guided visit to Anacapri (Monte Solaro if time allows), lunch, then Capri town: Piazzetta, Gardens of Augustus, Via Camerelle.",
+            "evening": "Free time, Tragara at sunset ≈4:40, ferry to Sorrento 6:40 PM."
+          },
+          "schedule": [
+            {
+              "time": "7:00 AM",
+              "activity": "Taxi from Grand Hotel Aminta to the port",
+              "estimated": true
+            },
+            {
+              "time": "7:15 AM",
+              "activity": "Reach Sorrento ferry port",
+              "sheetRef": "16th Capri Island!180"
+            },
+            {
+              "time": "7:45 AM",
+              "activity": "Ferry to Capri",
+              "sheetRef": "16th Capri Island!181"
+            },
+            {
+              "time": "≈8:30–9:00 AM",
+              "activity": "Meet the guide at Marina Grande",
+              "estimated": true
+            },
+            {
+              "time": "≈9:00–10:30 AM",
+              "activity": "Boat tour around the island with the Blue Grotto stop (weather permitting)",
+              "estimated": true
+            },
+            {
+              "time": "≈10:30 AM–12:30 PM",
+              "activity": "Minibus to Anacapri with the guide; Monte Solaro if the tour allows",
+              "estimated": true
+            },
+            {
+              "time": "≈12:30–1:30 PM",
+              "activity": "Lunch (included or free time, depending on the tour)",
+              "estimated": true
+            },
+            {
+              "time": "≈1:30–4:00 PM",
+              "activity": "Capri town: Piazzetta, Gardens of Augustus, Via Camerelle",
+              "estimated": true
+            },
+            {
+              "time": "≈4:00–5:30 PM",
+              "activity": "Free time, Tragara at sunset, back to Marina Grande",
+              "estimated": true
+            },
+            {
+              "time": "6:40 PM",
+              "activity": "Ferry back to Sorrento",
+              "sheetRef": "16th Capri Island!192"
+            }
+          ],
+          "scheduleNote": "Times depend on the tour you book. Planning targets, not guaranteed connections. Winter ferry schedules are reduced; confirm the return sailing before buying outbound tickets. Alternative outbound: 9:25 AM.",
+          "tips": [
+            "Book a tour that confirms it runs on Dec 16; many Capri tours run a reduced schedule in winter.",
+            "Check the policy if the Blue Grotto is closed that day (common in December): most tours just skip it, so ask about a partial refund.",
+            "Some full-day tours from Sorrento (like the GetYourGuide one in your sheet) include their own boat from Sorrento; if you book one of those, skip the ferry tickets.",
+            "Confirm whether the grotto entry (≈€18–19) and lunch are included."
           ]
         },
         {
           "id": "opt-naples",
           "shortLabel": "🌧️ Naples (bad weather)",
-          "label": "Plan B: Naples (if Capri is off)",
+          "label": "Naples (if Capri is off)",
           "summary": "Use this if the Capri ferries are cancelled or the forecast is bad. It's a road trip, so sea conditions don't matter, and much of it is indoors or covered. Must-sees only: castles and churches are left out.",
           "placeIds": [
             "transfer-sorrento-naples",
@@ -3492,7 +3850,8 @@
         "time"
       ],
       "sheetRef": "16th Capri Island!180",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3506,7 +3865,8 @@
         "km"
       ],
       "sheetRef": "16th Capri Island!37,242",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3520,7 +3880,8 @@
         "km"
       ],
       "sheetRef": "16th Capri Island!147,160,172",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3535,7 +3896,37 @@
         "time"
       ],
       "sheetRef": "16th Capri Island!152",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
+    },
+    {
+      "day": 5,
+      "option": "opt-capri-view",
+      "from": "Anacapri",
+      "to": "Blue Grotto (Grotta Azzurra stop)",
+      "km": 3,
+      "mode": "Local bus or taxi",
+      "time": "≈10–15 min",
+      "notes": "Last stop, then steps down to the entrance. Return needs two buses via Anacapri.",
+      "estimated": [
+        "km",
+        "time"
+      ]
+    },
+    {
+      "day": 5,
+      "option": "opt-capri-grotto",
+      "optionTag": "Grotto boat trip & guided tour",
+      "from": "Marina Grande",
+      "to": "Blue Grotto (by sea)",
+      "km": 4,
+      "mode": "Motorboat, then rowboat",
+      "time": "≈15–20 min each way",
+      "notes": "Only when the sea is calm; ≈€20–25 boat + ≈€18–19 entry.",
+      "estimated": [
+        "km",
+        "time"
+      ]
     },
     {
       "day": 5,
@@ -3549,7 +3940,8 @@
         "km"
       ],
       "sheetRef": "16th Capri Island!153",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3563,7 +3955,8 @@
         "km"
       ],
       "sheetRef": "16th Capri Island!154",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3578,7 +3971,8 @@
         "time"
       ],
       "sheetRef": "16th Capri Island!186",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3592,7 +3986,8 @@
         "km"
       ],
       "sheetRef": "16th Capri Island!148",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3606,7 +4001,8 @@
         "km"
       ],
       "sheetRef": "16th Capri Island!149",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3620,7 +4016,8 @@
         "km"
       ],
       "sheetRef": "16th Capri Island!150",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3634,7 +4031,8 @@
         "km"
       ],
       "sheetRef": "16th Capri Island!151",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3648,7 +4046,8 @@
         "km"
       ],
       "sheetRef": "16th Capri Island!170",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3662,7 +4061,8 @@
         "km"
       ],
       "sheetRef": "16th Capri Island!35,244",
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,
@@ -3676,7 +4076,8 @@
         "km",
         "time"
       ],
-      "option": "opt-capri"
+      "option": "capri",
+      "optionTag": "☀️ All Capri plans"
     },
     {
       "day": 5,

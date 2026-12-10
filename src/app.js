@@ -5,7 +5,7 @@ const KM_TO_MILES = 0.621371;
 
 const CATEGORY_ICONS = {
   sight: '🏛️', viewpoint: '🌅', shopping: '🛍️', restaurant: '🍝', food: '☕',
-  hotel: '🏨', transport: '🚐', town: '🏘️',
+  hotel: '🏨', transport: '🚐', town: '🏘️', tour: '⛵',
 };
 
 // Hand-placed schematic positions (not to scale) so the Amalfi Coast cluster stays readable on a phone.
@@ -292,10 +292,16 @@ function renderShops(day) {
   </section>`;
 }
 
+// A place shared by several plans can carry plan-specific times or directions in `byOption`.
+function withPlanOverrides(place, plan) {
+  return place.byOption?.[plan.id] ? { ...place, ...place.byOption[plan.id] } : place;
+}
+
 function renderDay(day) {
   // A day with options (e.g. a bad-weather plan) shows one plan at a time; other days read straight from the day.
   const plan = day.options ? (day.options.find((o) => o.id === state.dayOptions[day.id]) ?? day.options[0]) : day;
-  const places = day.options ? day.places.filter((p) => plan.placeIds.includes(p.id)) : day.places;
+  // Plans list their places in visiting order, which can differ from the day's master list.
+  const places = day.options ? plan.placeIds.map((id) => day.places.find((p) => p.id === id)).filter(Boolean) : day.places;
   const switcher = day.options ? `
     <div class="segmented" role="tablist" aria-label="Plans for this day">
       ${day.options.map((o) => `<button role="tab" aria-selected="${o.id === plan.id}" data-day="${esc(day.id)}" data-option="${esc(o.id)}">${esc(o.shortLabel)}</button>`).join('')}
@@ -309,7 +315,7 @@ function renderDay(day) {
   const body = `
     ${plan.schedule?.length ? `<section class="panel"><h2>Schedule</h2>${renderSchedule(plan.schedule)}${plan.scheduleNote ? `<p class="muted small">${esc(plan.scheduleNote)}</p>` : ''}</section>` : ''}
     <h2 class="section-title">Places (${places.length})</h2>
-    <div class="places">${places.map(renderPlace).join('')}</div>`;
+    <div class="places">${places.map((place) => renderPlace(withPlanOverrides(place, plan))).join('')}</div>`;
 
   return `
   <section class="day-hero">
@@ -348,7 +354,7 @@ function renderTravel() {
           <tbody>
           ${dayLegs.map((leg) => `
             <tr>
-              <td data-label="Route"><div><strong>${esc(leg.from)}</strong> → <strong>${esc(leg.to)}</strong> ${leg.option ? tag(day.options?.find((o) => o.id === leg.option)?.shortLabel ?? leg.option, 'info') : ''}</div></td>
+              <td data-label="Route"><div><strong>${esc(leg.from)}</strong> → <strong>${esc(leg.to)}</strong> ${leg.option ? tag(leg.optionTag ?? day.options?.find((o) => o.id === leg.option)?.shortLabel ?? leg.option, 'info') : ''}</div></td>
               <td data-label="Distance"><div>${leg.km === null ? '—' : `${esc(leg.km)} km <span class="muted">· ${esc(kmToMilesText(leg.km))} mi</span>`} ${isEst(leg, 'km') ? tag('estimated', 'est') : ''}</div></td>
               <td data-label="Mode"><div>${esc(leg.mode)}</div></td>
               <td data-label="Time"><div>${esc(leg.time)} ${isEst(leg, 'time') ? tag('estimated', 'est') : ''}</div></td>
