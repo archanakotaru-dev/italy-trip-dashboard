@@ -51,6 +51,20 @@ Conventions:
 
 To compress a large photo on a Mac: `sips -Z 1000 -s formatOptions 70 photo.jpg`.
 
+## Tickets tab (locked section)
+
+Phone numbers and booking times live in `ticketsPage` in `data/itinerary.json` and are public.
+Barcodes, booking references and confirmation numbers are **encrypted** in `data/tickets-locked.json`
+and only appear after the group passphrase is entered on the Tickets tab.
+
+The readable source (`tickets.json`, barcode PNGs, `passphrase.txt`) lives in `../tickets-private/`,
+**outside this repo**, so it is never committed or deployed. To change a ticket or the passphrase,
+edit that file and re-lock:
+
+```bash
+TICKETS_PASSPHRASE="$(cat ../tickets-private/passphrase.txt)" node scripts/lock-tickets.mjs ../tickets-private/tickets.json
+```
+
 ## Deploy to Vercel
 
 You need a free Vercel account and Node.js (for the CLI).

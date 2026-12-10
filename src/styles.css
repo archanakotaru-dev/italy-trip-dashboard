@@ -285,3 +285,41 @@ main { max-width: 1100px; margin: 0 auto; padding: 1rem 1rem 3rem; outline: none
 .shop-head { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
 .shop .btn-link { margin-top: 0.4rem; }
 @media (min-width: 720px) { .shop-list { grid-template-columns: 1fr 1fr; } }
+
+/* ---------- Tickets & bookings ---------- */
+.contact-primary { border: 2px solid var(--sea); }
+.call-row { display: grid; gap: 0.6rem; }
+.call-btn {
+  display: flex; flex-direction: column; gap: 0.1rem; min-height: 56px; padding: 0.6rem 1rem; border-radius: 14px;
+  background: var(--sea); color: #fff; text-decoration: none;
+}
+.call-btn:hover { background: var(--sea-dark); color: #fff; }
+.call-btn strong { font-size: 1.15rem; letter-spacing: 0.02em; }
+.call-btn small { opacity: 0.85; }
+.contact-more summary { cursor: pointer; list-style: none; }
+.contact-more summary h2 { display: inline; }
+.contact-more summary::after { content: " ▾"; color: var(--ink-soft); }
+.contact-more[open] summary::after { content: " ▴"; }
+.contact-list { list-style: none; margin: 0.8rem 0 0; padding: 0; display: grid; gap: 0.7rem; }
+.unlock-form { display: grid; gap: 0.5rem; max-width: 420px; }
+.unlock-form input[type="password"] { min-height: 48px; padding: 0.5rem 0.8rem; border: 1.5px solid var(--line); border-radius: 12px; font: inherit; }
+.remember { display: flex; gap: 0.5rem; align-items: center; }
+.unlock-error { color: var(--terra-dark); margin: 0; }
+.ticket-list { display: grid; gap: 1rem; margin-bottom: 1.2rem; }
+.ticket { border: 1.5px dashed var(--line); border-radius: 14px; padding: 1rem; background: #fff; text-align: center; }
+/* Barcodes must stay crisp and high-contrast so gate scanners read them first time. */
+/* Fixed widths (half or 3/4 of the 520px source) keep every bar a whole number of device pixels on 1x/2x/3x screens. */
+.barcode { display: block; width: 260px; max-width: none; height: auto; margin: 0.6rem auto 0.2rem; background: #fff; image-rendering: pixelated; }
+@media (min-width: 440px) { .barcode { width: 390px; } }
+.ticket-ref { font: 700 1.35rem/1.2 ui-monospace, Menlo, Consolas, monospace; letter-spacing: 0.12em; margin: 0 0 0.6rem; }
+.ticket-facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.2rem; margin: 0 0 0.5rem; }
+.ticket-facts dt { font-size: 0.75rem; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; }
+.ticket-facts dd { margin: 0; font-weight: 600; }
+.costco-conf strong { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 1.2rem; letter-spacing: 0.06em; }
+.booking-list { list-style: none; margin: 0; padding: 0; }
+.booking h3 { margin-bottom: 0.2rem; }
+.booking-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+.booking-ticket { border-left: 4px solid var(--terra); }
+@media (min-width: 720px) {
+  .call-row { grid-template-columns: 1fr 1fr; }
+}

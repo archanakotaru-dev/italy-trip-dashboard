@@ -19,7 +19,7 @@ const MAP_POINTS = [
   { name: 'Capri', x: 150, y: 258, label: [-12, 5, 'end'] },
 ];
 
-const state = { data: null, dayOptions: {} };
+const state = { data: null, dayOptions: {}, tickets: null };
 
 // Every string from the JSON goes through this before entering innerHTML.
 const esc = (value) => String(value ?? '')
@@ -385,6 +385,128 @@ function renderCredits() {
   </section>`;
 }
 
+// ---------- Tickets & bookings ----------
+
+const LOCKED_TICKETS_URL = 'data/tickets-locked.json';
+const UNLOCKED_STORAGE_KEY = 'tickets-unlocked';
+const BARCODE_PREFIX = 'data:image/png;base64,';
+
+// Booking refs, barcodes and confirmation numbers are AES-GCM encrypted (see scripts/lock-tickets.mjs)
+// because the site is public; the passphrase never leaves the phone.
+async function unlockTickets(passphrase) {
+  const response = await fetch(LOCKED_TICKETS_URL, { cache: 'no-cache' });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const locked = await response.json();
+  const fromBase64 = (text) => Uint8Array.from(atob(text), (char) => char.charCodeAt(0));
+  const baseKey = await crypto.subtle.importKey('raw', new TextEncoder().encode(passphrase), 'PBKDF2', false, ['deriveKey']);
+  const key = await crypto.subtle.deriveKey(
+    { name: 'PBKDF2', hash: 'SHA-256', salt: fromBase64(locked.salt), iterations: locked.iterations },
+    baseKey,
+    { name: 'AES-GCM', length: 256 },
+    false,
+    ['decrypt'],
+  );
+  const plaintext = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromBase64(locked.iv) }, key, fromBase64(locked.ciphertext));
+  return JSON.parse(new TextDecoder().decode(plaintext));
+}
+
+function renderContacts(contacts) {
+  const [primary, ...others] = contacts;
+  const lines = (contact) => contact.lines.map((line) => `
+    <a class="call-btn" href="tel:${esc(line.tel)}"><small>${esc(line.label)}</small><strong>📞 ${esc(line.number)}</strong></a>`).join('');
+  return `
+  <section class="panel contact-primary">
+    <h2>${esc(primary.name)}</h2>
+    <div class="call-row">${lines(primary)}</div>
+    <p class="muted small">${esc(primary.hours)}</p>
+  </section>
+  <details class="panel contact-more">
+    <summary><h2>Other phone numbers</h2></summary>
+    <ul class="contact-list">
+      ${others.map((contact) => `
+        <li><strong>${esc(contact.name)}</strong>
+          ${contact.lines.map((line) => `<a href="tel:${esc(line.tel)}">${esc(line.number)}</a>`).join(' · ')}
+          ${contact.email ? ` · <a href="mailto:${esc(contact.email)}">${esc(contact.email)}</a>` : ''}
+          ${contact.hours ? `<br><span class="muted small">${esc(contact.hours)}</span>` : ''}</li>`).join('')}
+    </ul>
+  </details>`;
+}
+
+function renderLockedSection() {
+  const unlocked = state.tickets;
+  if (!unlocked) {
+    return `
+    <section class="panel locked" id="locked">
+      <h2>🔒 Tickets & confirmation numbers</h2>
+      <p>Barcodes, booking references and confirmation numbers are locked because this site is public. Enter the group passphrase to show them.</p>
+      <form class="unlock-form" data-unlock>
+        <label for="ticket-passphrase" class="small">Passphrase</label>
+        <input id="ticket-passphrase" name="passphrase" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+        <label class="remember small"><input type="checkbox" name="remember" checked> Keep unlocked on this phone (works offline on the day)</label>
+        <button class="btn" type="submit">Unlock</button>
+        <p class="unlock-error small" role="alert" hidden></p>
+      </form>
+    </section>`;
+  }
+  const { tickets, costco } = unlocked;
+  return `
+  <section class="panel locked is-open" id="locked">
+    <h2>🎟️ Tickets</h2>
+    <p class="muted small">Turn your screen brightness up before showing a barcode.</p>
+    <div class="ticket-list">
+      ${tickets.map((ticket) => `
+        <article class="ticket" id="ticket-${esc(ticket.id)}">
+          <p class="eyebrow">${esc(ticket.when)}</p>
+          <h3>${esc(ticket.title)}</h3>
+          ${String(ticket.barcode).startsWith(BARCODE_PREFIX) ? `<img class="barcode" src="${esc(ticket.barcode)}" alt="Barcode for booking ${esc(ticket.bookingRef)}" width="520" height="216">` : ''}
+          <p class="ticket-ref">${esc(ticket.bookingRef)}</p>
+          <dl class="ticket-facts">
+            <div><dt>Name</dt><dd>${esc(ticket.leadName)}</dd></div>
+            <div><dt>Travellers</dt><dd>${esc(ticket.travellers)}</dd></div>
+            ${ticket.operatorRef ? `<div><dt>Operator ref</dt><dd>${esc(ticket.operatorRef)}</dd></div>` : ''}
+          </dl>
+          <p class="small">${esc(ticket.note)}</p>
+        </article>`).join('')}
+    </div>
+    <h2>Costco Travel</h2>
+    <p class="costco-conf">Confirmation <strong>${esc(costco.confirmation)}</strong></p>
+    ${costco.hotels.map((hotel) => `
+      <h4>${esc(hotel.name)} · ${esc(hotel.dates)}</h4>
+      <ul class="plain-list">
+        ${hotel.rooms.map((room) => `<li>${esc(room.room)}: <strong>${esc(room.confirmation)}</strong> · ${esc(room.lead)} (${esc(room.guests)})</li>`).join('')}
+      </ul>`).join('')}
+    <h4>Travellers on the Costco booking</h4>
+    <p class="small">${costco.travellers.map(esc).join(' · ')}</p>
+    <button class="btn btn-ghost" type="button" data-lock>🔒 Lock again</button>
+  </section>`;
+}
+
+function renderTickets() {
+  const { contacts, bookings } = state.data.ticketsPage;
+  return `
+  <section class="day-hero">
+    <p class="eyebrow">Everything you need to show or call</p>
+    <h1>Tickets & bookings</h1>
+  </section>
+  ${renderContacts(contacts)}
+  ${renderLockedSection()}
+  <h2 class="section-title">All bookings, in order</h2>
+  <ol class="booking-list">
+    ${bookings.map((booking) => `
+      <li class="panel booking booking-${esc(booking.kind)}">
+        <p class="eyebrow">${esc(formatDate(booking.date, { weekday: 'short', day: 'numeric', month: 'short' }))} · ${esc(booking.time)}</p>
+        <h3>${esc(booking.title)}</h3>
+        <p class="muted small">${esc(booking.provider)}</p>
+        ${booking.address ? `<p class="small">📍 ${esc(booking.address)}</p>` : ''}
+        <ul class="plain-list small">${booking.details.map((detail) => `<li>${esc(detail)}</li>`).join('')}</ul>
+        <div class="booking-actions">
+          ${booking.mapsQuery ? `<a class="btn-link" href="${esc(mapsSearchUrl(booking.mapsQuery))}" target="_blank" rel="noopener">Open in Maps</a>` : ''}
+          ${booking.ticketId ? `<a class="btn-link" href="#tickets/${state.tickets ? `ticket-${esc(booking.ticketId)}` : 'locked'}">🎟️ ${state.tickets ? 'Show ticket' : 'Ticket (locked)'}</a>` : ''}
+        </div>
+      </li>`).join('')}
+  </ol>`;
+}
+
 // ---------- Routing ----------
 
 function renderTabs(activeId) {
@@ -392,6 +514,7 @@ function renderTabs(activeId) {
     { id: 'overview', label: 'Overview' },
     ...state.data.days.map((d) => ({ id: d.id, label: `D${d.dayNumber}`, sub: d.tabLabel ?? d.city })),
     { id: 'travel', label: 'Travel' },
+    { id: 'tickets', label: 'Tickets', sub: 'Bookings' },
   ];
   document.getElementById('tabs').innerHTML = items.map((item) => `
     <a href="#${item.id}" class="tab ${item.id === activeId ? 'is-active' : ''}" ${item.id === activeId ? 'aria-current="page"' : ''}>
@@ -408,11 +531,14 @@ function route({ keepScroll = false } = {}) {
   let html;
   if (day) html = renderDay(day);
   else if (viewId === 'travel') html = renderTravel();
+  else if (viewId === 'tickets') html = renderTickets();
   else if (viewId === 'credits') html = renderCredits();
   else html = renderOverview();
   app.innerHTML = html;
-  renderTabs(day || viewId === 'travel' ? viewId : viewId === 'credits' ? 'credits' : 'overview');
-  document.title = `${day ? `Day ${day.dayNumber} · ${day.title}` : viewId === 'travel' ? 'Distances & travel' : 'Overview'} — ${state.data.trip.title}`;
+  const isTopLevel = day || viewId === 'travel' || viewId === 'tickets';
+  renderTabs(isTopLevel ? viewId : viewId === 'credits' ? 'credits' : 'overview');
+  const titles = { travel: 'Distances & travel', tickets: 'Tickets & bookings' };
+  document.title = `${day ? `Day ${day.dayNumber} · ${day.title}` : titles[viewId] ?? 'Overview'} — ${state.data.trip.title}`;
   if (keepScroll) return;
   if (anchor) document.getElementById(anchor)?.scrollIntoView();
   else window.scrollTo({ top: 0 });
@@ -427,6 +553,31 @@ function bindEvents() {
       route({ keepScroll: true });
     }
     if (event.target.closest('[data-print]')) window.print();
+    if (event.target.closest('[data-lock]')) {
+      state.tickets = null;
+      localStorage.removeItem(UNLOCKED_STORAGE_KEY);
+      route({ keepScroll: true });
+    }
+  });
+  app.addEventListener('submit', async (event) => {
+    const form = event.target.closest('[data-unlock]');
+    if (!form) return;
+    event.preventDefault();
+    const button = form.querySelector('button');
+    const error = form.querySelector('.unlock-error');
+    button.disabled = true;
+    button.textContent = 'Unlocking…';
+    try {
+      state.tickets = await unlockTickets(form.passphrase.value.trim());
+      if (form.remember.checked) localStorage.setItem(UNLOCKED_STORAGE_KEY, JSON.stringify(state.tickets));
+      route({ keepScroll: true });
+    } catch {
+      // AES-GCM rejects a wrong key outright, so any failure here is almost always a mistyped passphrase.
+      error.textContent = navigator.onLine ? 'That passphrase didn’t work. Check it and try again.' : 'You’re offline. Unlock once while you have signal.';
+      error.hidden = false;
+      button.disabled = false;
+      button.textContent = 'Unlock';
+    }
   });
   app.addEventListener('change', (event) => {
     const box = event.target.closest('.checklist input');
@@ -446,6 +597,11 @@ async function init() {
   } catch (error) {
     document.getElementById('app').innerHTML = `<p class="loading">Couldn't load <code>${DATA_URL}</code> (${esc(error.message)}). If you opened index.html directly, run a local server — see README.</p>`;
     return;
+  }
+  try {
+    state.tickets = JSON.parse(localStorage.getItem(UNLOCKED_STORAGE_KEY));
+  } catch {
+    localStorage.removeItem(UNLOCKED_STORAGE_KEY);
   }
   bindEvents();
   route();

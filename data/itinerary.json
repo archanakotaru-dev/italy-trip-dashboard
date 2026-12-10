@@ -100,31 +100,31 @@
   },
   "bookings": [
     {
-      "item": "Vatican Museums entry (incl. Sistine Chapel)",
+      "item": "Vatican skip-the-line guided tour (Museums, Sistine Chapel, St. Peter's) — meet Via Plauto 17/A",
       "date": "2026-12-12",
-      "time": "2:20 PM",
-      "status": "Booked",
+      "time": "2:25 PM (be there 2:05)",
+      "status": "Booked (Viator)",
       "sheetRef": "Rome 12th!71"
     },
     {
-      "item": "Colosseum + Roman Forum guided tour (Palatine Hill access)",
+      "item": "Colosseum, Roman Forum & Palatine Hill guided tour — meet Via delle Terme di Tito 93",
       "date": "2026-12-13",
-      "time": "10:30 AM",
-      "status": "Booked",
+      "time": "10:30 AM (be there 10:15)",
+      "status": "Booked (Viator)",
       "sheetRef": "Rome 13th!26 (time from you)"
     },
     {
       "item": "Private transfer NH Roma Giustiniano → Grand Hotel Aminta",
       "date": "2026-12-14",
-      "time": "Morning (time TBD)",
-      "status": "Planned — confirm booking & pickup time",
+      "time": "9:30 AM pickup at the hotel",
+      "status": "Booked (Costco)",
       "source": "you"
     },
     {
       "item": "Costco day tour: Positano, Amalfi, Ravello",
       "date": "2026-12-15",
-      "time": "Depart Sorrento ~8:00 AM (target, not confirmed)",
-      "status": "Booked",
+      "time": "8:55 AM lobby pickup",
+      "status": "Booked (Costco)",
       "sheetRef": "15th Pos,Amalfi,Ravello!91,94"
     },
     {
@@ -149,10 +149,10 @@
       "source": "you"
     },
     {
-      "item": "Airport transfer FCO → hotel (private van or 2 taxis)",
+      "item": "Airport transfer FCO → hotel (private, driver with Costco Travel sign)",
       "date": "2026-12-12",
       "time": "after 8:30 AM landing",
-      "status": "Pre-booking recommended",
+      "status": "Booked (Costco)",
       "sheetRef": "Rome 12th!36,38"
     },
     {
@@ -212,7 +212,7 @@
       ],
       "blocks": {
         "morning": "Land at FCO 8:30 AM, transfer to NH Collection Roma Giustiniano, drop luggage, freshen up.",
-        "afternoon": "Lunch in Prati 12:00–1:00 PM, reach Vatican entrance 1:50 PM, Vatican Museums 2:20–5:30 PM.",
+        "afternoon": "Lunch in Prati 12:00–1:00 PM, check in for the Vatican tour at Via Plauto 17/A by 2:05 PM, tour 2:25–≈5:30 PM.",
         "evening": "Rest at hotel 5:30–6:30 PM, dinner near Barberini 7:00–7:30 PM, back to hotel ~8:30 PM."
       },
       "schedule": [
@@ -242,13 +242,13 @@
           "sheetRef": "Rome 12th!162"
         },
         {
-          "time": "1:50 PM",
-          "activity": "Reach Vatican entrance",
+          "time": "2:05 PM",
+          "activity": "Check in at the tour meeting point, Via Plauto 17/A (Borgo Pio)",
           "sheetRef": "Rome 12th!163"
         },
         {
-          "time": "2:20–5:30 PM",
-          "activity": "Vatican Museums",
+          "time": "2:25–≈5:30 PM",
+          "activity": "Vatican guided tour: Museums, Sistine Chapel, St. Peter's (ends in the Basilica)",
           "sheetRef": "Rome 12th!164"
         },
         {
@@ -278,8 +278,8 @@
           "description": "Arrival airport. For your group, especially with luggage, prefer a pre-booked private transfer rather than managing trains and suitcases after a long flight.",
           "tickets": "Taxi fixed fare ≈ €55 per vehicle for up to 4 passengers — 6 people need two taxis or a private van.",
           "tips": [
-            "Pre-book a private van for 6 adults + luggage.",
-            "A single standard taxi cannot take all six."
+            "After customs, look for the driver holding a Costco Travel sign.",
+            "Can't find the driver? Call Your Private Italy (+39 089 935 5288) before leaving the airport."
           ],
           "mapsQuery": "Rome Fiumicino Airport",
           "sheetRef": "Rome 12th!22-39",
@@ -291,7 +291,8 @@
               "license": "CC BY-SA 3.0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur-terminal-Rome-Fiumicino.JPG"
             }
-          ]
+          ],
+          "booking": "Booked (Costco): private transfer to the hotel. Driver waits with a Costco Travel sign."
         },
         {
           "id": "hotel-nh-day1",
@@ -357,16 +358,16 @@
           "id": "vatican-museums",
           "name": "Vatican Museums & Sistine Chapel",
           "category": "sight",
-          "timeSlot": "2:20–5:30 PM",
+          "timeSlot": "2:25–≈5:30 PM (meet 2:05 PM at Via Plauto 17/A)",
           "duration": "2.5–3.5 hours",
-          "description": "Booked entry at 2:20 PM.",
+          "description": "Booked skip-the-line guided tour, about 3 hours: Vatican Museums, Sistine Chapel and St. Peter's Basilica, ending inside the Basilica. Check in at the meeting point, Via Plauto 17/A in Borgo Pio, 20 minutes early.",
           "highlights": [
             "Gallery of Maps",
             "Raphael Rooms",
             "Gallery of Tapestries",
             "Sistine Chapel"
           ],
-          "booking": "Booked — 2:20 PM entry",
+          "booking": "Booked (Viator): 2:25 PM English skip-the-line tour of the Museums, Sistine Chapel & St. Peter's. Ticket in the Tickets tab.",
           "transportFromPrevious": {
             "from": "Lunch in Prati",
             "mode": "Walk",
@@ -560,25 +561,25 @@
         "Piazza Venezia, Piazza del Campidoglio and the Pantheon are removed, as requested. Schedule kept relaxed enough to include breaks."
       ],
       "blocks": {
-        "morning": "Taxi/Uber 10:00 AM, Colosseum 10:30 AM–12:00 PM, Roman Forum 12:00–1:30 PM (guided tour).",
+        "morning": "Taxi/Uber 9:50 AM, meet the guide 10:15 at Via delle Terme di Tito 93, Colosseum, Roman Forum & Palatine Hill tour 10:30 AM–1:30 PM.",
         "afternoon": "Lunch 1:30–2:30, Trevi 2:45–3:15, Spanish Steps 3:25–4:05, Via del Corso shopping 4:05–5:00, Piazza Navona Christmas market 5:15–6:00.",
         "evening": "Hotel break 6:15–7:00, dinner in Trastevere 7:30–9:00, Piazza Trilussa from 9:30 PM, taxis back."
       },
       "schedule": [
         {
-          "time": "10:00 AM",
-          "activity": "Taxi/Uber from hotel to Colosseum (2 cars)",
+          "time": "9:50 AM",
+          "activity": "Taxi/Uber from hotel to Via delle Terme di Tito 93 (2 cars)",
           "estimated": true
         },
         {
           "time": "10:30 AM–12:00 PM",
-          "activity": "Colosseum (guided tour)",
+          "activity": "Colosseum (guided tour; meet 10:15 AM)",
           "sheetTime": "9:00–10:30 AM",
           "sheetRef": "Rome 13th!29"
         },
         {
           "time": "12:00–1:30 PM",
-          "activity": "Roman Forum",
+          "activity": "Roman Forum & Palatine Hill (same guided tour, ends back at the office)",
           "sheetTime": "10:30 AM–12:30 PM",
           "sheetRef": "Rome 13th!35"
         },
@@ -659,15 +660,15 @@
           "id": "colosseum",
           "name": "Colosseum",
           "category": "sight",
-          "timeSlot": "10:30 AM–12:00 PM",
+          "timeSlot": "10:30 AM–12:00 PM (meet 10:15 AM at Via delle Terme di Tito 93)",
           "duration": "1.5 hours",
-          "description": "Explore the Colosseum with your guided tour. The actual start time should follow your ticket.",
-          "booking": "Booked — 10:30 AM guided tour (Colosseum Entry with Roman Forum, Palatine Hill Access)",
+          "description": "Booked 3-hour guided tour covering the Colosseum, Roman Forum and Palatine Hill. Meet at the Enjoy Rome office, Via delle Terme di Tito 93, 15 minutes early to swap the voucher for tickets. Everyone needs photo ID.",
+          "booking": "Booked (Viator, Enjoy Rome): 10:30 AM English guided tour incl. Roman Forum & Palatine Hill. Ticket in the Tickets tab.",
           "transportFromPrevious": {
             "from": "NH Collection Roma Giustiniano",
             "mode": "Taxi or Uber (2 cars for 6)",
             "distanceKm": "2.5–2.8",
-            "time": "≈15 min by car (30–35 min walking)"
+            "time": "≈15 min by car (30–35 min walking); leave by 9:50 AM"
           },
           "tips": [
             "Leave the hotel by 10:00 AM by taxi/Uber; be at the meeting point ~10:15.",
@@ -1153,9 +1154,9 @@
       },
       "schedule": [
         {
-          "time": "≈9:30 AM–1:00 PM",
+          "time": "9:30 AM–≈1:00 PM",
           "activity": "Private transfer NH Roma Giustiniano → Grand Hotel Aminta, check in",
-          "estimated": true
+          "estimated": false
         },
         {
           "time": "1:45 PM",
@@ -1211,7 +1212,7 @@
           "timeSlot": "≈9:30 AM – 1:00 PM",
           "duration": "≈3–3.5 hours (≈270 km)",
           "description": "Door-to-door private transfer from NH Collection Roma Giustiniano to Grand Hotel Aminta — the easiest option for six people with luggage.",
-          "booking": "Confirm pickup time and vehicle size (6 adults + luggage)",
+          "booking": "Booked (Costco): private van arrives at the hotel 9:30 AM. Tell the front desk you're waiting for it.",
           "estimated": true,
           "tips": [
             "Ask the driver for a coffee stop on the A1 motorway.",
@@ -1585,23 +1586,23 @@
         "Updated Dec 8 with your list: Ravello now starts with Villa Cimbrone's Terrace of Infinity, and Positano's majolica dome and Amalfi's Cloister of Paradise are added as short stops."
       ],
       "blocks": {
-        "morning": "Depart Sorrento 8:00 AM, Positano 9:00–11:00 AM.",
-        "afternoon": "Amalfi + lunch 11:30 AM–1:30 PM (Cloister of Paradise optional), drive to Ravello, Villa Cimbrone & Infinity Terrace 2:00–3:15, Villa Rufolo if time.",
+        "morning": "Lobby pickup 8:55 AM (private driver), Positano ≈9:50–11:15 AM.",
+        "afternoon": "Amalfi + lunch 11:45 AM–1:30 PM (Cloister of Paradise optional), drive to Ravello, Villa Cimbrone & Infinity Terrace 2:00–3:15, Villa Rufolo if time.",
         "evening": "Return toward Sorrento 4:00–5:30 PM, reach Sorrento 5:30–6:00 PM."
       },
       "schedule": [
         {
-          "time": "8:00 AM",
-          "activity": "Depart Sorrento",
+          "time": "8:55 AM",
+          "activity": "Driver picks you up in the hotel lobby (be down by 8:50)",
           "sheetRef": "15th Pos,Amalfi,Ravello!94"
         },
         {
-          "time": "9:00–11:00 AM",
+          "time": "≈9:50–11:15 AM",
           "activity": "Positano",
           "sheetRef": "15th Pos,Amalfi,Ravello!95"
         },
         {
-          "time": "11:30 AM–1:30 PM",
+          "time": "11:45 AM–1:30 PM",
           "activity": "Amalfi + lunch",
           "sheetRef": "15th Pos,Amalfi,Ravello!96"
         },
@@ -1633,7 +1634,7 @@
           "name": "Positano",
           "category": "town",
           "badge": "Must-see stop",
-          "timeSlot": "9:00–11:00 AM",
+          "timeSlot": "≈9:50–11:15 AM",
           "duration": "~2 hours",
           "description": "Probably the most photogenic town on this trip. Don't spend all your time shopping; the views are the main attraction.",
           "subPlaces": [
@@ -1664,9 +1665,9 @@
             }
           ],
           "transportFromPrevious": {
-            "from": "Sorrento",
-            "mode": "Tour vehicle (Costco tour)",
-            "time": "~1 hour (8:00 depart → 9:00 arrive)"
+            "from": "Grand Hotel Aminta",
+            "mode": "Private driver (Costco tour)",
+            "time": "≈1 hour (8:55 pickup)"
           },
           "tips": [
             "Photograph the beach and the majolica dome together from the waterfront steps — they're 2 minutes apart.",
@@ -1703,7 +1704,7 @@
           "id": "amalfi",
           "name": "Amalfi",
           "category": "town",
-          "timeSlot": "11:30 AM–1:30 PM",
+          "timeSlot": "11:45 AM–1:30 PM",
           "duration": "~2 hours incl. lunch",
           "description": "A little more relaxed and easier to explore than Positano. Skip the Duomo interior and concentrate on the town.",
           "subPlaces": [
@@ -1742,8 +1743,8 @@
           "food": "Lunch in Amalfi: authentic Neapolitan-style pizza, seafood pasta or lemon-based local specialties. December restaurant openings are limited — check your tour has a suitable lunch stop.",
           "transportFromPrevious": {
             "from": "Positano",
-            "mode": "Tour vehicle",
-            "time": "~30 min (11:00 → 11:30)"
+            "mode": "Private driver",
+            "time": "≈30 min"
           },
           "mapsQuery": "Piazza Duomo Amalfi",
           "sheetRef": "15th Pos,Amalfi,Ravello!41-64,118-126",
@@ -4311,5 +4312,195 @@
         "time"
       ]
     }
-  ]
+  ],
+  "ticketsPage": {
+    "contacts": [
+      {
+        "name": "Costco Travel — while travelling",
+        "lines": [
+          {
+            "label": "From Europe",
+            "number": "001-1-866-317-4711",
+            "tel": "0018663174711"
+          },
+          {
+            "label": "From a US phone plan",
+            "number": "1-866-317-4711",
+            "tel": "+18663174711"
+          }
+        ],
+        "hours": "Mon–Fri 5 AM–7 PM PT, Sat–Sun 6 AM–5 PM PT (that's 2 PM–4 AM / 3 PM–2 AM Italy time).",
+        "primary": true
+      },
+      {
+        "name": "Costco Travel — before the trip",
+        "lines": [
+          {
+            "label": "US",
+            "number": "1-866-921-7925",
+            "tel": "+18669217925"
+          }
+        ],
+        "hours": "Mon–Fri 5 AM–7 PM PT, Sat–Sun 6 AM–5 PM PT."
+      },
+      {
+        "name": "Your Private Italy (Costco transfers & Amalfi tour)",
+        "lines": [
+          {
+            "label": "Phone",
+            "number": "+39 089 935 5288",
+            "tel": "+390899355288"
+          }
+        ],
+        "email": "transfers@yourprivateitaly.com",
+        "hours": "Winter: Mon–Fri 9 AM–6:30 PM, Sat 9 AM–12:30 PM (Italy time)."
+      },
+      {
+        "name": "Vatican Tour (Viator provider)",
+        "lines": [
+          {
+            "label": "Phone",
+            "number": "+39 349 550 8407",
+            "tel": "+393495508407"
+          }
+        ]
+      },
+      {
+        "name": "Enjoy Rome — Colosseum tour (Viator provider)",
+        "lines": [
+          {
+            "label": "Phone",
+            "number": "+39 06 8837 3400",
+            "tel": "+390688373400"
+          }
+        ]
+      },
+      {
+        "name": "NH Collection Roma Giustiniano",
+        "lines": [
+          {
+            "label": "Hotel",
+            "number": "+39 06 682 81601",
+            "tel": "+390668281601"
+          }
+        ]
+      },
+      {
+        "name": "Grand Hotel Aminta, Sorrento",
+        "lines": [
+          {
+            "label": "Hotel",
+            "number": "+39 081 878 1821",
+            "tel": "+390818781821"
+          }
+        ]
+      }
+    ],
+    "bookings": [
+      {
+        "date": "2026-12-12",
+        "time": "After UA 884 lands 8:30 AM",
+        "title": "Airport pickup: FCO → NH Collection Roma Giustiniano",
+        "provider": "Costco Travel · Your Private Italy",
+        "kind": "transfer",
+        "details": [
+          "Private transfer for up to 6, with 6 suitcases and 6 carry-ons.",
+          "After customs, look for the driver holding a Costco Travel sign.",
+          "Can't find the driver? Call Your Private Italy before leaving the airport."
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "time": "Check-in 3 PM · check-out 14 Dec 12 PM",
+        "title": "NH Collection Roma Giustiniano (2 nights)",
+        "provider": "Costco Travel",
+        "kind": "hotel",
+        "address": "Via Virgilio 1 E/F/G, 00193 Rome",
+        "mapsQuery": "NH Collection Roma Giustiniano",
+        "details": [
+          "2 Premium XL rooms. Daily buffet breakfast, a welcome drink each, chef's amenity on arrival.",
+          "Requested a queen bed plus a sofa bed or rollaway, and early check-in (not guaranteed)."
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "time": "2:25 PM tour · be there by 2:05 PM",
+        "title": "Vatican Museums, Sistine Chapel & St. Peter's — skip-the-line guided tour",
+        "provider": "Viator · Vatican Tour",
+        "kind": "ticket",
+        "ticketId": "vatican",
+        "address": "Via Plauto 17/A, 00193 Rome (Borgo Pio, near St. Peter's Square)",
+        "mapsQuery": "Via Plauto 17 Roma",
+        "details": [
+          "English guided tour, about 3 hours. Ends inside St. Peter's Basilica.",
+          "Booked for 4 adults.",
+          "Tips for the guide are not included.",
+          "Free cancellation until 2:25 PM on 11 Dec (Italy time)."
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "time": "10:30 AM tour · be there by 10:15 AM",
+        "title": "Colosseum, Roman Forum & Palatine Hill — guided tour",
+        "provider": "Viator · Enjoy Rome",
+        "kind": "ticket",
+        "ticketId": "colosseum",
+        "address": "Via delle Terme di Tito 93, 00184 Rome (Enjoy Rome office)",
+        "mapsQuery": "Via delle Terme di Tito 93 Roma",
+        "details": [
+          "Show the voucher at the office to swap it for entry tickets.",
+          "Everyone needs photo ID (passport) to enter the Colosseum.",
+          "English guide, group of up to 25, about 3 hours. Ends back at the office.",
+          "Booked for 5 adults.",
+          "Free cancellation until 10:30 AM on 10 Dec (Italy time); 50% refund 1–3 days before."
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "time": "Van at the hotel 9:30 AM",
+        "title": "Private transfer: Rome hotel → Sorrento hotel",
+        "provider": "Costco Travel · Your Private Italy",
+        "kind": "transfer",
+        "details": [
+          "Tell the NH front desk you're waiting for a private transfer.",
+          "Allowance: 6 suitcases and 6 carry-ons."
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "time": "Check-in 2 PM · check-out 17 Dec 12 PM",
+        "title": "Grand Hotel Aminta, Sorrento (3 nights)",
+        "provider": "Costco Travel",
+        "kind": "hotel",
+        "address": "Via Nastro Verde 23, 80067 Sorrento",
+        "mapsQuery": "Grand Hotel Aminta Sorrento",
+        "details": [
+          "2 Sunset Sea-View Deluxe rooms with daily breakfast.",
+          "Requested 2 beds plus a rollaway in each room, and early check-in (not guaranteed)."
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "time": "Lobby pickup 8:55 AM · be down by 8:50",
+        "title": "Towns of the Amalfi Coast — private full-day tour",
+        "provider": "Costco Travel · Your Private Italy",
+        "kind": "tour",
+        "details": [
+          "Private driver only (no guide), 6 travellers. Stops in Positano, Amalfi and Ravello.",
+          "Lunch break included; food at your own expense.",
+          "100% charge for no-shows or cancelling within 5 days."
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "time": "Check the Costco booking",
+        "title": "Departure transfer from Sorrento",
+        "provider": "Costco Travel",
+        "kind": "transfer",
+        "details": [
+          "The forwarded Costco email was cut off here ('Message clipped'), so the pickup time isn't in the PDF. Open the full email or call Costco to confirm."
+        ]
+      }
+    ]
+  }
 }
