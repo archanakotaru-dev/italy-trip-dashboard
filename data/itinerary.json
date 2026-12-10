@@ -562,7 +562,7 @@
       ],
       "blocks": {
         "morning": "Taxi/Uber 9:50 AM, meet the guide 10:15 at Via delle Terme di Tito 93, Colosseum, Roman Forum & Palatine Hill tour 10:30 AM–1:30 PM.",
-        "afternoon": "Lunch 1:30–2:30, Trevi 2:45–3:15, Spanish Steps 3:25–4:05, Via del Corso shopping 4:05–5:00, Piazza Navona Christmas market 5:15–6:00.",
+        "afternoon": "Lunch 1:30–2:30, Trevi 2:45–3:15, Spanish Steps 3:25–4:05, Via del Corso shopping or Cartier & Louis Vuitton 4:05–4:40, Venchi chocolate waterfall 4:40–5:00, Piazza Navona Christmas market 5:15–6:00.",
         "evening": "Hotel break 6:15–7:00, dinner in Trastevere 7:30–9:00, Piazza Trilussa from 9:30 PM, taxis back."
       },
       "schedule": [
@@ -602,10 +602,14 @@
           "sheetRef": "Rome 13th!82"
         },
         {
-          "time": "4:05–5:00 PM",
-          "activity": "Via del Corso shopping",
+          "time": "4:05–4:40 PM",
+          "activity": "Via del Corso shopping, or visit the Cartier and Louis Vuitton stores",
           "sheetTime": "3:20–4:30 PM",
           "sheetRef": "Rome 13th!74"
+        },
+        {
+          "time": "4:40–5:00 PM",
+          "activity": "Venchi chocolate waterfall: gelato or hot chocolate (Via del Corso 335)"
         },
         {
           "time": "5:00–5:15 PM",
@@ -805,11 +809,11 @@
         },
         {
           "id": "via-del-corso",
-          "name": "Via del Corso",
+          "name": "Via del Corso (or Cartier & Louis Vuitton)",
           "category": "shopping",
-          "timeSlot": "4:05–5:00 PM",
-          "duration": "≈1 hour",
-          "description": "A great place for Christmas shopping. Browse clothing, shoes, bags, accessories and souvenirs. Look out for the festive lights and window displays.",
+          "timeSlot": "4:05–4:40 PM",
+          "duration": "≈35 minutes",
+          "description": "A great place for Christmas shopping. Browse clothing, shoes, bags, accessories and souvenirs. Look out for the festive lights and window displays. Alternative for this slot: the Cartier and Louis Vuitton boutiques, both on this walk between the Spanish Steps and Venchi.",
           "openingHours": "Sunday: many central stores open, but individual hours vary.",
           "transportFromPrevious": {
             "from": "Spanish Steps (via Via dei Condotti)",
@@ -818,6 +822,9 @@
             "time": "8–12 min"
           },
           "tips": [
+            "Cartier: Via dei Condotti 80, on the way down from the Spanish Steps. Sunday about 11 AM–7 PM; call +39 06 696751 first, as store pages mention a renovation.",
+            "Louis Vuitton Roma Étoile: Piazza di San Lorenzo in Lucina 41, just off Via del Corso. Sunday 10:30 AM–7:30 PM.",
+            "Sunday afternoons in December can mean a queue outside both boutiques; if so, split up and meet at Venchi.",
             "Check any specific shops you want to visit (Sunday hours vary).",
             "Coccinelle is at Via del Corso 59/60, at the Piazza del Popolo end. La Rinascente (Via del Tritone 61) lists Furla."
           ],
@@ -835,6 +842,37 @@
           ]
         },
         {
+          "id": "venchi-corso",
+          "name": "Venchi — chocolate waterfall & gelato",
+          "category": "food",
+          "source": "you",
+          "timeSlot": "4:40–5:00 PM",
+          "duration": "≈20 minutes",
+          "description": "Venchi's flagship shop on Via del Corso, famous for the warm chocolate waterfall running down the wall at the back. Gelato (try the chocolate flavours), hot chocolate and chocolates to take home. It's at the Piazza Colonna end of Via del Corso, so it's the natural last stop of the shopping walk before heading to Piazza Navona.",
+          "address": "Via del Corso 335, Rome (near Piazza Colonna and Galleria Alberto Sordi)",
+          "openingHours": "Open daily from morning until late evening; listings vary, so check on the day.",
+          "tips": [
+            "In December the hot chocolate is a good alternative to gelato.",
+            "If it's crowded, Venchi also has shops near the Spanish Steps (Via della Croce) and the Pantheon."
+          ],
+          "transportFromPrevious": {
+            "from": "Via del Corso shopping",
+            "mode": "Walk along Via del Corso",
+            "time": "On the way"
+          },
+          "mapsQuery": "Venchi Via del Corso 335 Roma",
+          "photos": [
+            {
+              "src": "public/images/venchi-area-1.jpg",
+              "alt": "Piazza Colonna on Via del Corso, next to Venchi",
+              "caption": "Piazza Colonna, next to the shop",
+              "author": "jimmyweee",
+              "license": "CC BY 2.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Colonna_Roma_(5251330336).jpg"
+            }
+          ]
+        },
+        {
           "id": "piazza-navona",
           "name": "Piazza Navona Christmas Market",
           "category": "sight",
@@ -843,10 +881,10 @@
           "description": "Visit the traditional Christmas/Befana fair, with festive stalls, decorations, toys, sweets and seasonal treats.",
           "openingHours": "2026 market scheduled December 1 – January 6 (comune.roma.it)",
           "transportFromPrevious": {
-            "from": "Via del Corso",
-            "mode": "Walk",
-            "distanceKm": "≈1",
-            "time": "12–15 min",
+            "from": "Venchi (Via del Corso 335)",
+            "mode": "Walk past the Pantheon",
+            "distanceKm": "≈0.8",
+            "time": "≈12–15 min",
             "estimated": true
           },
           "mapsQuery": "Piazza Navona Rome",
@@ -1072,8 +1110,8 @@
       ],
       "tabLabel": "Rome",
       "shops": {
-        "title": "Handbag shops in Rome",
-        "intro": "Your Rome list (Furla, Coccinelle, Carlo Cecchini). 'On the route' is for this day's plan. Hours are typical; check before you go.",
+        "title": "Handbag & luxury shops in Rome",
+        "intro": "Your Rome list (Furla, Coccinelle, Carlo Cecchini, plus Cartier and Louis Vuitton). 'On the route' is for this day's plan. Walking times are estimates; hours are typical, so check before you go.",
         "items": [
           {
             "name": "Furla",
@@ -1104,7 +1142,7 @@
             "kind": "Italian leather handbags and accessories",
             "address": "Via del Corso 59/60",
             "hours": "Daily, typically 10:00 AM–7:00 PM",
-            "where": "Via del Corso shopping, 4:05–5:00 PM: walk north to the Piazza del Popolo end",
+            "where": "Via del Corso shopping, 4:05–4:40 PM: walk north to the Piazza del Popolo end",
             "note": "At the Piazza del Popolo end of Via del Corso.",
             "onRoute": true,
             "mapsQuery": "Coccinelle Via del Corso 59/60 Rome",
@@ -1119,6 +1157,30 @@
             "note": "Several brands under one roof; also a rooftop café.",
             "onRoute": true,
             "mapsQuery": "La Rinascente (department store) Via del Tritone 61 Rome",
+            "source": "you"
+          },
+          {
+            "name": "Cartier",
+            "kind": "Jewellery & watches boutique",
+            "address": "Via dei Condotti 80",
+            "hours": "Sunday ≈11 AM–7 PM (store pages vary; call +39 06 696751 first)",
+            "where": "4:05–4:40 PM slot: ≈2–5 min walk down Via dei Condotti from the Spanish Steps",
+            "note": "Cartier's own pages mention a renovation and list conflicting hours, so phone ahead. Expect a short queue on a December Sunday.",
+            "onRoute": true,
+            "mapsQuery": "Cartier Via dei Condotti 80 Roma",
+            "url": "https://stores.cartier.com/en_it/italy/rm/roma/via-condotti-80",
+            "source": "you"
+          },
+          {
+            "name": "Louis Vuitton Roma Étoile",
+            "kind": "Louis Vuitton flagship",
+            "address": "Piazza di San Lorenzo in Lucina 41",
+            "hours": "Sunday 10:30 AM–7:30 PM (weekdays from 10 AM)",
+            "where": "4:05–4:40 PM slot: ≈5–7 min walk from Cartier, across Via del Corso; then ≈6–7 min down Via del Corso to Venchi",
+            "note": "Large store in a converted cinema just off Via del Corso. Weekend afternoons can have a queue at the door.",
+            "onRoute": true,
+            "mapsQuery": "Louis Vuitton Roma Etoile Piazza di San Lorenzo in Lucina 41",
+            "url": "https://au.louisvuitton.com/eng-au/point-of-sale/italy/louis-vuitton-rome-2-etoile",
             "source": "you"
           },
           {
@@ -3653,12 +3715,12 @@
     },
     {
       "day": 2,
-      "from": "Via del Corso",
+      "from": "Venchi, Via del Corso 335",
       "to": "Piazza Navona",
-      "km": 1,
+      "km": 0.8,
       "mode": "Walk",
       "time": "12–15 min",
-      "notes": "Arrive after dark for the market lights.",
+      "notes": "Arrive after dark for the market lights. Past the Pantheon.",
       "estimated": [
         "km",
         "time"
